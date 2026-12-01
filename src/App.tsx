@@ -366,7 +366,7 @@ export default function App() {
               <div className="space-y-4">
                 <div className="flex items-start gap-4">
                   <img
-                    src="/covers/the-names-beneath-the-static-cover.jpg"
+                    src="/covers/The-Names-Beneath-the-Static.jpg"
                     alt="Cover of The Names Beneath the Static"
                     className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm"
                   />
@@ -421,7 +421,7 @@ export default function App() {
               <div className="space-y-4">
                 <div className="flex items-start gap-4">
                   <img
-                    src="/covers/egypt-abc-cover.jpg"
+                    src="/covers/Egypt-ABC.jpg"
                     alt="Cover of My First Ancient Egypt ABC & Numbers Adventure"
                     className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm"
                   />
@@ -452,7 +452,7 @@ export default function App() {
               <div className="space-y-4">
                 <div className="flex items-start gap-4">
                   <img
-                    src="/covers/little-dino-playtime-cover.jpg"
+                    src="/covers/Little-Dino-Playtime.jpg"
                     alt="Cover of Little Dino Playtime"
                     className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm"
                   />
@@ -483,7 +483,7 @@ export default function App() {
               <div className="space-y-4">
                 <div className="flex items-start gap-4">
                   <img
-                    src="/covers/dinosaur-coloring-book-cover.jpg"
+                    src="/covers/Dinosaur-Coloring-Book.jpg"
                     alt="Cover of Dinosaur Coloring Book for Kids Ages 4-8"
                     className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm"
                   />
