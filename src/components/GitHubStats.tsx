@@ -36,16 +36,16 @@ type GitHubStatsData = {
 };
 
 /**
- * Last-known figures, verified against the public GitHub API on Nov 24, 2026.
+ * Last-known figures, verified against the public GitHub API on Dec 1, 2026.
  * Shown ONLY if the live API request fails — the section always tries the
  * live API first. The public API without auth returns public repos only,
  * so no private repository is ever listed here.
  */
 const FALLBACK: GitHubStatsData = {
-  repos: 44,
-  stars: 62,
+  repos: 46,
+  stars: 60,
   forks: 15,
-  followers: 258,
+  followers: 259,
   topRepos: [
     {
       name: 'mikrotik-blocker',
@@ -57,6 +57,15 @@ const FALLBACK: GitHubStatsData = {
       url: 'https://github.com/SamoTech/mikrotik-blocker',
     },
     {
+      name: 'skills-tree',
+      description:
+        'The universal, platform-agnostic skills and capability registry for AI agents.',
+      language: 'Python',
+      stars: 5,
+      forks: 3,
+      url: 'https://github.com/SamoTech/skills-tree',
+    },
+    {
       name: 'stalker-to-m3u',
       description:
         'Convert Stalker/Ministra IPTV portal (MAC-based) to M3U playlist.',
@@ -64,15 +73,6 @@ const FALLBACK: GitHubStatsData = {
       stars: 5,
       forks: 6,
       url: 'https://github.com/SamoTech/stalker-to-m3u',
-    },
-    {
-      name: 'skills-tree',
-      description:
-        'The universal, platform-agnostic skills and capability registry for AI agents.',
-      language: 'Python',
-      stars: 4,
-      forks: 3,
-      url: 'https://github.com/SamoTech/skills-tree',
     },
     {
       name: 'DRIXL',
@@ -210,10 +210,6 @@ export default function GitHubStats() {
     <section id="github" className="scroll-mt-24 space-y-8">
       <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
         <div>
-          <div className="inline-flex items-center gap-2 text-leaf font-semibold text-sm uppercase tracking-wider">
-            <Github size={16} />
-            <span>GitHub</span>
-          </div>
           <h2 className="text-3xl font-serif font-bold text-ink tracking-tight mt-1">
             Open Source, by the Numbers
           </h2>
@@ -222,7 +218,7 @@ export default function GitHubStats() {
           href="https://github.com/SamoTech"
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-pine hover:bg-pine-deep text-white text-sm font-medium shadow-sm transition-all shrink-0"
+          className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-pine hover:bg-pine-deep text-white text-sm font-medium shadow-sm transition-colors shrink-0"
         >
           <Github size={16} />
           <span>@SamoTech on GitHub</span>
@@ -351,7 +347,7 @@ export default function GitHubStats() {
           </div>
 
           {/* Freshness note */}
-          <p className="text-center text-xs text-faint">
+          <p className="text-center text-xs text-moss">
             {stats.live && stats.fetchedAt ? (
               <>
                 Live from the GitHub API · updated{' '}
@@ -366,7 +362,7 @@ export default function GitHubStats() {
             ) : (
               <>
                 GitHub API unavailable — showing last known figures, verified
-                Nov 24, 2026
+                Dec 1, 2026
               </>
             )}
           </p>

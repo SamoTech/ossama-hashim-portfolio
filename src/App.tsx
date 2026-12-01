@@ -19,7 +19,6 @@ import {
   X, 
   ArrowRight,
   BookMarked,
-  Layers,
   Terminal,
   FileText,
   Download
@@ -124,7 +123,7 @@ export default function App() {
             <div className="flex flex-wrap items-center justify-center sm:justify-start gap-4 pt-2">
               <a 
                 href="#books"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-pine hover:bg-pine-deep text-white font-medium shadow-sm transition-all"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-pine hover:bg-pine-deep text-white font-medium shadow-sm transition-colors"
               >
                 <BookOpen size={18} />
                 <span>Explore Books</span>
@@ -132,7 +131,7 @@ export default function App() {
               </a>
               <a 
                 href="#apps"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white hover:bg-parchment text-ink font-medium border border-line shadow-xs transition-all"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white hover:bg-parchment text-ink font-medium border border-line shadow-xs transition-colors"
               >
                 <Smartphone size={18} />
                 <span>Android Apps</span>
@@ -142,15 +141,11 @@ export default function App() {
 
           <div className="w-full sm:w-auto flex justify-center">
             <div className="w-64 h-64 sm:w-72 sm:h-72 rounded-3xl bg-gradient-to-br from-pine to-leaf p-1.5 shadow-xl">
-              <div className="w-full h-full bg-white rounded-[22px] flex flex-col items-center justify-center p-8 text-center space-y-4">
-                <div className="w-20 h-20 rounded-2xl bg-parchment text-leaf flex items-center justify-center text-3xl font-bold shadow-inner">
-                  OH
-                </div>
-                <div>
-                  <h3 className="font-serif font-bold text-ink">SamoTech Studio</h3>
-                  <p className="text-xs text-moss mt-1">Publisher & Developer</p>
-                </div>
-              </div>
+              <img
+                src="/author-photo.jpg"
+                alt="Ossama Hashim, author and Android developer"
+                className="w-full h-full object-cover rounded-[22px]"
+              />
             </div>
           </div>
         </section>
@@ -158,10 +153,6 @@ export default function App() {
         {/* 2. ABOUT SECTION */}
         <section id="about" className="scroll-mt-24 bg-white rounded-3xl p-8 sm:p-12 border border-line/80 shadow-xs">
           <div className="max-w-3xl space-y-6">
-            <div className="inline-flex items-center gap-2 text-leaf font-semibold text-sm uppercase tracking-wider">
-              <Layers size={16} />
-              <span>About Me</span>
-            </div>
             <h2 className="text-3xl font-serif font-bold text-ink tracking-tight">
               Crafting stories and calm Android software
             </h2>
@@ -202,7 +193,7 @@ export default function App() {
                   </div>
                 </div>
                 <p className="text-moss text-sm leading-relaxed">
-                  Multi-protocol Android download accelerator featuring 32-segment dynamic work-stealing HTTP, BitTorrent & magnet engine, YouTube/HLS muxing, and a crash-proof native smart browser.
+                  Fast Android download manager: HTTP downloads split into 32 parts, BitTorrent and magnet links, YouTube and HLS video, and a built-in browser that survives crashes.
                 </p>
               </div>
               <div className="pt-6 mt-6 border-t border-line-soft flex items-center justify-between">
@@ -262,7 +253,7 @@ export default function App() {
                   </div>
                 </div>
                 <p className="text-moss text-sm leading-relaxed">
-                  All-in-one free multi-provider AI agent studio for Android featuring Zero-Config Magic Key detection, inline @model switching with Shared Memory, 3-Agent Auto-Pipeline Council, 2-Model Arena Compare, Vibe Coding live sandbox, voice/photo input, and JSON backup.
+                  Free AI studio for Android that talks to several AI providers in one place. Switch models mid-chat, run a 3-agent pipeline or compare two models side by side, code in a live sandbox, and back up chats as JSON. Voice and photo input included.
                 </p>
               </div>
               <div className="pt-6 mt-6 border-t border-line-soft flex items-center justify-between">
@@ -292,7 +283,7 @@ export default function App() {
                   </div>
                 </div>
                 <p className="text-moss text-sm leading-relaxed">
-                  Offline-first native Android travel companion covering 10 Egyptian regions, 45 verified attractions across all 7 UNESCO World Heritage Sites, Custom Explorer Map, Day-by-Day Trip Planner, Explorer Passport, and 3-Mode AI Guide across 12 languages.
+                  Offline-first Android travel companion for Egypt: 10 regions, 45 verified attractions across all 7 UNESCO World Heritage Sites, a custom explorer map, day-by-day trip planner, explorer passport, and an AI guide in 12 languages.
                 </p>
               </div>
               <div className="pt-6 mt-6 border-t border-line-soft flex items-center justify-between">
@@ -326,8 +317,8 @@ export default function App() {
                 </p>
               </div>
               <div className="pt-6 mt-6 border-t border-line-soft flex items-center justify-between">
-                <span className="text-xs font-medium text-faint italic">Coming Soon</span>
-                <span className="text-xs font-medium text-faint">No Play link yet</span>
+                <span className="text-xs font-medium text-moss italic">Coming Soon</span>
+                <span className="text-xs font-medium text-moss">No Play link yet</span>
               </div>
             </div>
 
@@ -345,8 +336,8 @@ export default function App() {
                 </div>
               </div>
               <div className="pt-6 mt-6 border-t border-line-soft flex items-center justify-between">
-                <span className="text-xs font-medium text-faint italic">In Development</span>
-                <span className="text-xs font-medium text-faint">No link available</span>
+                <span className="text-xs font-medium text-moss italic">In Development</span>
+                <span className="text-xs font-medium text-moss">No link available</span>
               </div>
             </div>
           </div>
@@ -373,13 +364,15 @@ export default function App() {
             {/* Book 1 */}
             <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
               <div className="space-y-4">
-                <div className="flex items-start justify-between gap-4">
-                  <div>
+                <div className="flex items-start gap-4">
+                  <img
+                    src="/covers/the-names-beneath-the-static-cover.jpg"
+                    alt="Cover of The Names Beneath the Static"
+                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm"
+                  />
+                  <div className="min-w-0">
                     <h3 className="text-xl font-serif font-bold text-ink">The Names Beneath the Static</h3>
                     <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-pine text-xs font-medium">Psychological thriller</span>
-                  </div>
-                  <div className="w-10 h-10 rounded-xl bg-parchment text-pine flex items-center justify-center shrink-0">
-                    <BookOpen size={20} />
                   </div>
                 </div>
                 <div className="space-y-2 pt-2">
@@ -413,7 +406,7 @@ export default function App() {
                       href="https://www.youtube.com/watch?v=X3bWQNa-sTo" 
                       target="_blank" 
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine"
+                      className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine whitespace-nowrap"
                     >
                       <span>Listen on YouTube</span>
                       <ExternalLink size={12} />
@@ -426,13 +419,15 @@ export default function App() {
             {/* Book 2 */}
             <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
               <div className="space-y-4">
-                <div className="flex items-start justify-between gap-4">
-                  <div>
+                <div className="flex items-start gap-4">
+                  <img
+                    src="/covers/egypt-abc-cover.jpg"
+                    alt="Cover of My First Ancient Egypt ABC & Numbers Adventure"
+                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm"
+                  />
+                  <div className="min-w-0">
                     <h3 className="text-xl font-serif font-bold text-ink">My First Ancient Egypt ABC & Numbers Adventure</h3>
                     <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-pine text-xs font-medium">Children's book, ages 3-6</span>
-                  </div>
-                  <div className="w-10 h-10 rounded-xl bg-parchment text-pine flex items-center justify-center shrink-0">
-                    <BookOpen size={20} />
                   </div>
                 </div>
                 <div className="space-y-2 pt-2">
@@ -455,13 +450,15 @@ export default function App() {
             {/* Book 3 */}
             <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
               <div className="space-y-4">
-                <div className="flex items-start justify-between gap-4">
-                  <div>
+                <div className="flex items-start gap-4">
+                  <img
+                    src="/covers/little-dino-playtime-cover.jpg"
+                    alt="Cover of Little Dino Playtime"
+                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm"
+                  />
+                  <div className="min-w-0">
                     <h3 className="text-xl font-serif font-bold text-ink">Little Dino Playtime: Big and Easy Dinosaur Coloring Book for Kids Ages 4-8</h3>
                     <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-pine text-xs font-medium">Children's coloring book, ages 4-8</span>
-                  </div>
-                  <div className="w-10 h-10 rounded-xl bg-parchment text-pine flex items-center justify-center shrink-0">
-                    <BookOpen size={20} />
                   </div>
                 </div>
                 <div className="space-y-2 pt-2">
@@ -484,13 +481,15 @@ export default function App() {
             {/* Book 4 */}
             <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
               <div className="space-y-4">
-                <div className="flex items-start justify-between gap-4">
-                  <div>
+                <div className="flex items-start gap-4">
+                  <img
+                    src="/covers/dinosaur-coloring-book-cover.jpg"
+                    alt="Cover of Dinosaur Coloring Book for Kids Ages 4-8"
+                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm"
+                  />
+                  <div className="min-w-0">
                     <h3 className="text-xl font-serif font-bold text-ink">Dinosaur Coloring Book for Kids Ages 4-8</h3>
                     <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-pine text-xs font-medium">Children's coloring book, ages 4-8</span>
-                  </div>
-                  <div className="w-10 h-10 rounded-xl bg-parchment text-pine flex items-center justify-center shrink-0">
-                    <BookOpen size={20} />
                   </div>
                 </div>
                 <div className="space-y-2 pt-2">
@@ -518,9 +517,9 @@ export default function App() {
                 href="https://www.amazon.com/author/ossama.hashim" 
                 target="_blank" 
                 rel="noopener noreferrer"
-                className="text-brass-bright underline font-semibold hover:text-cream inline-flex items-center gap-1 ml-1"
+                className="text-brass-bright underline font-semibold hover:text-cream inline-flex items-center gap-1 ml-1 break-all"
               >
-                <span>https://www.amazon.com/author/ossama.hashim</span>
+                <span className="min-w-0 break-all">https://www.amazon.com/author/ossama.hashim</span>
                 <ExternalLink size={14} />
               </a>
             </p>
@@ -568,7 +567,7 @@ export default function App() {
               <div className="space-y-3">
                 <div className="flex items-center justify-between">
                   <h3 className="font-serif font-bold text-ink">Radio Atlas</h3>
-                  <Github size={18} className="text-faint" />
+                  <Github size={18} className="text-moss" />
                 </div>
                 <p className="text-moss text-sm leading-relaxed">
                   Smart directory of online radio stations and SDR receivers, updated automatically.
@@ -602,7 +601,7 @@ export default function App() {
               <div className="space-y-3">
                 <div className="flex items-center justify-between">
                   <h3 className="font-bold text-ink font-mono text-sm">samotech-iptv-player</h3>
-                  <Github size={18} className="text-faint" />
+                  <Github size={18} className="text-moss" />
                 </div>
                 <p className="text-moss text-sm leading-relaxed">
                   A modern IPTV player — M3U playlists, EPG, and streaming protocols.
@@ -626,7 +625,7 @@ export default function App() {
               <div className="space-y-3">
                 <div className="flex items-center justify-between">
                   <h3 className="font-bold text-ink font-mono text-sm">skills-tree</h3>
-                  <Github size={18} className="text-faint" />
+                  <Github size={18} className="text-moss" />
                 </div>
                 <p className="text-moss text-sm leading-relaxed">
                   Universal, platform-agnostic skills and capability registry for AI agents.
@@ -650,7 +649,7 @@ export default function App() {
               <div className="space-y-3">
                 <div className="flex items-center justify-between">
                   <h3 className="font-bold text-ink font-mono text-sm">DRIXL</h3>
-                  <Github size={18} className="text-faint" />
+                  <Github size={18} className="text-moss" />
                 </div>
                 <p className="text-moss text-sm leading-relaxed">
                   Compressed inter-agent communication protocol for multi-agent AI systems.
@@ -674,7 +673,7 @@ export default function App() {
               <div className="space-y-3">
                 <div className="flex items-center justify-between">
                   <h3 className="font-bold text-ink font-mono text-sm">memoryos</h3>
-                  <Github size={18} className="text-faint" />
+                  <Github size={18} className="text-moss" />
                 </div>
                 <p className="text-moss text-sm leading-relaxed">
                   Local-first AI memory layer — persistent, searchable memory for any AI assistant.
@@ -698,7 +697,7 @@ export default function App() {
               <div className="space-y-3">
                 <div className="flex items-center justify-between">
                   <h3 className="font-serif font-bold text-ink">Farik</h3>
-                  <Github size={18} className="text-faint" />
+                  <Github size={18} className="text-moss" />
                 </div>
                 <p className="text-moss text-sm leading-relaxed">
                   Free open-source HR for growing teams.
@@ -722,7 +721,7 @@ export default function App() {
               <div className="space-y-3">
                 <div className="flex items-center justify-between">
                   <h3 className="font-bold text-ink font-mono text-sm">E2ScreenRecorder</h3>
-                  <Github size={18} className="text-faint" />
+                  <Github size={18} className="text-moss" />
                 </div>
                 <p className="text-moss text-sm leading-relaxed">
                   Full-featured Enigma2 Screen Recorder plugin — screenshots & video from the framebuffer.
@@ -746,7 +745,7 @@ export default function App() {
               <div className="space-y-3">
                 <div className="flex items-center justify-between">
                   <h3 className="font-bold text-ink font-mono text-sm">devlens</h3>
-                  <Github size={18} className="text-faint" />
+                  <Github size={18} className="text-moss" />
                 </div>
                 <p className="text-moss text-sm leading-relaxed">
                   GitHub Action that scores repository health across 9 transparent dimensions.
@@ -770,7 +769,7 @@ export default function App() {
               <div className="space-y-3">
                 <div className="flex items-center justify-between">
                   <h3 className="font-bold text-ink font-mono text-sm">notevo</h3>
-                  <Github size={18} className="text-faint" />
+                  <Github size={18} className="text-moss" />
                 </div>
                 <p className="text-moss text-sm leading-relaxed">
                   Private encrypted notes with Markdown support.
@@ -797,7 +796,7 @@ export default function App() {
                 href="https://github.com/SamoTech" 
                 target="_blank" 
                 rel="noopener noreferrer"
-                className="underline font-semibold text-leaf hover:text-pine inline-flex items-center gap-1 ml-1"
+                className="underline font-semibold text-leaf hover:text-pine inline-flex items-center gap-1 ml-1 break-words"
               >
                 <span>https://github.com/SamoTech</span>
                 <ExternalLink size={14} />
@@ -821,28 +820,34 @@ export default function App() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             <div className="space-y-6">
               <div className="space-y-1">
-                <p className="text-xs font-semibold uppercase tracking-wider text-faint">Author Email</p>
-                <p className="text-lg font-mono font-medium text-ink select-all">
+                <p className="text-xs font-semibold uppercase tracking-wider text-moss">Author Email</p>
+                <a
+                  href="mailto:samo.hossam@gmail.com"
+                  className="block text-lg font-mono font-medium text-ink hover:text-leaf select-all"
+                >
                   samo.hossam@gmail.com
-                </p>
-                <p className="text-xs text-moss">Visible as plain text for inquiries.</p>
+                </a>
+                <p className="text-xs text-moss">Tap the address to write an email.</p>
               </div>
 
               <div className="space-y-1">
-                <p className="text-xs font-semibold uppercase tracking-wider text-faint">Studio Support</p>
-                <p className="text-lg font-mono font-medium text-ink select-all">
+                <p className="text-xs font-semibold uppercase tracking-wider text-moss">Studio Support</p>
+                <a
+                  href="mailto:ossam.hashim@gmail.com"
+                  className="block text-lg font-mono font-medium text-ink hover:text-leaf select-all"
+                >
                   ossam.hashim@gmail.com
-                </p>
+                </a>
                 <p className="text-xs text-moss">For SamoTech app support and inquiries.</p>
               </div>
 
               <div className="space-y-1">
-                <p className="text-xs font-semibold uppercase tracking-wider text-faint">All Links Hub</p>
+                <p className="text-xs font-semibold uppercase tracking-wider text-moss">All Links Hub</p>
                 <a 
                   href="https://linktr.ee/ossamahashimbooks" 
                   target="_blank" 
                   rel="noopener noreferrer"
-                  className="text-base font-medium text-leaf hover:underline inline-flex items-center gap-1.5"
+                  className="text-base font-medium text-leaf hover:underline inline-flex items-center gap-1.5 break-words"
                 >
                   <span>https://linktr.ee/ossamahashimbooks</span>
                   <ExternalLink size={14} />
@@ -862,7 +867,7 @@ export default function App() {
                   >
                     <Linkedin size={18} className="text-leaf" />
                     <span>LinkedIn</span>
-                    <ExternalLink size={12} className="ml-auto text-faint" />
+                    <ExternalLink size={12} className="ml-auto text-moss" />
                   </a>
                 </li>
                 <li>
@@ -874,7 +879,7 @@ export default function App() {
                   >
                     <Globe size={18} className="text-leaf" />
                     <span>X (Twitter)</span>
-                    <ExternalLink size={12} className="ml-auto text-faint" />
+                    <ExternalLink size={12} className="ml-auto text-moss" />
                   </a>
                 </li>
                 <li>
@@ -886,7 +891,7 @@ export default function App() {
                   >
                     <Youtube size={18} className="text-pine" />
                     <span>YouTube</span>
-                    <ExternalLink size={12} className="ml-auto text-faint" />
+                    <ExternalLink size={12} className="ml-auto text-moss" />
                   </a>
                 </li>
                 <li>
@@ -898,7 +903,7 @@ export default function App() {
                   >
                     <BookOpen size={18} className="text-pine" />
                     <span>Goodreads Author Page</span>
-                    <ExternalLink size={12} className="ml-auto text-faint" />
+                    <ExternalLink size={12} className="ml-auto text-moss" />
                   </a>
                 </li>
                 <li>
@@ -910,7 +915,7 @@ export default function App() {
                   >
                     <Instagram size={18} className="text-pine" />
                     <span>Instagram</span>
-                    <ExternalLink size={12} className="ml-auto text-faint" />
+                    <ExternalLink size={12} className="ml-auto text-moss" />
                   </a>
                 </li>
                 <li>
@@ -922,7 +927,7 @@ export default function App() {
                   >
                     <Globe size={18} className="text-leaf" />
                     <span>Threads</span>
-                    <ExternalLink size={12} className="ml-auto text-faint" />
+                    <ExternalLink size={12} className="ml-auto text-moss" />
                   </a>
                 </li>
                 <li>
@@ -934,7 +939,7 @@ export default function App() {
                   >
                     <Globe size={18} className="text-leaf" />
                     <span>Pinterest</span>
-                    <ExternalLink size={12} className="ml-auto text-faint" />
+                    <ExternalLink size={12} className="ml-auto text-moss" />
                   </a>
                 </li>
                 <li>
@@ -946,7 +951,7 @@ export default function App() {
                   >
                     <Globe size={18} className="text-leaf" />
                     <span>TikTok</span>
-                    <ExternalLink size={12} className="ml-auto text-faint" />
+                    <ExternalLink size={12} className="ml-auto text-moss" />
                   </a>
                 </li>
               </ul>

@@ -9,7 +9,6 @@
   --color-parchment: #ece5d3;
   --color-ink: #1d2b23;
   --color-moss: #5a6b60;
-  --color-faint: #8a978d;
   --color-pine: #0e3d2c;
   --color-pine-deep: #0a2e21;
   --color-leaf: #0e7a4f;
@@ -30,4 +29,23 @@ body {
 ::selection {
   background: #a97a1f;
   color: #ffffff;
+}
+
+/* Visible keyboard focus, in the palette. */
+:focus-visible {
+  outline: 2px solid var(--color-brass);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
 }
