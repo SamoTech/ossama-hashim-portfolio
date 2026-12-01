@@ -210,11 +210,11 @@ export default function GitHubStats() {
     <section id="github" className="scroll-mt-24 space-y-8">
       <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
         <div>
-          <div className="inline-flex items-center gap-2 text-indigo-600 font-semibold text-sm uppercase tracking-wider">
+          <div className="inline-flex items-center gap-2 text-leaf font-semibold text-sm uppercase tracking-wider">
             <Github size={16} />
             <span>GitHub</span>
           </div>
-          <h2 className="text-3xl font-bold text-slate-900 tracking-tight mt-1">
+          <h2 className="text-3xl font-serif font-bold text-ink tracking-tight mt-1">
             Open Source, by the Numbers
           </h2>
         </div>
@@ -222,7 +222,7 @@ export default function GitHubStats() {
           href="https://github.com/SamoTech"
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-medium shadow-sm transition-all shrink-0"
+          className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-pine hover:bg-pine-deep text-white text-sm font-medium shadow-sm transition-all shrink-0"
         >
           <Github size={16} />
           <span>@SamoTech on GitHub</span>
@@ -231,7 +231,7 @@ export default function GitHubStats() {
       </div>
 
       {stats === null ? (
-        <div className="bg-white rounded-2xl p-8 border border-slate-200/80 shadow-xs flex items-center justify-center gap-3 text-slate-500">
+        <div className="bg-white rounded-2xl p-8 border border-line/80 shadow-xs flex items-center justify-center gap-3 text-moss">
           <RefreshCw size={18} className="animate-spin" />
           <span className="text-sm font-medium">Loading live GitHub stats…</span>
         </div>
@@ -239,58 +239,58 @@ export default function GitHubStats() {
         <>
           {/* Headline stat tiles */}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-            <div className="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-xs text-center">
-              <div className="w-10 h-10 mx-auto rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center">
+            <div className="bg-white rounded-2xl p-6 border border-line/80 shadow-xs text-center">
+              <div className="w-10 h-10 mx-auto rounded-xl bg-parchment text-leaf flex items-center justify-center">
                 <BookMarked size={20} />
               </div>
-              <p className="mt-3 text-3xl font-extrabold text-slate-900">{stats.repos}</p>
-              <p className="text-xs font-medium text-slate-500 mt-1">Public Repositories</p>
+              <p className="mt-3 text-3xl font-extrabold text-ink">{stats.repos}</p>
+              <p className="text-xs font-medium text-moss mt-1">Public Repositories</p>
             </div>
-            <div className="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-xs text-center">
-              <div className="w-10 h-10 mx-auto rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center">
+            <div className="bg-white rounded-2xl p-6 border border-line/80 shadow-xs text-center">
+              <div className="w-10 h-10 mx-auto rounded-xl bg-parchment text-pine flex items-center justify-center">
                 <Star size={20} />
               </div>
-              <p className="mt-3 text-3xl font-extrabold text-slate-900">{stats.stars}</p>
-              <p className="text-xs font-medium text-slate-500 mt-1">Total Stars</p>
+              <p className="mt-3 text-3xl font-extrabold text-ink">{stats.stars}</p>
+              <p className="text-xs font-medium text-moss mt-1">Total Stars</p>
             </div>
-            <div className="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-xs text-center">
-              <div className="w-10 h-10 mx-auto rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center">
+            <div className="bg-white rounded-2xl p-6 border border-line/80 shadow-xs text-center">
+              <div className="w-10 h-10 mx-auto rounded-xl bg-parchment text-pine flex items-center justify-center">
                 <GitFork size={20} />
               </div>
-              <p className="mt-3 text-3xl font-extrabold text-slate-900">{stats.forks}</p>
-              <p className="text-xs font-medium text-slate-500 mt-1">Total Forks</p>
+              <p className="mt-3 text-3xl font-extrabold text-ink">{stats.forks}</p>
+              <p className="text-xs font-medium text-moss mt-1">Total Forks</p>
             </div>
-            <div className="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-xs text-center">
-              <div className="w-10 h-10 mx-auto rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center">
+            <div className="bg-white rounded-2xl p-6 border border-line/80 shadow-xs text-center">
+              <div className="w-10 h-10 mx-auto rounded-xl bg-parchment text-pine flex items-center justify-center">
                 <Users size={20} />
               </div>
-              <p className="mt-3 text-3xl font-extrabold text-slate-900">{stats.followers}</p>
-              <p className="text-xs font-medium text-slate-500 mt-1">Followers</p>
+              <p className="mt-3 text-3xl font-extrabold text-ink">{stats.followers}</p>
+              <p className="text-xs font-medium text-moss mt-1">Followers</p>
             </div>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {/* Most-starred repos */}
-            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200/80 shadow-xs">
-              <h3 className="font-bold text-slate-900">Most Starred Repositories</h3>
+            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs">
+              <h3 className="font-serif font-bold text-ink">Most Starred Repositories</h3>
               <ul className="mt-4 space-y-4">
                 {stats.topRepos.map((repo) => (
-                  <li key={repo.name} className="border-b border-slate-100 last:border-0 pb-4 last:pb-0">
+                  <li key={repo.name} className="border-b border-line-soft last:border-0 pb-4 last:pb-0">
                     <a
                       href={repo.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="font-mono text-sm font-semibold text-indigo-600 hover:text-indigo-700 inline-flex items-center gap-1"
+                      className="font-mono text-sm font-semibold text-leaf hover:text-pine inline-flex items-center gap-1"
                     >
                       <span>{repo.name}</span>
                       <ExternalLink size={12} />
                     </a>
                     {repo.description && (
-                      <p className="text-slate-600 text-sm leading-relaxed mt-1">
+                      <p className="text-moss text-sm leading-relaxed mt-1">
                         {repo.description}
                       </p>
                     )}
-                    <div className="flex items-center gap-4 mt-2 text-xs text-slate-500">
+                    <div className="flex items-center gap-4 mt-2 text-xs text-moss">
                       {repo.language && (
                         <span className="inline-flex items-center gap-1.5">
                           <span
@@ -301,7 +301,7 @@ export default function GitHubStats() {
                         </span>
                       )}
                       <span className="inline-flex items-center gap-1">
-                        <Star size={12} className="text-amber-500" />
+                        <Star size={12} className="text-brass-bright" />
                         {repo.stars}
                       </span>
                       <span className="inline-flex items-center gap-1">
@@ -315,27 +315,27 @@ export default function GitHubStats() {
             </div>
 
             {/* Top languages */}
-            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200/80 shadow-xs">
-              <h3 className="font-bold text-slate-900">Top Languages</h3>
-              <p className="text-slate-500 text-sm mt-1">
+            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs">
+              <h3 className="font-serif font-bold text-ink">Top Languages</h3>
+              <p className="text-moss text-sm mt-1">
                 By number of public repositories
               </p>
               <ul className="mt-5 space-y-4">
                 {stats.languages.slice(0, 8).map((lang) => (
                   <li key={lang.name}>
                     <div className="flex items-center justify-between text-sm mb-1.5">
-                      <span className="inline-flex items-center gap-2 font-medium text-slate-700">
+                      <span className="inline-flex items-center gap-2 font-medium text-ink">
                         <span
                           className="w-2.5 h-2.5 rounded-full inline-block"
                           style={{ backgroundColor: langColor(lang.name) }}
                         />
                         {lang.name}
                       </span>
-                      <span className="text-slate-500 font-mono text-xs">
+                      <span className="text-moss font-mono text-xs">
                         {lang.count} {lang.count === 1 ? 'repo' : 'repos'}
                       </span>
                     </div>
-                    <div className="h-2 rounded-full bg-slate-100 overflow-hidden">
+                    <div className="h-2 rounded-full bg-parchment overflow-hidden">
                       <div
                         className="h-full rounded-full"
                         style={{
@@ -351,7 +351,7 @@ export default function GitHubStats() {
           </div>
 
           {/* Freshness note */}
-          <p className="text-center text-xs text-slate-400">
+          <p className="text-center text-xs text-faint">
             {stats.live && stats.fetchedAt ? (
               <>
                 Live from the GitHub API · updated{' '}

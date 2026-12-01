@@ -1,1 +1,33 @@
 @import "tailwindcss";
+
+/* Emerald & Brass — luxury theme (owner choice, 1 Dec 2026) */
+@theme {
+  --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-sans: "Outfit", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --color-cream: #f4efe4;
+  --color-parchment: #ece5d3;
+  --color-ink: #1d2b23;
+  --color-moss: #5a6b60;
+  --color-faint: #8a978d;
+  --color-pine: #0e3d2c;
+  --color-pine-deep: #0a2e21;
+  --color-leaf: #0e7a4f;
+  --color-brass: #a97a1f;
+  --color-brass-bright: #c9962e;
+  --color-line: #d9c9a6;
+  --color-line-soft: #e7ddc4;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #f4efe4;
+}
+
+::selection {
+  background: #a97a1f;
+  color: #ffffff;
+}
