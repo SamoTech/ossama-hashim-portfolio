@@ -227,7 +227,7 @@ export default function App() {
                 </p>
               </div>
               <div className="pt-6 mt-6 border-t border-line-soft flex items-center justify-between">
-                <span className="text-xs font-medium text-moss">Google Play</span>
+                <a href="/mandala/" className="text-xs font-semibold text-leaf hover:text-pine transition-colors">About Mandala Art</a>
                 <a 
                   href="https://play.google.com/store/apps/details?id=com.samotech.mandalaart" 
                   target="_blank" 
