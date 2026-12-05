@@ -157,7 +157,7 @@ export default function App() {
               Crafting stories and calm Android software
             </h2>
             <p className="text-lg text-ink leading-relaxed font-normal">
-              Ossama Hashim is an author and Android developer from Cairo, Egypt. He writes psychological thrillers and children's coloring books, builds calm Android apps under the SamoTech studio, and publishes open-source tools on GitHub.
+              Ossama Hashim is an author and Android developer from Cairo, Egypt. He writes psychological thrillers, children's coloring books, and large-print puzzle books, builds calm Android apps under the SamoTech studio, and publishes open-source tools on GitHub.
             </p>
           </div>
         </section>
@@ -356,7 +356,7 @@ export default function App() {
               </h2>
             </div>
             <p className="text-moss text-sm max-w-md">
-              Psychological thrillers and imaginative coloring books for readers and children.
+              Psychological thrillers, imaginative coloring books, and large-print puzzle books for readers of all ages.
             </p>
           </div>
 
@@ -502,6 +502,61 @@ export default function App() {
                       className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine"
                     >
                       <span>Buy on Amazon</span>
+                      <ExternalLink size={12} />
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Book 5 */}
+            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
+              <div className="space-y-4">
+                <div className="flex items-start gap-4">
+                  <img
+                    src="/covers/Number-Search-Puzzle-Book.jpg"
+                    alt="Cover of Extra Large Print Number Search Puzzle Book for Seniors"
+                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm"
+                  />
+                  <div className="min-w-0">
+                    <h3 className="text-xl font-serif font-bold text-ink">Extra Large Print Number Search Puzzle Book for Seniors: 100 Easy-to-Read Number Find Brain Games</h3>
+                    <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-pine text-xs font-medium">Large-print puzzle book for seniors</span>
+                  </div>
+                </div>
+                <div className="space-y-2 pt-2">
+                  <div className="flex items-center justify-between p-3 rounded-xl bg-cream border border-line-soft">
+                    <span className="text-sm font-medium text-ink">Paperback — $11.99</span>
+                    <a 
+                      href="https://www.amazon.com/dp/B0HTYRV9SR" 
+                      target="_blank" 
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine"
+                    >
+                      <span>Buy on Amazon</span>
+                      <ExternalLink size={12} />
+                    </a>
+                  </div>
+                  <div className="flex items-center justify-between p-3 rounded-xl bg-cream border border-line-soft">
+                    <span className="text-sm font-medium text-ink">Free sample — try 2 puzzles</span>
+                    <a 
+                      href="https://drive.google.com/file/d/13u4BYn5EnnwkEg5sF5SrxCPDUbpNPyol/view?usp=drivesdk" 
+                      target="_blank" 
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine whitespace-nowrap"
+                    >
+                      <span>Download PDF</span>
+                      <ExternalLink size={12} />
+                    </a>
+                  </div>
+                  <div className="flex items-center justify-between p-3 rounded-xl bg-cream border border-line-soft">
+                    <span className="text-sm font-medium text-ink">Walkthrough — inside the book</span>
+                    <a 
+                      href="https://youtu.be/HdMiH4YVDV4" 
+                      target="_blank" 
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine whitespace-nowrap"
+                    >
+                      <span>Watch on YouTube</span>
                       <ExternalLink size={12} />
                     </a>
                   </div>
