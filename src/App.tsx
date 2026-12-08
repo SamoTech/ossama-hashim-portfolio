@@ -216,7 +216,7 @@ export default function App() {
                 <div className="flex items-start justify-between gap-4">
                   <div>
                     <h3 className="text-xl font-serif font-bold text-ink">Mandala Art</h3>
-                    <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-ink text-xs font-mono font-medium">v432.0</span>
+                    <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-ink text-xs font-mono font-medium">v434.0</span>
                   </div>
                   <div className="w-10 h-10 rounded-xl bg-parchment text-pine flex items-center justify-center shrink-0">
                     <BookMarked size={20} />
