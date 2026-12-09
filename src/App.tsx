@@ -494,7 +494,7 @@ export default function App() {
                 </div>
                 <div className="space-y-2 pt-2">
                   <div className="flex items-center justify-between p-3 rounded-xl bg-cream border border-line-soft">
-                    <span className="text-sm font-medium text-ink">Paperback — $7.99</span>
+                    <span className="text-sm font-medium text-ink">Paperback — $9.99</span>
                     <a 
                       href="https://www.amazon.com/dp/B0HP7NBD9V" 
                       target="_blank" 
@@ -557,6 +557,37 @@ export default function App() {
                       className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine whitespace-nowrap"
                     >
                       <span>Watch on YouTube</span>
+                      <ExternalLink size={12} />
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Book 6 */}
+            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
+              <div className="space-y-4">
+                <div className="flex items-start gap-4">
+                  <img
+                    src="/covers/Number-Search-Volume-2.jpg"
+                    alt="Cover of Extra Large Print Number Search Puzzle Book for Seniors: Volume 2"
+                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm"
+                  />
+                  <div className="min-w-0">
+                    <h3 className="text-xl font-serif font-bold text-ink">Extra Large Print Number Search Puzzle Book for Seniors: Volume 2 — 100 All-New Easy-to-Read Number Find Brain Games to Keep Your Mind Sharp</h3>
+                    <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-pine text-xs font-medium">Large-print puzzle book for seniors</span>
+                  </div>
+                </div>
+                <div className="space-y-2 pt-2">
+                  <div className="flex items-center justify-between p-3 rounded-xl bg-cream border border-line-soft">
+                    <span className="text-sm font-medium text-ink">Paperback — $11.99</span>
+                    <a 
+                      href="https://www.amazon.com/dp/B0HV8HMSSB" 
+                      target="_blank" 
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine"
+                    >
+                      <span>Buy on Amazon</span>
                       <ExternalLink size={12} />
                     </a>
                   </div>
