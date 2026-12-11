@@ -223,7 +223,7 @@ export default function App() {
                   </div>
                 </div>
                 <p className="text-moss text-sm leading-relaxed">
-                  Color your calm. Mindful offline-first Android coloring studio featuring non-repeating geometric & floral mandalas with weekly drops, Daily Streak rewards, Symmetry Fill, Eyedropper, Shimmer Finish, 3 export formats, 4 procedural soundscapes, 8 languages.
+                  Color your calm. Mindful offline-first Android coloring studio featuring non-repeating geometric & floral mandalas with weekly drops, Daily Streak rewards, Symmetry Fill, Eyedropper, Shimmer Finish, PNG wallpaper, Instagram post, 9:16 Story, framed print and MP4 timelapse exports, 4 soundscapes (Zen Bowls, Soft Rain, Ocean Waves & Forest Breeze), 13 languages, rated 3+.
                 </p>
               </div>
               <div className="pt-6 mt-6 border-t border-line-soft flex items-center justify-between">
