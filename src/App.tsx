@@ -215,19 +215,19 @@ export default function App() {
               <div className="space-y-4">
                 <div className="flex items-start justify-between gap-4">
                   <div>
-                    <h3 className="text-xl font-serif font-bold text-ink">Mandala Art</h3>
-                    <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-ink text-xs font-mono font-medium">v434.0</span>
+                    <h3 className="text-xl font-serif font-bold text-ink">Mandala Art: Color Book</h3>
+                    <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-ink text-xs font-mono font-medium">v435.0</span>
                   </div>
                   <div className="w-10 h-10 rounded-xl bg-parchment text-pine flex items-center justify-center shrink-0">
                     <BookMarked size={20} />
                   </div>
                 </div>
                 <p className="text-moss text-sm leading-relaxed">
-                  Color your calm. Mindful offline-first Android coloring studio featuring non-repeating geometric & floral mandalas with weekly drops, Daily Streak rewards, Symmetry Fill, Eyedropper, Shimmer Finish, PNG wallpaper, Instagram post, 9:16 Story, framed print and MP4 timelapse exports, 4 soundscapes (Zen Bowls, Soft Rain, Ocean Waves & Forest Breeze), 13 languages, rated 3+.
+                  Color your calm. Mindful offline-first Android coloring studio featuring non-repeating geometric & floral mandalas — 25 new mandalas in v435.0, a Friday Weekly Challenge (finish before Sunday to earn a badge and unlock the exclusive Empress Lotus Medallion), Daily Streak rewards, Symmetry Fill, Eyedropper, Shimmer Finish, PNG wallpaper, Instagram post, 9:16 Story, framed print and MP4 timelapse exports, 4 soundscapes (Zen Bowls, Soft Rain, Ocean Waves & Forest Breeze), 13 languages, rated 3+.
                 </p>
               </div>
               <div className="pt-6 mt-6 border-t border-line-soft flex items-center justify-between">
-                <a href="/mandala/" className="text-xs font-semibold text-leaf hover:text-pine transition-colors">About Mandala Art</a>
+                <a href="/mandala/" className="text-xs font-semibold text-leaf hover:text-pine transition-colors">About Mandala Art: Color Book</a>
                 <a 
                   href="https://play.google.com/store/apps/details?id=com.samotech.mandalaart" 
                   target="_blank" 
@@ -584,6 +584,33 @@ export default function App() {
                     <a 
                       href="https://www.amazon.com/dp/B0HV8HMSSB" 
                       target="_blank" 
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine"
+                    >
+                      <span>Buy on Amazon</span>
+                      <ExternalLink size={12} />
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Book 7 */}
+            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
+              <div className="space-y-4">
+                <div className="min-w-0">
+                  <h3 className="text-xl font-serif font-bold text-ink">Extra Large Print Number Search Puzzle Book for Seniors: Volume 3</h3>
+                  <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-pine text-xs font-medium">Large-print puzzle book for seniors</span>
+                </div>
+                <p className="text-moss text-sm leading-relaxed">
+                  100 brand-new number search puzzles — not one grid repeated from Volume 1 or 2. Extra-large print, four levels from easy warm-ups to eight-direction hunts, solutions for every puzzle, and no arithmetic.
+                </p>
+                <div className="space-y-2 pt-2">
+                  <div className="flex items-center justify-between p-3 rounded-xl bg-cream border border-line-soft">
+                    <span className="text-sm font-medium text-ink">Paperback — $11.99</span>
+                    <a
+                      href="https://www.amazon.com/dp/B0HW2JN5QJ"
+                      target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine"
                     >
