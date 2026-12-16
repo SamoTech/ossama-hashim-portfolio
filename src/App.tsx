@@ -223,7 +223,7 @@ export default function App() {
                   </div>
                 </div>
                 <p className="text-moss text-sm leading-relaxed">
-                  Color your calm. Mindful offline-first Android coloring studio featuring non-repeating geometric & floral mandalas — 25 new mandalas in v435.0, a Friday Weekly Challenge (finish before Sunday to earn a badge and unlock the exclusive Empress Lotus Medallion), Daily Streak rewards, Symmetry Fill, Eyedropper, Shimmer Finish, PNG wallpaper, Instagram post, 9:16 Story, framed print and MP4 timelapse exports, 4 soundscapes (Zen Bowls, Soft Rain, Ocean Waves & Forest Breeze), 13 languages, rated 3+.
+                  Color your calm. Mindful offline-first Android coloring studio featuring non-repeating geometric & floral mandalas — 25 new mandalas in v435.0, a Friday Weekly Challenge (finish before Sunday to earn a badge and unlock the exclusive Empress Lotus Medallion), Daily Streak rewards, Symmetry Fill, Eyedropper, Shimmer Finish, PNG wallpaper, Instagram post, 9:16 Story, framed print and MP4 timelapse exports, 4 soundscapes (Zen Bowls, Soft Rain, Ocean Waves & Forest Breeze), 11 languages, rated 3+.
                 </p>
               </div>
               <div className="pt-6 mt-6 border-t border-line-soft flex items-center justify-between">
@@ -525,7 +525,7 @@ export default function App() {
                 </div>
                 <div className="space-y-2 pt-2">
                   <div className="flex items-center justify-between p-3 rounded-xl bg-cream border border-line-soft">
-                    <span className="text-sm font-medium text-ink">Paperback — $11.99</span>
+                    <span className="text-sm font-medium text-ink">Paperback — $9.99</span>
                     <a 
                       href="https://www.amazon.com/dp/B0HTYRV9SR" 
                       target="_blank" 
