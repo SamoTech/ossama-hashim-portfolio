@@ -216,14 +216,14 @@ export default function App() {
                 <div className="flex items-start justify-between gap-4">
                   <div>
                     <h3 className="text-xl font-serif font-bold text-ink">Mandala Art: Color Book</h3>
-                    <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-ink text-xs font-mono font-medium">v435.0</span>
+                    <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-ink text-xs font-mono font-medium">v442.0</span>
                   </div>
                   <div className="w-10 h-10 rounded-xl bg-parchment text-pine flex items-center justify-center shrink-0">
                     <BookMarked size={20} />
                   </div>
                 </div>
                 <p className="text-moss text-sm leading-relaxed">
-                  Color your calm. Mindful offline-first Android coloring studio featuring non-repeating geometric & floral mandalas — 25 new mandalas in v435.0, a Friday Weekly Challenge (finish before Sunday to earn a badge and unlock the exclusive Empress Lotus Medallion), Daily Streak rewards, Symmetry Fill, Eyedropper, Shimmer Finish, PNG wallpaper, Instagram post, 9:16 Story, framed print and MP4 timelapse exports, 4 soundscapes (Zen Bowls, Soft Rain, Ocean Waves & Forest Breeze), 11 languages, rated 3+.
+                  Color your calm. Mindful offline-first Android coloring studio featuring non-repeating geometric & floral mandalas, color by number, and fifteen new drawings opening every Monday. Turn a finished drawing into a reel of up to 30 seconds, with Daily Streak rewards, Symmetry Fill, Eyedropper, Shimmer Finish, PNG wallpaper, Instagram post, 9:16 Story, framed print and MP4 timelapse exports, and 4 soundscapes (Zen Bowls, Soft Rain, Ocean Waves & Forest Breeze). The app interface is in 11 languages and its Google Play listing is in 87 languages; rated 3+.
                 </p>
               </div>
               <div className="pt-6 mt-6 border-t border-line-soft flex items-center justify-between">
@@ -338,6 +338,38 @@ export default function App() {
               <div className="pt-6 mt-6 border-t border-line-soft flex items-center justify-between">
                 <span className="text-xs font-medium text-moss italic">In Development</span>
                 <span className="text-xs font-medium text-moss">No link available</span>
+              </div>
+            </div>
+
+            {/* App 7: Keep or Cancel */}
+            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
+              <div className="space-y-4">
+                <div className="flex items-start justify-between gap-4">
+                  <div>
+                    <h3 className="text-xl font-serif font-bold text-ink">Keep or Cancel: Trials &amp; Bills</h3>
+                    <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-ink text-xs font-mono font-medium">Closed testing</span>
+                  </div>
+                  <img
+                    src="/apps/keep-or-cancel-icon.svg"
+                    alt="Keep or Cancel app icon"
+                    className="w-10 h-10 rounded-xl shrink-0"
+                  />
+                </div>
+                <p className="text-moss text-sm leading-relaxed">
+                  A reminder before a free trial turns into a bill: alerts 7, 3 and 1 days before, and on the day itself, so you decide to keep or cancel. No account, no ads, no bank login. $4.99 once, free for closed testers while codes last.
+                </p>
+              </div>
+              <div className="pt-6 mt-6 border-t border-line-soft flex items-center justify-between">
+                <span className="text-xs font-medium text-moss">Android 7+</span>
+                <a
+                  href="https://keep-or-cancel.web.app/testers"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 text-sm font-semibold text-leaf hover:text-pine transition-colors"
+                >
+                  <span>Become a tester</span>
+                  <ExternalLink size={14} />
+                </a>
               </div>
             </div>
           </div>
@@ -598,9 +630,16 @@ export default function App() {
             {/* Book 7 */}
             <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
               <div className="space-y-4">
-                <div className="min-w-0">
+                <div className="flex items-start gap-4">
+                  <img
+                    src="/covers/Number-Search-Volume-3.jpg"
+                    alt="Cover of Extra Large Print Number Search Puzzle Book for Seniors: Volume 3"
+                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm"
+                  />
+                  <div className="min-w-0">
                   <h3 className="text-xl font-serif font-bold text-ink">Extra Large Print Number Search Puzzle Book for Seniors: Volume 3</h3>
                   <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-pine text-xs font-medium">Large-print puzzle book for seniors</span>
+                </div>
                 </div>
                 <p className="text-moss text-sm leading-relaxed">
                   100 brand-new number search puzzles — not one grid repeated from Volume 1 or 2. Extra-large print, four levels from easy warm-ups to eight-direction hunts, solutions for every puzzle, and no arithmetic.
@@ -610,6 +649,74 @@ export default function App() {
                     <span className="text-sm font-medium text-ink">Paperback — $11.99</span>
                     <a
                       href="https://www.amazon.com/dp/B0HW2JN5QJ"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine"
+                    >
+                      <span>Buy on Amazon</span>
+                      <ExternalLink size={12} />
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Book 8 */}
+            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
+              <div className="space-y-4">
+                <div className="flex items-start gap-4">
+                  <img
+                    src="/covers/Nostalgic-Seasons-Word-Search.jpg"
+                    alt="Cover of Nostalgic Seasons Large Print Word Search for Seniors"
+                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm"
+                  />
+                  <div className="min-w-0">
+                  <h3 className="text-xl font-serif font-bold text-ink">Nostalgic Seasons Word Search</h3>
+                  <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-pine text-xs font-medium">Word search puzzle book</span>
+                </div>
+                </div>
+                <p className="text-moss text-sm leading-relaxed">
+                  A seasonal word search puzzle book, now live on Amazon.
+                </p>
+                <div className="space-y-2 pt-2">
+                  <div className="flex items-center justify-between p-3 rounded-xl bg-cream border border-line-soft">
+                    <span className="text-sm font-medium text-ink">Paperback — $13.99</span>
+                    <a
+                      href="https://www.amazon.com/dp/B0HW8SH6QH"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine"
+                    >
+                      <span>Buy on Amazon</span>
+                      <ExternalLink size={12} />
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Book 9 */}
+            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
+              <div className="space-y-4">
+                <div className="flex items-start gap-4">
+                  <img
+                    src="/covers/Mark-Her-Absent.jpg"
+                    alt="Cover of Mark Her Absent: A Folk Horror Novella"
+                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm"
+                  />
+                  <div className="min-w-0">
+                  <h3 className="text-xl font-serif font-bold text-ink">Mark Her Absent: A Folk Horror Novella</h3>
+                  <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-pine text-xs font-medium">Folk horror novella</span>
+                </div>
+                </div>
+                <p className="text-moss text-sm leading-relaxed">
+                  Five names on the door. One line left blank.
+                </p>
+                <div className="space-y-2 pt-2">
+                  <div className="flex items-center justify-between p-3 rounded-xl bg-cream border border-line-soft">
+                    <span className="text-sm font-medium text-ink">Kindle — $2.99</span>
+                    <a
+                      href="https://www.amazon.com/dp/B0HWJYN833"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine"
