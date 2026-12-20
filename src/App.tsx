@@ -599,9 +599,7 @@ export default function App() {
                     <h3 className="text-xl font-serif font-bold text-ink">Mandala Art: Color Book</h3>
                     <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-ink text-xs font-mono font-medium">v442.0</span>
                   </div>
-                  <div className="w-10 h-10 rounded-xl bg-parchment text-pine flex items-center justify-center shrink-0">
-                    <BookMarked size={20} />
-                  </div>
+                  <img src="/apps/mandala-icon.png" alt="Mandala Art app icon" width="48" height="48" loading="lazy" className="w-12 h-12 rounded-xl shrink-0" />
                 </div>
                 <p className="text-moss text-sm leading-relaxed">
                   Pick a mandala, make it your own, and color at your pace — freely or by number, offline. Free to start, with ads and optional in-app purchases.
@@ -739,47 +737,6 @@ export default function App() {
                   <span>View on Play Store</span>
                   <ExternalLink size={14} />
                 </a>
-              </div>
-            </div>
-
-            {/* App 5: Dinosaur Coloring Book (app) */}
-            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
-              <div className="space-y-4">
-                <div className="flex items-start justify-between gap-4">
-                  <div>
-                    <h3 className="text-xl font-serif font-bold text-ink">Dinosaur Coloring Book (app)</h3>
-                    <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-ink text-xs font-mono font-medium">v1.0.0</span>
-                  </div>
-                  <div className="w-10 h-10 rounded-xl bg-parchment text-pine flex items-center justify-center shrink-0">
-                    <BookOpen size={20} />
-                  </div>
-                </div>
-                <p className="text-moss text-sm leading-relaxed">
-                  A calm, screen-friendly coloring experience for curious kids and grown-ups.
-                </p>
-              </div>
-              <div className="pt-6 mt-6 border-t border-line-soft flex items-center justify-between">
-                <span className="text-xs font-medium text-moss italic">Coming Soon</span>
-                <span className="text-xs font-medium text-moss">No Play link yet</span>
-              </div>
-            </div>
-
-            {/* App 6: Pixel Art Studio */}
-            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
-              <div className="space-y-4">
-                <div className="flex items-start justify-between gap-4">
-                  <div>
-                    <h3 className="text-xl font-serif font-bold text-ink">Pixel Art Studio</h3>
-                    <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-ink text-xs font-mono font-medium">v1.0.0</span>
-                  </div>
-                  <div className="w-10 h-10 rounded-xl bg-parchment text-pine flex items-center justify-center shrink-0">
-                    <Code2 size={20} />
-                  </div>
-                </div>
-              </div>
-              <div className="pt-6 mt-6 border-t border-line-soft flex items-center justify-between">
-                <span className="text-xs font-medium text-moss italic">In Development</span>
-                <span className="text-xs font-medium text-moss">No link available</span>
               </div>
             </div>
 
