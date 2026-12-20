@@ -30,6 +30,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-cream text-ink font-sans selection:bg-brass selection:text-white">
+      <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:z-[60] focus:bg-pine focus:text-white focus:px-4 focus:py-2">Skip to content</a>
       {/* Top Navigation */}
       <header className="sticky top-0 z-50 bg-cream/85 backdrop-blur-md border-b border-line/80 shadow-xs">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
@@ -39,13 +40,11 @@ export default function App() {
           </a>
 
           {/* Desktop Nav */}
-          <nav className="hidden md:flex items-center gap-8 text-sm font-medium text-moss">
-            <a href="#about" className="hover:text-leaf transition-colors">About</a>
-            <a href="#apps" className="hover:text-leaf transition-colors">Apps</a>
+          <nav aria-label="Primary" className="hidden md:flex items-center gap-8 text-sm font-medium text-moss">
             <a href="#books" className="hover:text-leaf transition-colors">Books</a>
-            <a href="#github" className="hover:text-leaf transition-colors">GitHub</a>
+            <a href="/mandala/" className="hover:text-leaf transition-colors">Mandala Art</a>
+            <a href="#free-samples" className="hover:text-leaf transition-colors">Free Samples</a>
             <a href="#projects" className="hover:text-leaf transition-colors">Projects</a>
-            <a href="#contact" className="hover:text-leaf transition-colors">Contact</a>
           </nav>
 
           {/* Mobile Menu Button */}
@@ -53,6 +52,7 @@ export default function App() {
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             className="md:hidden p-2 rounded-lg text-moss hover:bg-parchment transition-colors"
             aria-label="Toggle Menu"
+            aria-expanded={mobileMenuOpen}
           >
             {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
           </button>
@@ -61,91 +61,101 @@ export default function App() {
         {/* Mobile Navigation Dropdown */}
         {mobileMenuOpen && (
           <div className="md:hidden bg-white border-b border-line px-4 pt-2 pb-6 space-y-3 shadow-lg">
-            <a 
-              href="#about" 
-              onClick={() => setMobileMenuOpen(false)}
-              className="block py-2 text-ink hover:text-leaf font-medium border-b border-line-soft"
-            >
-              About
-            </a>
-            <a 
-              href="#apps" 
-              onClick={() => setMobileMenuOpen(false)}
-              className="block py-2 text-ink hover:text-leaf font-medium border-b border-line-soft"
-            >
-              Apps
-            </a>
-            <a 
-              href="#books" 
-              onClick={() => setMobileMenuOpen(false)}
-              className="block py-2 text-ink hover:text-leaf font-medium border-b border-line-soft"
-            >
-              Books
-            </a>
-            <a 
-              href="#github" 
-              onClick={() => setMobileMenuOpen(false)}
-              className="block py-2 text-ink hover:text-leaf font-medium border-b border-line-soft"
-            >
-              GitHub
-            </a>
-            <a 
-              href="#projects" 
-              onClick={() => setMobileMenuOpen(false)}
-              className="block py-2 text-ink hover:text-leaf font-medium border-b border-line-soft"
-            >
-              Projects
-            </a>
-            <a 
-              href="#contact" 
-              onClick={() => setMobileMenuOpen(false)}
-              className="block py-2 text-ink hover:text-leaf font-medium"
-            >
-              Contact
-            </a>
+            <a href="#books" onClick={() => setMobileMenuOpen(false)} className="block py-3 text-ink hover:text-leaf font-medium border-b border-line-soft">Books</a>
+            <a href="/mandala/" onClick={() => setMobileMenuOpen(false)} className="block py-3 text-ink hover:text-leaf font-medium border-b border-line-soft">Mandala Art</a>
+            <a href="#free-samples" onClick={() => setMobileMenuOpen(false)} className="block py-3 text-ink hover:text-leaf font-medium border-b border-line-soft">Free Samples</a>
+            <a href="#projects" onClick={() => setMobileMenuOpen(false)} className="block py-3 text-ink hover:text-leaf font-medium">Projects</a>
           </div>
         )}
       </header>
 
-      <main className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-24 py-12">
+      <main id="main" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-24 py-12">
         {/* 1. HERO SECTION */}
-        <section className="pt-12 pb-8 text-center sm:text-left flex flex-col sm:flex-row items-center justify-between gap-12">
-          <div className="max-w-2xl space-y-6">
+        <section className="pt-6 pb-2 text-center sm:text-left flex flex-col sm:flex-row items-center justify-between gap-8">
+          <div className="max-w-2xl space-y-5">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-parchment border border-line text-leaf text-xs font-semibold tracking-wide uppercase">
-              <span>Cairo, Egypt</span>
+              <span>Ossama Hashim · Cairo, Egypt</span>
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-serif font-extrabold text-ink tracking-tight leading-tight">
-              Ossama Hashim
+              Books to get lost in. Coloring you can make your own.
             </h1>
-            <p className="text-xl sm:text-2xl text-moss font-normal leading-relaxed">
-              Author, Android developer & open-source builder.
+            <p className="text-lg sm:text-xl text-moss font-normal leading-relaxed">
+              I’m Ossama Hashim, an author and Android developer from Cairo. Explore thrillers, large-print puzzles and kids’ coloring books, or find a moment to unwind with Mandala Art.
             </p>
             <div className="flex flex-wrap items-center justify-center sm:justify-start gap-4 pt-2">
-              <a 
-                href="#books"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-pine hover:bg-pine-deep text-white font-medium shadow-sm transition-colors"
-              >
-                <BookOpen size={18} />
-                <span>Explore Books</span>
-                <ArrowRight size={16} />
+              <a href="#books" className="inline-flex min-h-11 items-center gap-2 px-6 py-3 rounded-xl bg-pine hover:bg-pine-deep text-white font-medium shadow-sm transition-colors">
+                <BookOpen size={18} /><span>Browse books</span><ArrowRight size={16} />
               </a>
-              <a 
-                href="#apps"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white hover:bg-parchment text-ink font-medium border border-line shadow-xs transition-colors"
-              >
-                <Smartphone size={18} />
-                <span>Android Apps</span>
+              <a href="/mandala/" className="inline-flex min-h-11 items-center gap-2 px-6 py-3 rounded-xl bg-white hover:bg-parchment text-ink font-medium border border-line shadow-xs transition-colors">
+                <Smartphone size={18} /><span>Explore Mandala Art</span>
               </a>
             </div>
           </div>
-
           <div className="w-full sm:w-auto flex justify-center">
-            <div className="w-64 h-64 sm:w-72 sm:h-72 rounded-3xl bg-gradient-to-br from-pine to-leaf p-1.5 shadow-xl">
-              <img
-                src="/author-photo.jpg"
-                alt="Ossama Hashim, author and Android developer"
-                className="w-full h-full object-cover rounded-[22px]"
-              />
+            <div className="w-40 h-40 sm:w-64 sm:h-64 lg:w-72 lg:h-72 rounded-3xl bg-gradient-to-br from-pine to-leaf p-1.5 shadow-xl">
+              <img src="/author-photo.jpg" alt="Ossama Hashim, author and Android developer" width="592" height="592" fetchPriority="high" className="w-full h-full object-cover rounded-[22px]" />
+            </div>
+          </div>
+        </section>
+
+        {/* FEATURED WORK */}
+        <section id="featured" className="scroll-mt-24 space-y-8">
+          <div>
+            <h2 className="text-3xl font-serif font-bold text-ink tracking-tight">Featured work</h2>
+            <p className="text-moss mt-2">Start with a free sample, the app, or Chapter 1.</p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <article className="bg-white rounded-2xl border border-line/80 shadow-xs overflow-hidden flex flex-col">
+              <img src="/covers/Number-Search-Puzzle-Book.jpg" alt="Cover of Extra Large Print Number Search Puzzle Book for Seniors" width="850" height="1100" loading="lazy" decoding="async" className="w-full aspect-[4/3] object-cover object-top" />
+              <div className="p-6 flex flex-col gap-3 grow">
+                <h3 className="text-xl font-serif font-bold text-ink">Large-Print Number Search</h3>
+                <p className="text-moss text-sm leading-relaxed grow">Easy-to-read number puzzles. Try two printable puzzles before choosing a volume.</p>
+                <a href="https://drive.google.com/file/d/13u4BYn5EnnwkEg5sF5SrxCPDUbpNPyol/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center justify-center gap-2 px-4 py-2 rounded-xl bg-pine text-white font-medium">Try 2 free puzzles<ExternalLink size={14} /></a>
+                <a href="https://www.amazon.com/dp/B0HTYRV9SR" target="_blank" rel="noopener noreferrer" aria-label="View paperback edition of Extra Large Print Number Search Puzzle Book for Seniors on Amazon" className="text-sm font-semibold text-leaf hover:text-pine">View paperback on Amazon</a>
+              </div>
+            </article>
+            <article className="bg-white rounded-2xl border-2 border-purple-300 shadow-xs overflow-hidden flex flex-col">
+              <img src="/mandala/shot-04.jpg" alt="Mandala Art coloring editor showing a fully colored mandala" width="1440" height="2560" loading="lazy" decoding="async" className="w-full aspect-[4/3] object-cover object-top" />
+              <div className="p-6 flex flex-col gap-3 grow">
+                <h3 className="text-xl font-serif font-bold text-ink">Mandala Art: Color Book</h3>
+                <p className="text-moss text-sm leading-relaxed grow">Pick a mandala, make it your own, and color at your pace. Free to start, with ads and optional purchases.</p>
+                <a href="https://play.google.com/store/apps/details?id=com.samotech.mandalaart" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center justify-center gap-2 px-4 py-2 rounded-xl bg-purple-700 text-white font-medium">Get it on Google Play<ExternalLink size={14} /></a>
+                <a href="/mandala/" className="text-sm font-semibold text-purple-700 hover:text-purple-900">Explore Mandala Art</a>
+              </div>
+            </article>
+            <article className="bg-white rounded-2xl border border-line/80 shadow-xs overflow-hidden flex flex-col">
+              <img src="/covers/The-Names-Beneath-the-Static.jpg" alt="Cover of The Names Beneath the Static" width="600" height="804" loading="lazy" decoding="async" className="w-full aspect-[4/3] object-cover object-top" />
+              <div className="p-6 flex flex-col gap-3 grow">
+                <h3 className="text-xl font-serif font-bold text-ink">The Names Beneath the Static</h3>
+                <p className="text-moss text-sm leading-relaxed grow">A dead radio frequency crackles back to life with a name. Listen to Chapter 1 before you buy.</p>
+                <a href="https://www.youtube.com/watch?v=X3bWQNa-sTo" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center justify-center gap-2 px-4 py-2 rounded-xl bg-pine text-white font-medium">Listen to Chapter 1<ExternalLink size={14} /></a>
+                <a href="https://www.amazon.com/dp/B0HQWJB8SQ" target="_blank" rel="noopener noreferrer" aria-label="View Kindle edition of The Names Beneath the Static on Amazon" className="text-sm font-semibold text-leaf hover:text-pine">View Kindle edition on Amazon</a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        {/* FREE SAMPLES */}
+        <section id="free-samples" className="scroll-mt-24 bg-parchment rounded-3xl p-8 sm:p-10 border border-line shadow-xs space-y-6">
+          <div>
+            <h2 className="text-3xl font-serif font-bold text-ink tracking-tight">Free samples</h2>
+            <p className="text-moss mt-2">Printable files, free to download. No account needed on this site; files open in Google Drive.</p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+            <div className="bg-white rounded-2xl p-6 border border-line-soft flex flex-col gap-3">
+              <h3 className="font-serif font-bold text-ink">2 large-print puzzles</h3>
+              <p className="text-sm text-moss grow">From Extra Large Print Number Search. Print and try them first.</p>
+              <a href="https://drive.google.com/file/d/13u4BYn5EnnwkEg5sF5SrxCPDUbpNPyol/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 font-semibold text-leaf hover:text-pine">Download puzzle sample<ExternalLink size={14} /></a>
+            </div>
+            <div className="bg-white rounded-2xl p-6 border border-line-soft flex flex-col gap-3">
+              <h3 className="font-serif font-bold text-ink">12 coloring pages</h3>
+              <p className="text-sm text-moss grow">Free coloring pages from 3 books, ready to print.</p>
+              <a href="https://drive.google.com/file/d/1d-QVzT2xoBsgjVqVCQlUW9LbgLuZVNVr/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 font-semibold text-leaf hover:text-pine">Download coloring sample<ExternalLink size={14} /></a>
+            </div>
+            <div className="bg-white rounded-2xl p-6 border border-line-soft flex flex-col gap-3">
+              <h3 className="font-serif font-bold text-ink">Chapter 1 audio</h3>
+              <p className="text-sm text-moss grow">Listen to Chapter 1 of The Names Beneath the Static (AI narration).</p>
+              <a href="https://www.youtube.com/watch?v=X3bWQNa-sTo" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 font-semibold text-leaf hover:text-pine">Listen free<ExternalLink size={14} /></a>
             </div>
           </div>
         </section>
@@ -157,7 +167,408 @@ export default function App() {
               Crafting stories and calm Android software
             </h2>
             <p className="text-lg text-ink leading-relaxed font-normal">
-              Ossama Hashim is an author and Android developer from Cairo, Egypt. He writes psychological thrillers, children's coloring books, and large-print puzzle books, builds calm Android apps under the SamoTech studio, and publishes open-source tools on GitHub.
+              Ossama Hashim is an author and Android developer from Cairo, Egypt. He writes psychological thrillers, children's coloring books, and large-print puzzle books, and builds calm Android apps under the SamoTech studio.
+            </p>
+            <p className="flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold">
+              <a href="https://www.amazon.com/author/ossama.hashim" target="_blank" rel="noopener noreferrer" className="text-leaf hover:text-pine">Amazon Author page</a>
+              <a href="https://www.youtube.com/@OssamaHashimAudio" target="_blank" rel="noopener noreferrer" className="text-leaf hover:text-pine">YouTube</a>
+              <a href="https://github.com/SamoTech" target="_blank" rel="noopener noreferrer" className="text-leaf hover:text-pine">GitHub</a>
+            </p>
+          </div>
+        </section>
+
+        {/* 4. BOOKS SECTION */}
+        <section id="books" className="scroll-mt-24 space-y-8">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+            <div>
+              <div className="inline-flex items-center gap-2 text-leaf font-semibold text-sm uppercase tracking-wider">
+                <BookOpen size={16} />
+                <span>Books & Publishing</span>
+              </div>
+              <h2 className="text-3xl font-serif font-bold text-ink tracking-tight mt-1">
+                Published Books
+              </h2>
+            </div>
+            <p className="text-moss text-sm max-w-md">
+              Psychological thrillers, imaginative coloring books, and large-print puzzle books for readers of all ages.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            {/* Book 1 */}
+            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
+              <div className="space-y-4">
+                <div className="flex items-start gap-4">
+                  <img loading="lazy" decoding="async"
+                    src="/covers/The-Names-Beneath-the-Static.jpg"
+                    alt="Cover of The Names Beneath the Static"
+                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm"
+                  />
+                  <div className="min-w-0">
+                    <h3 className="text-xl font-serif font-bold text-ink">The Names Beneath the Static</h3>
+                    <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-pine text-xs font-medium">Psychological thriller</span>
+                  </div>
+                </div>
+                <div className="space-y-2 pt-2">
+                  <div className="flex items-center justify-between p-3 rounded-xl bg-cream border border-line-soft">
+                    <span className="text-sm font-medium text-ink">Kindle edition</span>
+                    <a 
+                      href="https://www.amazon.com/dp/B0HQWJB8SQ" 
+                      aria-label="View paperback edition of The Names Beneath the Static on Amazon"
+                      target="_blank" 
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine"
+                    >
+                      <span>View kindle edition on Amazon</span>
+                      <ExternalLink size={12} />
+                    </a>
+                  </div>
+                  <div className="flex items-center justify-between p-3 rounded-xl bg-cream border border-line-soft">
+                    <span className="text-sm font-medium text-ink">Paperback edition</span>
+                    <a 
+                      href="https://www.amazon.com/dp/B0HQWH7TTK" 
+                      aria-label="View paperback edition of The Names Beneath the Static on Amazon"
+                      target="_blank" 
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine"
+                    >
+                      <span>View paperback on Amazon</span>
+                      <ExternalLink size={12} />
+                    </a>
+                  </div>
+                  <div className="flex items-center justify-between p-3 rounded-xl bg-cream border border-line-soft">
+                    <span className="text-sm font-medium text-ink">Chapter 1 — Free listen (AI narration)</span>
+                    <a 
+                      href="https://www.youtube.com/watch?v=X3bWQNa-sTo" 
+                      target="_blank" 
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine whitespace-nowrap"
+                    >
+                      <span>Listen on YouTube</span>
+                      <ExternalLink size={12} />
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Book 2 */}
+            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
+              <div className="space-y-4">
+                <div className="flex items-start gap-4">
+                  <img loading="lazy" decoding="async"
+                    src="/covers/Egypt-ABC.jpg"
+                    alt="Cover of My First Ancient Egypt ABC & Numbers Adventure"
+                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm"
+                  />
+                  <div className="min-w-0">
+                    <h3 className="text-xl font-serif font-bold text-ink">My First Ancient Egypt ABC & Numbers Adventure</h3>
+                    <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-pine text-xs font-medium">Children's book, ages 3-6</span>
+                  </div>
+                </div>
+                <div className="space-y-2 pt-2">
+                  <div className="flex items-center justify-between p-3 rounded-xl bg-cream border border-line-soft">
+                    <span className="text-sm font-medium text-ink">Paperback edition</span>
+                    <a 
+                      href="https://www.amazon.com/dp/B0HQD85FLN" 
+                      aria-label="View paperback edition of My First Ancient Egypt ABC & Numbers Adventure on Amazon"
+                      target="_blank" 
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine"
+                    >
+                      <span>View paperback on Amazon</span>
+                      <ExternalLink size={12} />
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Book 3 */}
+            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
+              <div className="space-y-4">
+                <div className="flex items-start gap-4">
+                  <img loading="lazy" decoding="async"
+                    src="/covers/Little-Dino-Playtime.jpg"
+                    alt="Cover of Little Dino Playtime"
+                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm"
+                  />
+                  <div className="min-w-0">
+                    <h3 className="text-xl font-serif font-bold text-ink">Little Dino Playtime: Big and Easy Dinosaur Coloring Book for Kids Ages 4-8</h3>
+                    <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-pine text-xs font-medium">Children's coloring book, ages 4-8</span>
+                  </div>
+                </div>
+                <div className="space-y-2 pt-2">
+                  <div className="flex items-center justify-between p-3 rounded-xl bg-cream border border-line-soft">
+                    <span className="text-sm font-medium text-ink">Paperback edition</span>
+                    <a 
+                      href="https://www.amazon.com/dp/B0HP83RCTV" 
+                      aria-label="View paperback edition of Little Dino Playtime: Big and Easy Dinosaur Coloring Book for Kids Ages 4-8 on Amazon"
+                      target="_blank" 
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine"
+                    >
+                      <span>View paperback on Amazon</span>
+                      <ExternalLink size={12} />
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Book 4 */}
+            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
+              <div className="space-y-4">
+                <div className="flex items-start gap-4">
+                  <img loading="lazy" decoding="async"
+                    src="/covers/Dinosaur-Coloring-Book.jpg"
+                    alt="Cover of Dinosaur Coloring Book for Kids Ages 4-8"
+                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm"
+                  />
+                  <div className="min-w-0">
+                    <h3 className="text-xl font-serif font-bold text-ink">Dinosaur Coloring Book for Kids Ages 4-8</h3>
+                    <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-pine text-xs font-medium">Children's coloring book, ages 4-8</span>
+                  </div>
+                </div>
+                <div className="space-y-2 pt-2">
+                  <div className="flex items-center justify-between p-3 rounded-xl bg-cream border border-line-soft">
+                    <span className="text-sm font-medium text-ink">Paperback edition</span>
+                    <a 
+                      href="https://www.amazon.com/dp/B0HP7NBD9V" 
+                      aria-label="View paperback edition of Dinosaur Coloring Book for Kids Ages 4-8 on Amazon"
+                      target="_blank" 
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine"
+                    >
+                      <span>View paperback on Amazon</span>
+                      <ExternalLink size={12} />
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Book 5 */}
+            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
+              <div className="space-y-4">
+                <div className="flex items-start gap-4">
+                  <img loading="lazy" decoding="async"
+                    src="/covers/Number-Search-Puzzle-Book.jpg"
+                    alt="Cover of Extra Large Print Number Search Puzzle Book for Seniors"
+                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm"
+                  />
+                  <div className="min-w-0">
+                    <h3 className="text-xl font-serif font-bold text-ink">Extra Large Print Number Search Puzzle Book for Seniors: 100 Easy-to-Read Number Find Brain Games</h3>
+                    <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-pine text-xs font-medium">Large-print puzzle book for seniors</span>
+                  </div>
+                </div>
+                <div className="space-y-2 pt-2">
+                  <div className="flex items-center justify-between p-3 rounded-xl bg-cream border border-line-soft">
+                    <span className="text-sm font-medium text-ink">Paperback edition</span>
+                    <a 
+                      href="https://www.amazon.com/dp/B0HTYRV9SR" 
+                      aria-label="View paperback edition of Extra Large Print Number Search Puzzle Book for Seniors: 100 Easy-to-Read Number Find Brain Games on Amazon"
+                      target="_blank" 
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine"
+                    >
+                      <span>View paperback on Amazon</span>
+                      <ExternalLink size={12} />
+                    </a>
+                  </div>
+                  <div className="flex items-center justify-between p-3 rounded-xl bg-cream border border-line-soft">
+                    <span className="text-sm font-medium text-ink">Free sample — try 2 puzzles</span>
+                    <a 
+                      href="https://drive.google.com/file/d/13u4BYn5EnnwkEg5sF5SrxCPDUbpNPyol/view?usp=drivesdk" 
+                      target="_blank" 
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine whitespace-nowrap"
+                    >
+                      <span>Download PDF</span>
+                      <ExternalLink size={12} />
+                    </a>
+                  </div>
+                  <div className="flex items-center justify-between p-3 rounded-xl bg-cream border border-line-soft">
+                    <span className="text-sm font-medium text-ink">Walkthrough — inside the book</span>
+                    <a 
+                      href="https://youtu.be/HdMiH4YVDV4" 
+                      target="_blank" 
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine whitespace-nowrap"
+                    >
+                      <span>Watch on YouTube</span>
+                      <ExternalLink size={12} />
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Book 6 */}
+            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
+              <div className="space-y-4">
+                <div className="flex items-start gap-4">
+                  <img loading="lazy" decoding="async"
+                    src="/covers/Number-Search-Volume-2.jpg"
+                    alt="Cover of Extra Large Print Number Search Puzzle Book for Seniors: Volume 2"
+                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm"
+                  />
+                  <div className="min-w-0">
+                    <h3 className="text-xl font-serif font-bold text-ink">Extra Large Print Number Search Puzzle Book for Seniors: Volume 2 — 100 All-New Easy-to-Read Number Find Brain Games to Keep Your Mind Sharp</h3>
+                    <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-pine text-xs font-medium">Large-print puzzle book for seniors</span>
+                  </div>
+                </div>
+                <div className="space-y-2 pt-2">
+                  <div className="flex items-center justify-between p-3 rounded-xl bg-cream border border-line-soft">
+                    <span className="text-sm font-medium text-ink">Paperback edition</span>
+                    <a 
+                      href="https://www.amazon.com/dp/B0HV8HMSSB" 
+                      aria-label="View paperback edition of Extra Large Print Number Search Puzzle Book for Seniors: Volume 2 — 100 All-New Easy-to-Read Number Find Brain Games to Keep Your Mind Sharp on Amazon"
+                      target="_blank" 
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine"
+                    >
+                      <span>View paperback on Amazon</span>
+                      <ExternalLink size={12} />
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Book 7 */}
+            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
+              <div className="space-y-4">
+                <div className="flex items-start gap-4">
+                  <img loading="lazy" decoding="async"
+                    src="/covers/Number-Search-Volume-3.jpg"
+                    alt="Cover of Extra Large Print Number Search Puzzle Book for Seniors: Volume 3"
+                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm"
+                  />
+                  <div className="min-w-0">
+                  <h3 className="text-xl font-serif font-bold text-ink">Extra Large Print Number Search Puzzle Book for Seniors: Volume 3</h3>
+                  <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-pine text-xs font-medium">Large-print puzzle book for seniors</span>
+                </div>
+                </div>
+                <p className="text-moss text-sm leading-relaxed">
+                  100 brand-new number search puzzles — not one grid repeated from Volume 1 or 2. Extra-large print, four levels from easy warm-ups to eight-direction hunts, solutions for every puzzle, and no arithmetic.
+                </p>
+                <div className="space-y-2 pt-2">
+                  <div className="flex items-center justify-between p-3 rounded-xl bg-cream border border-line-soft">
+                    <span className="text-sm font-medium text-ink">Paperback edition</span>
+                    <a
+                      href="https://www.amazon.com/dp/B0HW2JN5QJ"
+                      aria-label="View paperback edition of Extra Large Print Number Search Puzzle Book for Seniors: Volume 3 on Amazon"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine"
+                    >
+                      <span>View paperback on Amazon</span>
+                      <ExternalLink size={12} />
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Book 8 */}
+            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
+              <div className="space-y-4">
+                <div className="flex items-start gap-4">
+                  <img loading="lazy" decoding="async"
+                    src="/covers/Nostalgic-Seasons-Word-Search.jpg"
+                    alt="Cover of Nostalgic Seasons Large Print Word Search for Seniors"
+                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm"
+                  />
+                  <div className="min-w-0">
+                  <h3 className="text-xl font-serif font-bold text-ink">Nostalgic Seasons Word Search</h3>
+                  <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-pine text-xs font-medium">Word search puzzle book</span>
+                </div>
+                </div>
+                <p className="text-moss text-sm leading-relaxed">
+                  A seasonal word search puzzle book, now live on Amazon.
+                </p>
+                <div className="space-y-2 pt-2">
+                  <div className="flex items-center justify-between p-3 rounded-xl bg-cream border border-line-soft">
+                    <span className="text-sm font-medium text-ink">Paperback edition</span>
+                    <a
+                      href="https://www.amazon.com/dp/B0HW8SH6QH"
+                      aria-label="View paperback edition of Nostalgic Seasons Word Search on Amazon"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine"
+                    >
+                      <span>View paperback on Amazon</span>
+                      <ExternalLink size={12} />
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Book 9 */}
+            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
+              <div className="space-y-4">
+                <div className="flex items-start gap-4">
+                  <img loading="lazy" decoding="async"
+                    src="/covers/Mark-Her-Absent.jpg"
+                    alt="Cover of Mark Her Absent: A Folk Horror Novella"
+                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm"
+                  />
+                  <div className="min-w-0">
+                  <h3 className="text-xl font-serif font-bold text-ink">Mark Her Absent: A Folk Horror Novella</h3>
+                  <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-pine text-xs font-medium">Folk horror novella</span>
+                </div>
+                </div>
+                <p className="text-moss text-sm leading-relaxed">
+                  Five names on the door. One line left blank.
+                </p>
+                <div className="space-y-2 pt-2">
+                  <div className="flex items-center justify-between p-3 rounded-xl bg-cream border border-line-soft">
+                    <span className="text-sm font-medium text-ink">Kindle edition</span>
+                    <a
+                      href="https://www.amazon.com/dp/B0HWJYN833"
+                      aria-label="View paperback edition of Mark Her Absent: A Folk Horror Novella on Amazon"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine"
+                    >
+                      <span>View kindle edition on Amazon</span>
+                      <ExternalLink size={12} />
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div className="bg-pine border border-pine rounded-2xl p-6 text-center">
+            <p className="text-cream font-medium">
+              More on Amazon:{' '}
+              <a 
+                href="https://www.amazon.com/author/ossama.hashim" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="text-brass-bright underline font-semibold hover:text-cream inline-flex items-center gap-1 ml-1 break-all"
+              >
+                <span className="min-w-0 break-all">https://www.amazon.com/author/ossama.hashim</span>
+                <ExternalLink size={14} />
+              </a>
+            </p>
+          </div>
+
+          <div className="bg-parchment border border-line rounded-2xl p-6 text-center">
+            <p className="text-ink font-medium">
+              Free coloring pages — 12 pages from 3 books:{' '}
+              <a 
+                href="https://drive.google.com/file/d/1d-QVzT2xoBsgjVqVCQlUW9LbgLuZVNVr/view?usp=drivesdk" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="underline font-semibold hover:text-pine inline-flex items-center gap-1 ml-1"
+              >
+                <span>Download free (Google Drive)</span>
+                <ExternalLink size={14} />
+              </a>
             </p>
           </div>
         </section>
@@ -180,6 +591,67 @@ export default function App() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            {/* App 2: Mandala Art */}
+            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
+              <div className="space-y-4">
+                <div className="flex items-start justify-between gap-4">
+                  <div>
+                    <h3 className="text-xl font-serif font-bold text-ink">Mandala Art: Color Book</h3>
+                    <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-ink text-xs font-mono font-medium">v442.0</span>
+                  </div>
+                  <div className="w-10 h-10 rounded-xl bg-parchment text-pine flex items-center justify-center shrink-0">
+                    <BookMarked size={20} />
+                  </div>
+                </div>
+                <p className="text-moss text-sm leading-relaxed">
+                  Pick a mandala, make it your own, and color at your pace — freely or by number, offline. Free to start, with ads and optional in-app purchases.
+                </p>
+              </div>
+              <div className="pt-6 mt-6 border-t border-line-soft flex items-center justify-between">
+                <a href="/mandala/" className="text-xs font-semibold text-leaf hover:text-pine transition-colors">About Mandala Art: Color Book</a>
+                <a 
+                  href="https://play.google.com/store/apps/details?id=com.samotech.mandalaart" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 text-sm font-semibold text-leaf hover:text-pine transition-colors"
+                >
+                  <span>View on Play Store</span>
+                  <ExternalLink size={14} />
+                </a>
+              </div>
+            </div>
+
+            {/* App 7: Keep or Cancel */}
+            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
+              <div className="space-y-4">
+                <div className="flex items-start justify-between gap-4">
+                  <div>
+                    <h3 className="text-xl font-serif font-bold text-ink">Keep or Cancel: Trials &amp; Bills</h3>
+                    <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-ink text-xs font-mono font-medium">Closed testing</span>
+                  </div>
+                  <img loading="lazy" decoding="async"
+                    src="/apps/keep-or-cancel-icon.svg"
+                    alt="Keep or Cancel app icon"
+                    className="w-10 h-10 rounded-xl shrink-0"
+                  />
+                </div>
+                <p className="text-moss text-sm leading-relaxed">
+                  A reminder before a free trial turns into a bill: alerts 7, 3 and 1 days before, and on the day itself, so you decide to keep or cancel. No account, no ads, no bank login. $4.99 once, free for closed testers while codes last.
+                </p>
+              </div>
+              <div className="pt-6 mt-6 border-t border-line-soft flex items-center justify-between">
+                <span className="text-xs font-medium text-moss">Android 7+</span>
+                <a
+                  href="https://keep-or-cancel.web.app/testers"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 text-sm font-semibold text-leaf hover:text-pine transition-colors"
+                >
+                  <span>Become a tester</span>
+                  <ExternalLink size={14} />
+                </a>
+              </div>
+            </div>
             {/* App 1: Luca Download Manager */}
             <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
               <div className="space-y-4">
@@ -200,36 +672,6 @@ export default function App() {
                 <span className="text-xs font-medium text-moss">Google Play</span>
                 <a 
                   href="https://play.google.com/store/apps/details?id=com.samotech.Lucadownloadmanager" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-sm font-semibold text-leaf hover:text-pine transition-colors"
-                >
-                  <span>View on Play Store</span>
-                  <ExternalLink size={14} />
-                </a>
-              </div>
-            </div>
-
-            {/* App 2: Mandala Art */}
-            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
-              <div className="space-y-4">
-                <div className="flex items-start justify-between gap-4">
-                  <div>
-                    <h3 className="text-xl font-serif font-bold text-ink">Mandala Art: Color Book</h3>
-                    <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-ink text-xs font-mono font-medium">v442.0</span>
-                  </div>
-                  <div className="w-10 h-10 rounded-xl bg-parchment text-pine flex items-center justify-center shrink-0">
-                    <BookMarked size={20} />
-                  </div>
-                </div>
-                <p className="text-moss text-sm leading-relaxed">
-                  Color your calm. Mindful offline-first Android coloring studio featuring non-repeating geometric & floral mandalas, color by number, and fifteen new drawings opening every Monday. Turn a finished drawing into a reel of up to 30 seconds, with Daily Streak rewards, Symmetry Fill, Eyedropper, Shimmer Finish, PNG wallpaper, Instagram post, 9:16 Story, framed print and MP4 timelapse exports, and 4 soundscapes (Zen Bowls, Soft Rain, Ocean Waves & Forest Breeze). The app interface is in 11 languages and its Google Play listing is in 87 languages; rated 3+.
-                </p>
-              </div>
-              <div className="pt-6 mt-6 border-t border-line-soft flex items-center justify-between">
-                <a href="/mandala/" className="text-xs font-semibold text-leaf hover:text-pine transition-colors">About Mandala Art: Color Book</a>
-                <a 
-                  href="https://play.google.com/store/apps/details?id=com.samotech.mandalaart" 
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 text-sm font-semibold text-leaf hover:text-pine transition-colors"
@@ -341,423 +783,6 @@ export default function App() {
               </div>
             </div>
 
-            {/* App 7: Keep or Cancel */}
-            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
-              <div className="space-y-4">
-                <div className="flex items-start justify-between gap-4">
-                  <div>
-                    <h3 className="text-xl font-serif font-bold text-ink">Keep or Cancel: Trials &amp; Bills</h3>
-                    <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-ink text-xs font-mono font-medium">Closed testing</span>
-                  </div>
-                  <img
-                    src="/apps/keep-or-cancel-icon.svg"
-                    alt="Keep or Cancel app icon"
-                    className="w-10 h-10 rounded-xl shrink-0"
-                  />
-                </div>
-                <p className="text-moss text-sm leading-relaxed">
-                  A reminder before a free trial turns into a bill: alerts 7, 3 and 1 days before, and on the day itself, so you decide to keep or cancel. No account, no ads, no bank login. $4.99 once, free for closed testers while codes last.
-                </p>
-              </div>
-              <div className="pt-6 mt-6 border-t border-line-soft flex items-center justify-between">
-                <span className="text-xs font-medium text-moss">Android 7+</span>
-                <a
-                  href="https://keep-or-cancel.web.app/testers"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-sm font-semibold text-leaf hover:text-pine transition-colors"
-                >
-                  <span>Become a tester</span>
-                  <ExternalLink size={14} />
-                </a>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* 4. BOOKS SECTION */}
-        <section id="books" className="scroll-mt-24 space-y-8">
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
-            <div>
-              <div className="inline-flex items-center gap-2 text-leaf font-semibold text-sm uppercase tracking-wider">
-                <BookOpen size={16} />
-                <span>Books & Publishing</span>
-              </div>
-              <h2 className="text-3xl font-serif font-bold text-ink tracking-tight mt-1">
-                Published Books
-              </h2>
-            </div>
-            <p className="text-moss text-sm max-w-md">
-              Psychological thrillers, imaginative coloring books, and large-print puzzle books for readers of all ages.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {/* Book 1 */}
-            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
-              <div className="space-y-4">
-                <div className="flex items-start gap-4">
-                  <img
-                    src="/covers/The-Names-Beneath-the-Static.jpg"
-                    alt="Cover of The Names Beneath the Static"
-                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm"
-                  />
-                  <div className="min-w-0">
-                    <h3 className="text-xl font-serif font-bold text-ink">The Names Beneath the Static</h3>
-                    <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-pine text-xs font-medium">Psychological thriller</span>
-                  </div>
-                </div>
-                <div className="space-y-2 pt-2">
-                  <div className="flex items-center justify-between p-3 rounded-xl bg-cream border border-line-soft">
-                    <span className="text-sm font-medium text-ink">Kindle — $3.99</span>
-                    <a 
-                      href="https://www.amazon.com/dp/B0HQWJB8SQ" 
-                      target="_blank" 
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine"
-                    >
-                      <span>Buy on Amazon</span>
-                      <ExternalLink size={12} />
-                    </a>
-                  </div>
-                  <div className="flex items-center justify-between p-3 rounded-xl bg-cream border border-line-soft">
-                    <span className="text-sm font-medium text-ink">Paperback — $11.99</span>
-                    <a 
-                      href="https://www.amazon.com/dp/B0HQWH7TTK" 
-                      target="_blank" 
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine"
-                    >
-                      <span>Buy on Amazon</span>
-                      <ExternalLink size={12} />
-                    </a>
-                  </div>
-                  <div className="flex items-center justify-between p-3 rounded-xl bg-cream border border-line-soft">
-                    <span className="text-sm font-medium text-ink">Chapter 1 — Free listen (AI narration)</span>
-                    <a 
-                      href="https://www.youtube.com/watch?v=X3bWQNa-sTo" 
-                      target="_blank" 
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine whitespace-nowrap"
-                    >
-                      <span>Listen on YouTube</span>
-                      <ExternalLink size={12} />
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* Book 2 */}
-            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
-              <div className="space-y-4">
-                <div className="flex items-start gap-4">
-                  <img
-                    src="/covers/Egypt-ABC.jpg"
-                    alt="Cover of My First Ancient Egypt ABC & Numbers Adventure"
-                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm"
-                  />
-                  <div className="min-w-0">
-                    <h3 className="text-xl font-serif font-bold text-ink">My First Ancient Egypt ABC & Numbers Adventure</h3>
-                    <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-pine text-xs font-medium">Children's book, ages 3-6</span>
-                  </div>
-                </div>
-                <div className="space-y-2 pt-2">
-                  <div className="flex items-center justify-between p-3 rounded-xl bg-cream border border-line-soft">
-                    <span className="text-sm font-medium text-ink">Paperback — $10.99</span>
-                    <a 
-                      href="https://www.amazon.com/dp/B0HQD85FLN" 
-                      target="_blank" 
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine"
-                    >
-                      <span>Buy on Amazon</span>
-                      <ExternalLink size={12} />
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* Book 3 */}
-            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
-              <div className="space-y-4">
-                <div className="flex items-start gap-4">
-                  <img
-                    src="/covers/Little-Dino-Playtime.jpg"
-                    alt="Cover of Little Dino Playtime"
-                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm"
-                  />
-                  <div className="min-w-0">
-                    <h3 className="text-xl font-serif font-bold text-ink">Little Dino Playtime: Big and Easy Dinosaur Coloring Book for Kids Ages 4-8</h3>
-                    <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-pine text-xs font-medium">Children's coloring book, ages 4-8</span>
-                  </div>
-                </div>
-                <div className="space-y-2 pt-2">
-                  <div className="flex items-center justify-between p-3 rounded-xl bg-cream border border-line-soft">
-                    <span className="text-sm font-medium text-ink">Paperback — $9.99</span>
-                    <a 
-                      href="https://www.amazon.com/dp/B0HP83RCTV" 
-                      target="_blank" 
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine"
-                    >
-                      <span>Buy on Amazon</span>
-                      <ExternalLink size={12} />
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* Book 4 */}
-            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
-              <div className="space-y-4">
-                <div className="flex items-start gap-4">
-                  <img
-                    src="/covers/Dinosaur-Coloring-Book.jpg"
-                    alt="Cover of Dinosaur Coloring Book for Kids Ages 4-8"
-                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm"
-                  />
-                  <div className="min-w-0">
-                    <h3 className="text-xl font-serif font-bold text-ink">Dinosaur Coloring Book for Kids Ages 4-8</h3>
-                    <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-pine text-xs font-medium">Children's coloring book, ages 4-8</span>
-                  </div>
-                </div>
-                <div className="space-y-2 pt-2">
-                  <div className="flex items-center justify-between p-3 rounded-xl bg-cream border border-line-soft">
-                    <span className="text-sm font-medium text-ink">Paperback — $9.99</span>
-                    <a 
-                      href="https://www.amazon.com/dp/B0HP7NBD9V" 
-                      target="_blank" 
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine"
-                    >
-                      <span>Buy on Amazon</span>
-                      <ExternalLink size={12} />
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* Book 5 */}
-            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
-              <div className="space-y-4">
-                <div className="flex items-start gap-4">
-                  <img
-                    src="/covers/Number-Search-Puzzle-Book.jpg"
-                    alt="Cover of Extra Large Print Number Search Puzzle Book for Seniors"
-                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm"
-                  />
-                  <div className="min-w-0">
-                    <h3 className="text-xl font-serif font-bold text-ink">Extra Large Print Number Search Puzzle Book for Seniors: 100 Easy-to-Read Number Find Brain Games</h3>
-                    <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-pine text-xs font-medium">Large-print puzzle book for seniors</span>
-                  </div>
-                </div>
-                <div className="space-y-2 pt-2">
-                  <div className="flex items-center justify-between p-3 rounded-xl bg-cream border border-line-soft">
-                    <span className="text-sm font-medium text-ink">Paperback — $9.99</span>
-                    <a 
-                      href="https://www.amazon.com/dp/B0HTYRV9SR" 
-                      target="_blank" 
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine"
-                    >
-                      <span>Buy on Amazon</span>
-                      <ExternalLink size={12} />
-                    </a>
-                  </div>
-                  <div className="flex items-center justify-between p-3 rounded-xl bg-cream border border-line-soft">
-                    <span className="text-sm font-medium text-ink">Free sample — try 2 puzzles</span>
-                    <a 
-                      href="https://drive.google.com/file/d/13u4BYn5EnnwkEg5sF5SrxCPDUbpNPyol/view?usp=drivesdk" 
-                      target="_blank" 
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine whitespace-nowrap"
-                    >
-                      <span>Download PDF</span>
-                      <ExternalLink size={12} />
-                    </a>
-                  </div>
-                  <div className="flex items-center justify-between p-3 rounded-xl bg-cream border border-line-soft">
-                    <span className="text-sm font-medium text-ink">Walkthrough — inside the book</span>
-                    <a 
-                      href="https://youtu.be/HdMiH4YVDV4" 
-                      target="_blank" 
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine whitespace-nowrap"
-                    >
-                      <span>Watch on YouTube</span>
-                      <ExternalLink size={12} />
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* Book 6 */}
-            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
-              <div className="space-y-4">
-                <div className="flex items-start gap-4">
-                  <img
-                    src="/covers/Number-Search-Volume-2.jpg"
-                    alt="Cover of Extra Large Print Number Search Puzzle Book for Seniors: Volume 2"
-                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm"
-                  />
-                  <div className="min-w-0">
-                    <h3 className="text-xl font-serif font-bold text-ink">Extra Large Print Number Search Puzzle Book for Seniors: Volume 2 — 100 All-New Easy-to-Read Number Find Brain Games to Keep Your Mind Sharp</h3>
-                    <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-pine text-xs font-medium">Large-print puzzle book for seniors</span>
-                  </div>
-                </div>
-                <div className="space-y-2 pt-2">
-                  <div className="flex items-center justify-between p-3 rounded-xl bg-cream border border-line-soft">
-                    <span className="text-sm font-medium text-ink">Paperback — $11.99</span>
-                    <a 
-                      href="https://www.amazon.com/dp/B0HV8HMSSB" 
-                      target="_blank" 
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine"
-                    >
-                      <span>Buy on Amazon</span>
-                      <ExternalLink size={12} />
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* Book 7 */}
-            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
-              <div className="space-y-4">
-                <div className="flex items-start gap-4">
-                  <img
-                    src="/covers/Number-Search-Volume-3.jpg"
-                    alt="Cover of Extra Large Print Number Search Puzzle Book for Seniors: Volume 3"
-                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm"
-                  />
-                  <div className="min-w-0">
-                  <h3 className="text-xl font-serif font-bold text-ink">Extra Large Print Number Search Puzzle Book for Seniors: Volume 3</h3>
-                  <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-pine text-xs font-medium">Large-print puzzle book for seniors</span>
-                </div>
-                </div>
-                <p className="text-moss text-sm leading-relaxed">
-                  100 brand-new number search puzzles — not one grid repeated from Volume 1 or 2. Extra-large print, four levels from easy warm-ups to eight-direction hunts, solutions for every puzzle, and no arithmetic.
-                </p>
-                <div className="space-y-2 pt-2">
-                  <div className="flex items-center justify-between p-3 rounded-xl bg-cream border border-line-soft">
-                    <span className="text-sm font-medium text-ink">Paperback — $11.99</span>
-                    <a
-                      href="https://www.amazon.com/dp/B0HW2JN5QJ"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine"
-                    >
-                      <span>Buy on Amazon</span>
-                      <ExternalLink size={12} />
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* Book 8 */}
-            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
-              <div className="space-y-4">
-                <div className="flex items-start gap-4">
-                  <img
-                    src="/covers/Nostalgic-Seasons-Word-Search.jpg"
-                    alt="Cover of Nostalgic Seasons Large Print Word Search for Seniors"
-                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm"
-                  />
-                  <div className="min-w-0">
-                  <h3 className="text-xl font-serif font-bold text-ink">Nostalgic Seasons Word Search</h3>
-                  <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-pine text-xs font-medium">Word search puzzle book</span>
-                </div>
-                </div>
-                <p className="text-moss text-sm leading-relaxed">
-                  A seasonal word search puzzle book, now live on Amazon.
-                </p>
-                <div className="space-y-2 pt-2">
-                  <div className="flex items-center justify-between p-3 rounded-xl bg-cream border border-line-soft">
-                    <span className="text-sm font-medium text-ink">Paperback — $13.99</span>
-                    <a
-                      href="https://www.amazon.com/dp/B0HW8SH6QH"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine"
-                    >
-                      <span>Buy on Amazon</span>
-                      <ExternalLink size={12} />
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* Book 9 */}
-            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
-              <div className="space-y-4">
-                <div className="flex items-start gap-4">
-                  <img
-                    src="/covers/Mark-Her-Absent.jpg"
-                    alt="Cover of Mark Her Absent: A Folk Horror Novella"
-                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm"
-                  />
-                  <div className="min-w-0">
-                  <h3 className="text-xl font-serif font-bold text-ink">Mark Her Absent: A Folk Horror Novella</h3>
-                  <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-pine text-xs font-medium">Folk horror novella</span>
-                </div>
-                </div>
-                <p className="text-moss text-sm leading-relaxed">
-                  Five names on the door. One line left blank.
-                </p>
-                <div className="space-y-2 pt-2">
-                  <div className="flex items-center justify-between p-3 rounded-xl bg-cream border border-line-soft">
-                    <span className="text-sm font-medium text-ink">Kindle — $2.99</span>
-                    <a
-                      href="https://www.amazon.com/dp/B0HWJYN833"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine"
-                    >
-                      <span>Buy on Amazon</span>
-                      <ExternalLink size={12} />
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div className="bg-pine border border-pine rounded-2xl p-6 text-center">
-            <p className="text-cream font-medium">
-              More on Amazon:{' '}
-              <a 
-                href="https://www.amazon.com/author/ossama.hashim" 
-                target="_blank" 
-                rel="noopener noreferrer"
-                className="text-brass-bright underline font-semibold hover:text-cream inline-flex items-center gap-1 ml-1 break-all"
-              >
-                <span className="min-w-0 break-all">https://www.amazon.com/author/ossama.hashim</span>
-                <ExternalLink size={14} />
-              </a>
-            </p>
-          </div>
-
-          <div className="bg-parchment border border-line rounded-2xl p-6 text-center">
-            <p className="text-ink font-medium">
-              Free coloring pages — 12 pages from 3 books:{' '}
-              <a 
-                href="https://drive.google.com/file/d/1d-QVzT2xoBsgjVqVCQlUW9LbgLuZVNVr/view?usp=drivesdk" 
-                target="_blank" 
-                rel="noopener noreferrer"
-                className="underline font-semibold hover:text-pine inline-flex items-center gap-1 ml-1"
-              >
-                <span>Download free (Google Drive)</span>
-                <ExternalLink size={14} />
-              </a>
-            </p>
           </div>
         </section>
 
@@ -1064,12 +1089,12 @@ export default function App() {
               <div className="space-y-1">
                 <p className="text-xs font-semibold uppercase tracking-wider text-moss">All Links Hub</p>
                 <a 
-                  href="https://linktr.ee/ossamahashimbooks" 
+                  href="https://ossama-hashim.web.app/links/" 
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="text-base font-medium text-leaf hover:underline inline-flex items-center gap-1.5 break-words"
                 >
-                  <span>https://linktr.ee/ossamahashimbooks</span>
+                  <span>https://ossama-hashim.web.app/links/</span>
                   <ExternalLink size={14} />
                 </a>
               </div>
