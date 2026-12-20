@@ -214,7 +214,7 @@ export default function App() {
                     <span className="text-sm font-medium text-ink">Kindle edition</span>
                     <a 
                       href="https://www.amazon.com/dp/B0HQWJB8SQ" 
-                      aria-label="View paperback edition of The Names Beneath the Static on Amazon"
+                      aria-label="View Kindle edition of The Names Beneath the Static on Amazon"
                       target="_blank" 
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine"
@@ -528,7 +528,7 @@ export default function App() {
                     <span className="text-sm font-medium text-ink">Kindle edition</span>
                     <a
                       href="https://www.amazon.com/dp/B0HWJYN833"
-                      aria-label="View paperback edition of Mark Her Absent: A Folk Horror Novella on Amazon"
+                      aria-label="View Kindle edition of Mark Her Absent: A Folk Horror Novella on Amazon"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine"
