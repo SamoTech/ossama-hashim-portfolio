@@ -19,23 +19,208 @@
     <meta name="twitter:title" content="Ossama Hashim — Author & Android Developer" />
     <meta name="twitter:description" content="Ossama Hashim writes thrillers, children’s books, and large-print number search puzzle books and builds Android apps, including Mandala Art: Color Book. Explore his books, apps, and open-source projects." />
     <meta name="twitter:image" content="https://ossama-hashim.web.app/og-image.jpg" />
+    <meta name="twitter:image:alt" content="Ossama Hashim, author and Android developer, with Number Search, Mandala Art and The Names Beneath the Static" />
     <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Ossama Hashim",
-        "url": "https://ossama-hashim.web.app/",
-        "jobTitle": "Author and Android Developer",
-        "description": "Author of the psychological thriller The Names Beneath the Static, children's coloring books, and large-print number search puzzle books; Android developer of the Mandala Art: Color Book coloring app; open-source builder.",
-        "knowsAbout": ["Psychological thrillers", "Children's coloring books", "Large-print number search puzzles", "Android development", "Mandala coloring", "Open source"],
-        "sameAs": [
-          "https://www.amazon.com/author/ossama.hashim",
-          "https://github.com/SamoTech",
-          "https://www.facebook.com/ossama.hashim",
-          "https://www.instagram.com/ossama.hashim",
-          "https://www.youtube.com/@OssamaHashimAudio"
-        ]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://ossama-hashim.web.app/#website",
+      "url": "https://ossama-hashim.web.app/",
+      "name": "Ossama Hashim",
+      "inLanguage": "en",
+      "description": "Ossama Hashim writes thrillers, children’s books, and large-print number search puzzle books and builds Android apps, including Mandala Art: Color Book. Explore his books, apps, and open-source projects.",
+      "author": {
+        "@id": "https://ossama-hashim.web.app/#person"
+      },
+      "publisher": {
+        "@id": "https://ossama-hashim.web.app/#person"
       }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://ossama-hashim.web.app/#person",
+      "name": "Ossama Hashim",
+      "url": "https://ossama-hashim.web.app/",
+      "jobTitle": "Author and Android Developer",
+      "description": "Author of the psychological thriller The Names Beneath the Static, children's coloring books, and large-print number search puzzle books; Android developer of the Mandala Art: Color Book coloring app; open-source builder.",
+      "knowsAbout": [
+        "Psychological thrillers",
+        "Children's coloring books",
+        "Large-print number search puzzles",
+        "Android development",
+        "Mandala coloring",
+        "Open source"
+      ],
+      "sameAs": [
+        "https://www.amazon.com/author/ossama.hashim",
+        "https://github.com/SamoTech",
+        "https://www.facebook.com/ossama.hashim",
+        "https://www.instagram.com/ossama.hashim",
+        "https://www.youtube.com/@OssamaHashimAudio"
+      ]
+    },
+    {
+      "@type": "Book",
+      "name": "The Names Beneath the Static",
+      "genre": "Psychological thriller",
+      "bookFormat": [
+        "https://schema.org/EBook",
+        "https://schema.org/Paperback"
+      ],
+      "url": "https://www.amazon.com/dp/B0HQWJB8SQ",
+      "image": "https://ossama-hashim.web.app/covers/The-Names-Beneath-the-Static.jpg",
+      "author": {
+        "@id": "https://ossama-hashim.web.app/#person"
+      }
+    },
+    {
+      "@type": "Book",
+      "name": "My First Ancient Egypt ABC & Numbers Adventure",
+      "genre": "Children's book, ages 3-6",
+      "bookFormat": "https://schema.org/Paperback",
+      "url": "https://www.amazon.com/dp/B0HQD85FLN",
+      "image": "https://ossama-hashim.web.app/covers/Egypt-ABC.jpg",
+      "author": {
+        "@id": "https://ossama-hashim.web.app/#person"
+      }
+    },
+    {
+      "@type": "Book",
+      "name": "Little Dino Playtime: Big and Easy Dinosaur Coloring Book for Kids Ages 4-8",
+      "genre": "Children's coloring book, ages 4-8",
+      "bookFormat": "https://schema.org/Paperback",
+      "url": "https://www.amazon.com/dp/B0HP83RCTV",
+      "image": "https://ossama-hashim.web.app/covers/Little-Dino-Playtime.jpg",
+      "author": {
+        "@id": "https://ossama-hashim.web.app/#person"
+      }
+    },
+    {
+      "@type": "Book",
+      "name": "Dinosaur Coloring Book for Kids Ages 4-8",
+      "genre": "Children's coloring book, ages 4-8",
+      "bookFormat": "https://schema.org/Paperback",
+      "url": "https://www.amazon.com/dp/B0HP7NBD9V",
+      "image": "https://ossama-hashim.web.app/covers/Dinosaur-Coloring-Book.jpg",
+      "author": {
+        "@id": "https://ossama-hashim.web.app/#person"
+      }
+    },
+    {
+      "@type": "Book",
+      "name": "Extra Large Print Number Search Puzzle Book for Seniors: 100 Easy-to-Read Number Find Brain Games",
+      "genre": "Large-print puzzle book for seniors",
+      "bookFormat": "https://schema.org/Paperback",
+      "url": "https://www.amazon.com/dp/B0HTYRV9SR",
+      "image": "https://ossama-hashim.web.app/covers/Number-Search-Puzzle-Book.jpg",
+      "author": {
+        "@id": "https://ossama-hashim.web.app/#person"
+      }
+    },
+    {
+      "@type": "Book",
+      "name": "Extra Large Print Number Search Puzzle Book for Seniors: Volume 2 — 100 All-New Easy-to-Read Number Find Brain Games to Keep Your Mind Sharp",
+      "genre": "Large-print puzzle book for seniors",
+      "bookFormat": "https://schema.org/Paperback",
+      "url": "https://www.amazon.com/dp/B0HV8HMSSB",
+      "image": "https://ossama-hashim.web.app/covers/Number-Search-Volume-2.jpg",
+      "author": {
+        "@id": "https://ossama-hashim.web.app/#person"
+      }
+    },
+    {
+      "@type": "Book",
+      "name": "Extra Large Print Number Search Puzzle Book for Seniors: Volume 3",
+      "genre": "Large-print puzzle book for seniors",
+      "bookFormat": "https://schema.org/Paperback",
+      "url": "https://www.amazon.com/dp/B0HW2JN5QJ",
+      "image": "https://ossama-hashim.web.app/covers/Number-Search-Volume-3.jpg",
+      "author": {
+        "@id": "https://ossama-hashim.web.app/#person"
+      }
+    },
+    {
+      "@type": "Book",
+      "name": "Nostalgic Seasons Word Search",
+      "genre": "Word search puzzle book",
+      "bookFormat": "https://schema.org/Paperback",
+      "url": "https://www.amazon.com/dp/B0HW8SH6QH",
+      "image": "https://ossama-hashim.web.app/covers/Nostalgic-Seasons-Word-Search.jpg",
+      "author": {
+        "@id": "https://ossama-hashim.web.app/#person"
+      }
+    },
+    {
+      "@type": "Book",
+      "name": "Mark Her Absent: A Folk Horror Novella",
+      "genre": "Folk horror novella",
+      "bookFormat": "https://schema.org/EBook",
+      "url": "https://www.amazon.com/dp/B0HWJYN833",
+      "image": "https://ossama-hashim.web.app/covers/Mark-Her-Absent.jpg",
+      "author": {
+        "@id": "https://ossama-hashim.web.app/#person"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://ossama-hashim.web.app/#faq",
+      "url": "https://ossama-hashim.web.app/#faq",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Who is Ossama Hashim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ossama Hashim is an author and Android developer from Cairo, Egypt. He writes psychological thrillers, children's coloring books, and large-print puzzle books, and builds calm Android apps under the SamoTech studio."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What books has Ossama Hashim published?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "His published books include the psychological thriller The Names Beneath the Static, the folk horror novella Mark Her Absent, children's books such as My First Ancient Egypt ABC & Numbers Adventure and the dinosaur coloring books, and the Extra Large Print Number Search Puzzle Book for Seniors volumes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are there free samples?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. You can download 2 large-print puzzles and 12 coloring pages from 3 books, and listen to Chapter 1 of The Names Beneath the Static. No account is needed on this site; the files open in Google Drive."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is Mandala Art?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mandala Art: Color Book is a relaxing mandala coloring app for Android. It is free to start, with ads and optional purchases, and no account is needed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can I buy the books?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The books are sold on Amazon in Kindle and paperback editions, depending on the title. Each book on this page links to its Amazon edition, and the links page collects the books, free samples and the app in one place."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I contact Ossama Hashim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For SamoTech app support and inquiries, email ossam.hashim@gmail.com."
+          }
+        }
+      ]
+    }
+  ]
+}
     </script>
     <meta name="msvalidate.01" content="448600B37512F22BEE78B0AFBBF421E2" />
     <meta name="google-site-verification" content="8qD7o_2GC28v7Jo6wfBWt1Iz6BFdL_D7xmoYpix_cec" />

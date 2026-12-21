@@ -1007,6 +1007,43 @@ export default function App() {
           </div>
         </section>
 
+        {/* FAQ SECTION */}
+        <section id="faq" className="scroll-mt-24 bg-white rounded-3xl p-8 sm:p-12 border border-line/80 shadow-xs space-y-6">
+          <h2 className="text-3xl font-serif font-bold text-ink tracking-tight">Frequently asked questions</h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div>
+              <h3 className="text-lg font-serif font-bold text-ink">Who is Ossama Hashim?</h3>
+              <p className="text-moss mt-1 leading-relaxed">Ossama Hashim is an author and Android developer from Cairo, Egypt. He writes psychological thrillers, children's coloring books, and large-print puzzle books, and builds calm Android apps under the SamoTech studio.</p>
+            </div>
+            <div>
+              <h3 className="text-lg font-serif font-bold text-ink">What books has Ossama Hashim published?</h3>
+              <p className="text-moss mt-1 leading-relaxed">His published books include the psychological thriller The Names Beneath the Static, the folk horror novella Mark Her Absent, children's books such as My First Ancient Egypt ABC & Numbers Adventure and the dinosaur coloring books, and the Extra Large Print Number Search Puzzle Book for Seniors volumes.</p>
+            </div>
+            <div>
+              <h3 className="text-lg font-serif font-bold text-ink">Are there free samples?</h3>
+              <p className="text-moss mt-1 leading-relaxed">Yes. You can download 2 large-print puzzles and 12 coloring pages from 3 books, and listen to Chapter 1 of The Names Beneath the Static. No account is needed on this site; the files open in Google Drive.</p>
+            </div>
+            <div>
+              <h3 className="text-lg font-serif font-bold text-ink">What is Mandala Art?</h3>
+              <p className="text-moss mt-1 leading-relaxed">Mandala Art: Color Book is a relaxing mandala coloring app for Android. It is free to start, with ads and optional purchases, and no account is needed.</p>
+            </div>
+            <div>
+              <h3 className="text-lg font-serif font-bold text-ink">Where can I buy the books?</h3>
+              <p className="text-moss mt-1 leading-relaxed">The books are sold on Amazon in Kindle and paperback editions, depending on the title. Each book on this page links to its Amazon edition, and the links page collects the books, free samples and the app in one place.</p>
+            </div>
+            <div>
+              <h3 className="text-lg font-serif font-bold text-ink">How can I contact Ossama Hashim?</h3>
+              <p className="text-moss mt-1 leading-relaxed">For SamoTech app support and inquiries, email ossam.hashim@gmail.com.</p>
+            </div>
+          </div>
+          <p className="flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold">
+            <a href="#books" className="text-leaf hover:text-pine">Published books</a>
+            <a href="#free-samples" className="text-leaf hover:text-pine">Free samples</a>
+            <a href="/mandala/" className="text-leaf hover:text-pine">Mandala Art</a>
+            <a href="/links/" className="text-leaf hover:text-pine">All links</a>
+          </p>
+        </section>
+
         {/* 6. CONTACT SECTION */}
         <section id="contact" className="scroll-mt-24 bg-white rounded-3xl p-8 sm:p-12 border border-line/80 shadow-xs space-y-8">
           <div>
@@ -1166,6 +1203,14 @@ export default function App() {
       <footer className="bg-pine border-t border-brass/40 mt-24 py-8">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-cream/75">
           <p>© {new Date().getFullYear()} Ossama Hashim. All rights reserved.</p>
+          <nav aria-label="Site" className="flex flex-wrap gap-x-4 gap-y-1">
+            <a href="#books" className="hover:text-cream">Books</a>
+            <a href="#free-samples" className="hover:text-cream">Free Samples</a>
+            <a href="/mandala/" className="hover:text-cream">Mandala Art</a>
+            <a href="#apps" className="hover:text-cream">Apps</a>
+            <a href="#faq" className="hover:text-cream">FAQ</a>
+            <a href="/links/" className="hover:text-cream">All Links</a>
+          </nav>
           <p className="font-mono text-xs">Author, Android Developer & Open-Source Builder</p>
         </div>
       </footer>
