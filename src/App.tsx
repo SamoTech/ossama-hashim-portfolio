@@ -597,7 +597,7 @@ export default function App() {
                 <div className="flex items-start justify-between gap-4">
                   <div>
                     <h3 className="text-xl font-serif font-bold text-ink">Mandala Art: Color Book</h3>
-                    <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-ink text-xs font-mono font-medium">v442.0</span>
+                    <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-ink text-xs font-mono font-medium">v443.0</span>
                   </div>
                   <img src="/apps/mandala-icon.png" alt="Mandala Art app icon" width="48" height="48" loading="lazy" className="w-12 h-12 rounded-xl shrink-0" />
                 </div>
