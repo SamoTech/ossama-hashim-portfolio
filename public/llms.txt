@@ -6,6 +6,10 @@
 - [Home](https://ossama-hashim.web.app/): Books, free samples, Android apps, open-source projects and frequently asked questions.
 - [All links](https://ossama-hashim.web.app/links/): Books, free printable samples, Chapter 1 audio, and Mandala Art in one place.
 - [Mandala Art](https://ossama-hashim.web.app/mandala/): Mandala Art: Color Book, a relaxing mandala coloring app for Android, free to start with ads and optional in-app purchases.
+- [VitalDiary](https://ossama-hashim.web.app/vitaldiary/): VitalDiary: Wellness Journal, a manual wellness journal for Android (daily notes, water, walks, sleep). Not a medical device. Arabic: https://ossama-hashim.web.app/ar/vitaldiary/ Closed Beta (live on Google Play for invited testers): https://ossama-hashim.web.app/vitaldiary/beta/
+- [Free samples](https://ossama-hashim.web.app/samples/): 2 large-print puzzles, 12 coloring pages and Chapter 1 audio.
+- [Windows support](https://ossama-hashim.web.app/work/): Remote Windows support and Group Policy and Intune hardening.
+- Book pages: each title has its own page under https://ossama-hashim.web.app/books/
 - [Amazon Author page](https://www.amazon.com/author/ossama.hashim): Kindle and paperback editions of the books.
 
 ## Books
@@ -17,7 +21,7 @@
 - Nostalgic Seasons Word Search: word search puzzle book, paperback.
 
 ## Free samples
-- 2 large-print puzzles and 12 coloring pages from 3 books, free to download; files open in Google Drive.
+- 2 large-print puzzles and 12 coloring pages from 3 books, free to download.
 - Chapter 1 of The Names Beneath the Static, free to listen on YouTube.
 
 ## Contact
