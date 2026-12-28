@@ -4,6 +4,7 @@
  */
 
 import React, { useState } from 'react';
+import EmailCapture from './components/EmailCapture';
 import { 
   BookOpen, 
   Smartphone, 
@@ -23,7 +24,17 @@ import {
   FileText,
   Download
 } from 'lucide-react';
-import GitHubStats from './components/GitHubStats';
+
+
+function responsiveSrcSet(src: string, widths: number[], extension: 'webp' | 'jpg') {
+  const slash = src.lastIndexOf('/');
+  const dot = src.lastIndexOf('.');
+  const directory = src.slice(0, slash);
+  const stem = src.slice(slash + 1, dot);
+  return widths
+    .map((width) => `${directory}/responsive/${stem}-${width}.${extension} ${width}w`)
+    .join(', ');
+}
 
 export default function App() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -44,7 +55,7 @@ export default function App() {
             <a href="#books" className="hover:text-leaf transition-colors">Books</a>
             <a href="/mandala/" className="hover:text-leaf transition-colors">Mandala Art</a>
             <a href="#free-samples" className="hover:text-leaf transition-colors">Free Samples</a>
-            <a href="#projects" className="hover:text-leaf transition-colors">Projects</a>
+            <a href="/projects/" className="hover:text-leaf transition-colors">Projects</a>
           </nav>
 
           {/* Mobile Menu Button */}
@@ -64,14 +75,14 @@ export default function App() {
             <a href="#books" onClick={() => setMobileMenuOpen(false)} className="block py-3 text-ink hover:text-leaf font-medium border-b border-line-soft">Books</a>
             <a href="/mandala/" onClick={() => setMobileMenuOpen(false)} className="block py-3 text-ink hover:text-leaf font-medium border-b border-line-soft">Mandala Art</a>
             <a href="#free-samples" onClick={() => setMobileMenuOpen(false)} className="block py-3 text-ink hover:text-leaf font-medium border-b border-line-soft">Free Samples</a>
-            <a href="#projects" onClick={() => setMobileMenuOpen(false)} className="block py-3 text-ink hover:text-leaf font-medium">Projects</a>
+            <a href="/projects/" onClick={() => setMobileMenuOpen(false)} className="block py-3 text-ink hover:text-leaf font-medium">Projects</a>
           </div>
         )}
       </header>
 
-      <main id="main" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-24 py-12">
+      <main id="main" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12 sm:space-y-24 py-6 sm:py-12">
         {/* 1. HERO SECTION */}
-        <section className="pt-6 pb-2 text-center sm:text-left flex flex-col sm:flex-row items-center justify-between gap-8">
+        <section className="pt-2 sm:pt-6 pb-2 text-center sm:text-left flex flex-col sm:flex-row items-center justify-between gap-8">
           <div className="max-w-2xl space-y-5">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-parchment border border-line text-leaf text-xs font-semibold tracking-wide uppercase">
               <span>Ossama Hashim · Cairo, Egypt</span>
@@ -93,38 +104,38 @@ export default function App() {
           </div>
           <div className="w-full sm:w-auto flex justify-center">
             <div className="w-40 h-40 sm:w-64 sm:h-64 lg:w-72 lg:h-72 rounded-3xl bg-gradient-to-br from-pine to-leaf p-1.5 shadow-xl">
-              <img src="/author-photo.jpg" alt="Ossama Hashim, author and Android developer" width="592" height="592" fetchPriority="high" className="w-full h-full object-cover rounded-[22px]" />
+              <picture className="contents"><source type="image/webp" srcSet={responsiveSrcSet("/author-photo.jpg", [192, 384], "webp")} sizes="(min-width: 1024px) 288px, (min-width: 640px) 256px, 160px" /><img src="/author-photo.jpg" alt="Ossama Hashim, author and Android developer" width="592" height="592" fetchPriority="high" className="w-full h-full object-cover rounded-[22px]" srcSet={responsiveSrcSet("/author-photo.jpg", [192, 384], "jpg")} sizes="(min-width: 1024px) 288px, (min-width: 640px) 256px, 160px" /></picture>
             </div>
           </div>
         </section>
 
         {/* FEATURED WORK */}
-        <section id="featured" className="scroll-mt-24 space-y-8">
+        <section id="featured" className="scroll-mt-24 space-y-6 sm:space-y-8">
           <div>
             <h2 className="text-3xl font-serif font-bold text-ink tracking-tight">Featured work</h2>
             <p className="text-moss mt-2">Start with a free sample, the app, or Chapter 1.</p>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6">
             <article className="bg-white rounded-2xl border border-line/80 shadow-xs overflow-hidden flex flex-col">
-              <img src="/covers/Number-Search-Puzzle-Book.jpg" alt="Cover of Extra Large Print Number Search Puzzle Book for Seniors" width="850" height="1100" loading="lazy" decoding="async" className="w-full aspect-[4/3] object-cover object-top" />
+              <picture className="contents"><source type="image/webp" srcSet={responsiveSrcSet("/covers/Number-Search-Puzzle-Book.jpg", [384, 768], "webp")} sizes="(min-width: 768px) 352px, calc(100vw - 32px)" /><img src="/covers/Number-Search-Puzzle-Book.jpg" alt="Cover of Extra Large Print Number Search Puzzle Book for Seniors" width="850" height="1100" loading="lazy" decoding="async" className="w-full aspect-[4/3] object-cover object-top" srcSet={responsiveSrcSet("/covers/Number-Search-Puzzle-Book.jpg", [384, 768], "jpg")} sizes="(min-width: 768px) 352px, calc(100vw - 32px)" /></picture>
               <div className="p-6 flex flex-col gap-3 grow">
                 <h3 className="text-xl font-serif font-bold text-ink">Large-Print Number Search</h3>
                 <p className="text-moss text-sm leading-relaxed grow">Easy-to-read number puzzles. Try two printable puzzles before choosing a volume.</p>
-                <a href="https://drive.google.com/file/d/13u4BYn5EnnwkEg5sF5SrxCPDUbpNPyol/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center justify-center gap-2 px-4 py-2 rounded-xl bg-pine text-white font-medium">Try 2 free puzzles<ExternalLink size={14} /></a>
+                <a href="/samples/number-search-printable-sample.pdf" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center justify-center gap-2 px-4 py-2 rounded-xl bg-pine text-white font-medium">Try 2 free puzzles<ExternalLink size={14} /></a>
                 <a href="https://www.amazon.com/dp/B0HTYRV9SR" target="_blank" rel="noopener noreferrer" aria-label="View paperback edition of Extra Large Print Number Search Puzzle Book for Seniors on Amazon" className="text-sm font-semibold text-leaf hover:text-pine">View paperback on Amazon</a>
               </div>
             </article>
             <article className="bg-white rounded-2xl border-2 border-purple-300 shadow-xs overflow-hidden flex flex-col">
-              <img src="/mandala/shot-04.jpg" alt="Mandala Art coloring editor showing a fully colored mandala" width="1440" height="2560" loading="lazy" decoding="async" className="w-full aspect-[4/3] object-cover object-top" />
+              <picture className="contents"><source type="image/webp" srcSet={responsiveSrcSet("/mandala/shot-04.jpg", [384, 768], "webp")} sizes="(min-width: 768px) 352px, calc(100vw - 32px)" /><img src="/mandala/shot-04.jpg" alt="Mandala Art coloring editor showing a fully colored mandala" width="1440" height="2560" loading="lazy" decoding="async" className="w-full aspect-[4/3] object-cover object-top" srcSet={responsiveSrcSet("/mandala/shot-04.jpg", [384, 768], "jpg")} sizes="(min-width: 768px) 352px, calc(100vw - 32px)" /></picture>
               <div className="p-6 flex flex-col gap-3 grow">
                 <h3 className="text-xl font-serif font-bold text-ink">Mandala Art: Color Book</h3>
-                <p className="text-moss text-sm leading-relaxed grow">Pick a mandala, make it your own, and color at your pace. Free to start, with ads and optional purchases.</p>
+                <p className="text-moss text-sm leading-relaxed grow">Pick a mandala, make it your own, and color at your pace. Free to start, with ads and optional purchases. Latest version 445.0.</p>
                 <a href="https://play.google.com/store/apps/details?id=com.samotech.mandalaart" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center justify-center gap-2 px-4 py-2 rounded-xl bg-purple-700 text-white font-medium">Get it on Google Play<ExternalLink size={14} /></a>
                 <a href="/mandala/" className="text-sm font-semibold text-purple-700 hover:text-purple-900">Explore Mandala Art</a>
               </div>
             </article>
             <article className="bg-white rounded-2xl border border-line/80 shadow-xs overflow-hidden flex flex-col">
-              <img src="/covers/The-Names-Beneath-the-Static.jpg" alt="Cover of The Names Beneath the Static" width="600" height="804" loading="lazy" decoding="async" className="w-full aspect-[4/3] object-cover object-top" />
+              <picture className="contents"><source type="image/webp" srcSet={responsiveSrcSet("/covers/The-Names-Beneath-the-Static.jpg", [384], "webp")} sizes="(min-width: 768px) 352px, calc(100vw - 32px)" /><img src="/covers/The-Names-Beneath-the-Static.jpg" alt="Cover of The Names Beneath the Static" width="600" height="804" loading="lazy" decoding="async" className="w-full aspect-[4/3] object-cover object-top" srcSet={responsiveSrcSet("/covers/The-Names-Beneath-the-Static.jpg", [384], "jpg")} sizes="(min-width: 768px) 352px, calc(100vw - 32px)" /></picture>
               <div className="p-6 flex flex-col gap-3 grow">
                 <h3 className="text-xl font-serif font-bold text-ink">The Names Beneath the Static</h3>
                 <p className="text-moss text-sm leading-relaxed grow">A dead radio frequency crackles back to life with a name. Listen to Chapter 1 before you buy.</p>
@@ -136,21 +147,21 @@ export default function App() {
         </section>
 
         {/* FREE SAMPLES */}
-        <section id="free-samples" className="scroll-mt-24 bg-parchment rounded-3xl p-8 sm:p-10 border border-line shadow-xs space-y-6">
+        <section id="free-samples" className="scroll-mt-24 bg-parchment rounded-3xl p-6 sm:p-10 border border-line shadow-xs space-y-6">
           <div>
             <h2 className="text-3xl font-serif font-bold text-ink tracking-tight">Free samples</h2>
-            <p className="text-moss mt-2">Printable files, free to download. No account needed on this site; files open in Google Drive.</p>
+            <p className="text-moss mt-2">Printable files, free to download. No account needed.</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
             <div className="bg-white rounded-2xl p-6 border border-line-soft flex flex-col gap-3">
               <h3 className="font-serif font-bold text-ink">2 large-print puzzles</h3>
               <p className="text-sm text-moss grow">From Extra Large Print Number Search. Print and try them first.</p>
-              <a href="https://drive.google.com/file/d/13u4BYn5EnnwkEg5sF5SrxCPDUbpNPyol/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 font-semibold text-leaf hover:text-pine">Download puzzle sample<ExternalLink size={14} /></a>
+              <a href="/samples/number-search-printable-sample.pdf" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 font-semibold text-leaf hover:text-pine">Download puzzle sample<ExternalLink size={14} /></a>
             </div>
             <div className="bg-white rounded-2xl p-6 border border-line-soft flex flex-col gap-3">
               <h3 className="font-serif font-bold text-ink">12 coloring pages</h3>
               <p className="text-sm text-moss grow">Free coloring pages from 3 books, ready to print.</p>
-              <a href="https://drive.google.com/file/d/1d-QVzT2xoBsgjVqVCQlUW9LbgLuZVNVr/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 font-semibold text-leaf hover:text-pine">Download coloring sample<ExternalLink size={14} /></a>
+              <a href="/samples/free-coloring-pages.pdf" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 font-semibold text-leaf hover:text-pine">Download coloring sample<ExternalLink size={14} /></a>
             </div>
             <div className="bg-white rounded-2xl p-6 border border-line-soft flex flex-col gap-3">
               <h3 className="font-serif font-bold text-ink">Chapter 1 audio</h3>
@@ -158,10 +169,12 @@ export default function App() {
               <a href="https://www.youtube.com/watch?v=X3bWQNa-sTo" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 font-semibold text-leaf hover:text-pine">Listen free<ExternalLink size={14} /></a>
             </div>
           </div>
+          <EmailCapture />
+          <p className="text-sm font-semibold"><a href="/samples/" className="text-leaf hover:text-pine">See all free samples</a></p>
         </section>
 
         {/* 2. ABOUT SECTION */}
-        <section id="about" className="scroll-mt-24 bg-white rounded-3xl p-8 sm:p-12 border border-line/80 shadow-xs">
+        <section id="about" className="scroll-mt-24 bg-white rounded-3xl p-6 sm:p-12 border border-line/80 shadow-xs">
           <div className="max-w-3xl space-y-6">
             <h2 className="text-3xl font-serif font-bold text-ink tracking-tight">
               Crafting stories and calm Android software
@@ -178,7 +191,7 @@ export default function App() {
         </section>
 
         {/* 4. BOOKS SECTION */}
-        <section id="books" className="scroll-mt-24 space-y-8">
+        <section id="books" className="scroll-mt-24 space-y-6 sm:space-y-8">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
             <div>
               <div className="inline-flex items-center gap-2 text-leaf font-semibold text-sm uppercase tracking-wider">
@@ -194,18 +207,18 @@ export default function App() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
             {/* Book 1 */}
-            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
+            <div className="bg-white rounded-2xl p-4 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
               <div className="space-y-4">
                 <div className="flex items-start gap-4">
-                  <img loading="lazy" decoding="async"
+                  <picture className="contents"><source type="image/webp" srcSet={responsiveSrcSet("/covers/The-Names-Beneath-the-Static.jpg", [96, 192, 384], "webp")} sizes="(min-width: 640px) 112px, 96px" /><img width="96" height="128" loading="lazy" decoding="async"
                     src="/covers/The-Names-Beneath-the-Static.jpg"
                     alt="Cover of The Names Beneath the Static"
-                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm"
-                  />
+                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm" srcSet={responsiveSrcSet("/covers/The-Names-Beneath-the-Static.jpg", [96, 192, 384], "jpg")} sizes="(min-width: 640px) 112px, 96px" /></picture>
                   <div className="min-w-0">
                     <h3 className="text-xl font-serif font-bold text-ink">The Names Beneath the Static</h3>
+                    <a href="/books/the-names-beneath-the-static/" className="ml-2 text-xs font-semibold text-leaf hover:text-pine">Book details</a>
                     <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-pine text-xs font-medium">Psychological thriller</span>
                   </div>
                 </div>
@@ -253,16 +266,16 @@ export default function App() {
             </div>
 
             {/* Book 2 */}
-            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
+            <div className="bg-white rounded-2xl p-4 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
               <div className="space-y-4">
                 <div className="flex items-start gap-4">
-                  <img loading="lazy" decoding="async"
+                  <picture className="contents"><source type="image/webp" srcSet={responsiveSrcSet("/covers/Egypt-ABC.jpg", [96, 192, 384, 768], "webp")} sizes="(min-width: 640px) 112px, 96px" /><img width="96" height="128" loading="lazy" decoding="async"
                     src="/covers/Egypt-ABC.jpg"
                     alt="Cover of My First Ancient Egypt ABC & Numbers Adventure"
-                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm"
-                  />
+                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm" srcSet={responsiveSrcSet("/covers/Egypt-ABC.jpg", [96, 192, 384, 768], "jpg")} sizes="(min-width: 640px) 112px, 96px" /></picture>
                   <div className="min-w-0">
                     <h3 className="text-xl font-serif font-bold text-ink">My First Ancient Egypt ABC & Numbers Adventure</h3>
+                    <a href="/books/my-first-ancient-egypt-abc-and-numbers-adventure/" className="ml-2 text-xs font-semibold text-leaf hover:text-pine">Book details</a>
                     <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-pine text-xs font-medium">Children's book, ages 3-6</span>
                   </div>
                 </div>
@@ -285,16 +298,16 @@ export default function App() {
             </div>
 
             {/* Book 3 */}
-            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
+            <div className="bg-white rounded-2xl p-4 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
               <div className="space-y-4">
                 <div className="flex items-start gap-4">
-                  <img loading="lazy" decoding="async"
+                  <picture className="contents"><source type="image/webp" srcSet={responsiveSrcSet("/covers/Little-Dino-Playtime.jpg", [96, 192, 384], "webp")} sizes="(min-width: 640px) 112px, 96px" /><img width="96" height="128" loading="lazy" decoding="async"
                     src="/covers/Little-Dino-Playtime.jpg"
                     alt="Cover of Little Dino Playtime"
-                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm"
-                  />
+                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm" srcSet={responsiveSrcSet("/covers/Little-Dino-Playtime.jpg", [96, 192, 384], "jpg")} sizes="(min-width: 640px) 112px, 96px" /></picture>
                   <div className="min-w-0">
                     <h3 className="text-xl font-serif font-bold text-ink">Little Dino Playtime: Big and Easy Dinosaur Coloring Book for Kids Ages 4-8</h3>
+                    <a href="/books/little-dino-playtime/" className="ml-2 text-xs font-semibold text-leaf hover:text-pine">Book details</a>
                     <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-pine text-xs font-medium">Children's coloring book, ages 4-8</span>
                   </div>
                 </div>
@@ -317,16 +330,16 @@ export default function App() {
             </div>
 
             {/* Book 4 */}
-            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
+            <div className="bg-white rounded-2xl p-4 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
               <div className="space-y-4">
                 <div className="flex items-start gap-4">
-                  <img loading="lazy" decoding="async"
+                  <picture className="contents"><source type="image/webp" srcSet={responsiveSrcSet("/covers/Dinosaur-Coloring-Book.jpg", [96, 192, 384], "webp")} sizes="(min-width: 640px) 112px, 96px" /><img width="96" height="128" loading="lazy" decoding="async"
                     src="/covers/Dinosaur-Coloring-Book.jpg"
                     alt="Cover of Dinosaur Coloring Book for Kids Ages 4-8"
-                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm"
-                  />
+                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm" srcSet={responsiveSrcSet("/covers/Dinosaur-Coloring-Book.jpg", [96, 192, 384], "jpg")} sizes="(min-width: 640px) 112px, 96px" /></picture>
                   <div className="min-w-0">
                     <h3 className="text-xl font-serif font-bold text-ink">Dinosaur Coloring Book for Kids Ages 4-8</h3>
+                    <a href="/books/dinosaur-coloring-book-for-kids-ages-4-8/" className="ml-2 text-xs font-semibold text-leaf hover:text-pine">Book details</a>
                     <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-pine text-xs font-medium">Children's coloring book, ages 4-8</span>
                   </div>
                 </div>
@@ -349,16 +362,16 @@ export default function App() {
             </div>
 
             {/* Book 5 */}
-            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
+            <div className="bg-white rounded-2xl p-4 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
               <div className="space-y-4">
                 <div className="flex items-start gap-4">
-                  <img loading="lazy" decoding="async"
+                  <picture className="contents"><source type="image/webp" srcSet={responsiveSrcSet("/covers/Number-Search-Puzzle-Book.jpg", [96, 192, 384, 768], "webp")} sizes="(min-width: 640px) 112px, 96px" /><img width="96" height="128" loading="lazy" decoding="async"
                     src="/covers/Number-Search-Puzzle-Book.jpg"
                     alt="Cover of Extra Large Print Number Search Puzzle Book for Seniors"
-                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm"
-                  />
+                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm" srcSet={responsiveSrcSet("/covers/Number-Search-Puzzle-Book.jpg", [96, 192, 384, 768], "jpg")} sizes="(min-width: 640px) 112px, 96px" /></picture>
                   <div className="min-w-0">
                     <h3 className="text-xl font-serif font-bold text-ink">Extra Large Print Number Search Puzzle Book for Seniors: 100 Easy-to-Read Number Find Brain Games</h3>
+                    <a href="/books/extra-large-print-number-search-volume-1/" className="ml-2 text-xs font-semibold text-leaf hover:text-pine">Book details</a>
                     <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-pine text-xs font-medium">Large-print puzzle book for seniors</span>
                   </div>
                 </div>
@@ -379,7 +392,7 @@ export default function App() {
                   <div className="flex items-center justify-between p-3 rounded-xl bg-cream border border-line-soft">
                     <span className="text-sm font-medium text-ink">Free sample — try 2 puzzles</span>
                     <a 
-                      href="https://drive.google.com/file/d/13u4BYn5EnnwkEg5sF5SrxCPDUbpNPyol/view?usp=drivesdk" 
+                      href="/samples/number-search-printable-sample.pdf" 
                       target="_blank" 
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine whitespace-nowrap"
@@ -405,16 +418,16 @@ export default function App() {
             </div>
 
             {/* Book 6 */}
-            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
+            <div className="bg-white rounded-2xl p-4 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
               <div className="space-y-4">
                 <div className="flex items-start gap-4">
-                  <img loading="lazy" decoding="async"
+                  <picture className="contents"><source type="image/webp" srcSet={responsiveSrcSet("/covers/Number-Search-Volume-2.jpg", [96, 192, 384, 768], "webp")} sizes="(min-width: 640px) 112px, 96px" /><img width="96" height="128" loading="lazy" decoding="async"
                     src="/covers/Number-Search-Volume-2.jpg"
                     alt="Cover of Extra Large Print Number Search Puzzle Book for Seniors: Volume 2"
-                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm"
-                  />
+                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm" srcSet={responsiveSrcSet("/covers/Number-Search-Volume-2.jpg", [96, 192, 384, 768], "jpg")} sizes="(min-width: 640px) 112px, 96px" /></picture>
                   <div className="min-w-0">
                     <h3 className="text-xl font-serif font-bold text-ink">Extra Large Print Number Search Puzzle Book for Seniors: Volume 2 — 100 All-New Easy-to-Read Number Find Brain Games to Keep Your Mind Sharp</h3>
+                    <a href="/books/extra-large-print-number-search-volume-2/" className="ml-2 text-xs font-semibold text-leaf hover:text-pine">Book details</a>
                     <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-pine text-xs font-medium">Large-print puzzle book for seniors</span>
                   </div>
                 </div>
@@ -437,16 +450,16 @@ export default function App() {
             </div>
 
             {/* Book 7 */}
-            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
+            <div className="bg-white rounded-2xl p-4 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
               <div className="space-y-4">
                 <div className="flex items-start gap-4">
-                  <img loading="lazy" decoding="async"
+                  <picture className="contents"><source type="image/webp" srcSet={responsiveSrcSet("/covers/Number-Search-Volume-3.jpg", [96, 192, 384, 768], "webp")} sizes="(min-width: 640px) 112px, 96px" /><img width="96" height="128" loading="lazy" decoding="async"
                     src="/covers/Number-Search-Volume-3.jpg"
                     alt="Cover of Extra Large Print Number Search Puzzle Book for Seniors: Volume 3"
-                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm"
-                  />
+                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm" srcSet={responsiveSrcSet("/covers/Number-Search-Volume-3.jpg", [96, 192, 384, 768], "jpg")} sizes="(min-width: 640px) 112px, 96px" /></picture>
                   <div className="min-w-0">
                   <h3 className="text-xl font-serif font-bold text-ink">Extra Large Print Number Search Puzzle Book for Seniors: Volume 3</h3>
+                    <a href="/books/extra-large-print-number-search-volume-3/" className="ml-2 text-xs font-semibold text-leaf hover:text-pine">Book details</a>
                   <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-pine text-xs font-medium">Large-print puzzle book for seniors</span>
                 </div>
                 </div>
@@ -472,16 +485,16 @@ export default function App() {
             </div>
 
             {/* Book 8 */}
-            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
+            <div className="bg-white rounded-2xl p-4 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
               <div className="space-y-4">
                 <div className="flex items-start gap-4">
-                  <img loading="lazy" decoding="async"
+                  <picture className="contents"><source type="image/webp" srcSet={responsiveSrcSet("/covers/Nostalgic-Seasons-Word-Search.jpg", [96, 192, 384, 768], "webp")} sizes="(min-width: 640px) 112px, 96px" /><img width="96" height="128" loading="lazy" decoding="async"
                     src="/covers/Nostalgic-Seasons-Word-Search.jpg"
                     alt="Cover of Nostalgic Seasons Large Print Word Search for Seniors"
-                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm"
-                  />
+                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm" srcSet={responsiveSrcSet("/covers/Nostalgic-Seasons-Word-Search.jpg", [96, 192, 384, 768], "jpg")} sizes="(min-width: 640px) 112px, 96px" /></picture>
                   <div className="min-w-0">
                   <h3 className="text-xl font-serif font-bold text-ink">Nostalgic Seasons Word Search</h3>
+                    <a href="/books/nostalgic-seasons-word-search/" className="ml-2 text-xs font-semibold text-leaf hover:text-pine">Book details</a>
                   <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-pine text-xs font-medium">Word search puzzle book</span>
                 </div>
                 </div>
@@ -507,16 +520,16 @@ export default function App() {
             </div>
 
             {/* Book 9 */}
-            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
+            <div className="bg-white rounded-2xl p-4 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
               <div className="space-y-4">
                 <div className="flex items-start gap-4">
-                  <img loading="lazy" decoding="async"
+                  <picture className="contents"><source type="image/webp" srcSet={responsiveSrcSet("/covers/Mark-Her-Absent.jpg", [96, 192, 384, 768], "webp")} sizes="(min-width: 640px) 112px, 96px" /><img width="96" height="128" loading="lazy" decoding="async"
                     src="/covers/Mark-Her-Absent.jpg"
                     alt="Cover of Mark Her Absent: A Folk Horror Novella"
-                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm"
-                  />
+                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm" srcSet={responsiveSrcSet("/covers/Mark-Her-Absent.jpg", [96, 192, 384, 768], "jpg")} sizes="(min-width: 640px) 112px, 96px" /></picture>
                   <div className="min-w-0">
                   <h3 className="text-xl font-serif font-bold text-ink">Mark Her Absent: A Folk Horror Novella</h3>
+                    <a href="/books/mark-her-absent/" className="ml-2 text-xs font-semibold text-leaf hover:text-pine">Book details</a>
                   <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-pine text-xs font-medium">Folk horror novella</span>
                 </div>
                 </div>
@@ -561,12 +574,12 @@ export default function App() {
             <p className="text-ink font-medium">
               Free coloring pages — 12 pages from 3 books:{' '}
               <a 
-                href="https://drive.google.com/file/d/1d-QVzT2xoBsgjVqVCQlUW9LbgLuZVNVr/view?usp=drivesdk" 
+                href="/samples/free-coloring-pages.pdf" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="underline font-semibold hover:text-pine inline-flex items-center gap-1 ml-1"
               >
-                <span>Download free (Google Drive)</span>
+                <span>Download free PDF</span>
                 <ExternalLink size={14} />
               </a>
             </p>
@@ -574,7 +587,7 @@ export default function App() {
         </section>
 
         {/* 3. ANDROID APPS SECTION */}
-        <section id="apps" className="scroll-mt-24 space-y-8">
+        <section id="apps" className="scroll-mt-24 space-y-6 sm:space-y-8">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
             <div>
               <div className="inline-flex items-center gap-2 text-leaf font-semibold text-sm uppercase tracking-wider">
@@ -590,16 +603,16 @@ export default function App() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
             {/* App 2: Mandala Art */}
-            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
+            <div className="bg-white rounded-2xl p-4 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
               <div className="space-y-4">
                 <div className="flex items-start justify-between gap-4">
                   <div>
                     <h3 className="text-xl font-serif font-bold text-ink">Mandala Art: Color Book</h3>
-                    <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-ink text-xs font-mono font-medium">v443.0</span>
+                    <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-ink text-xs font-mono font-medium">v445.0</span>
                   </div>
-                  <img src="/apps/mandala-icon.png" alt="Mandala Art app icon" width="48" height="48" loading="lazy" className="w-12 h-12 rounded-xl shrink-0" />
+                  <picture className="contents"><source type="image/webp" srcSet={responsiveSrcSet("/apps/mandala-icon.png", [96, 192], "webp")} sizes="48px" /><img src="/apps/mandala-icon.png" alt="Mandala Art app icon" width="48" height="48" loading="lazy" className="w-12 h-12 rounded-xl shrink-0" srcSet={responsiveSrcSet("/apps/mandala-icon.png", [96, 192], "jpg")} sizes="48px" /></picture>
                 </div>
                 <p className="text-moss text-sm leading-relaxed">
                   Pick a mandala, make it your own, and color at your pace — freely or by number, offline. Free to start, with ads and optional in-app purchases.
@@ -620,7 +633,7 @@ export default function App() {
             </div>
 
             {/* App 7: Keep or Cancel */}
-            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
+            <div className="bg-white rounded-2xl p-4 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
               <div className="space-y-4">
                 <div className="flex items-start justify-between gap-4">
                   <div>
@@ -650,8 +663,27 @@ export default function App() {
                 </a>
               </div>
             </div>
+            {/* App: VitalDiary */}
+            <div className="bg-white rounded-2xl p-4 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
+              <div className="space-y-4">
+                <div className="flex items-start justify-between gap-4">
+                  <div>
+                    <h3 className="text-xl font-serif font-bold text-ink">VitalDiary: Wellness Journal</h3>
+                    <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-ink text-xs font-mono font-medium">Android</span>
+                  </div>
+                  <img loading="lazy" decoding="async" src="/vitaldiary/icon-512.png" alt="VitalDiary app icon" width="48" height="48" className="w-12 h-12 rounded-xl shrink-0" />
+                </div>
+                <p className="text-moss text-sm leading-relaxed">
+                  A manual wellness journal: type in daily notes, water, walks and sleep, and review them in a calm history. Not a medical device — it does not measure, diagnose or treat anything.
+                </p>
+              </div>
+              <div className="pt-6 mt-6 border-t border-line-soft flex items-center justify-between gap-4">
+                <a href="/vitaldiary/" className="text-xs font-semibold text-leaf hover:text-pine transition-colors">About VitalDiary</a>
+                <a href="/ar/vitaldiary/" className="text-sm font-semibold text-leaf hover:text-pine transition-colors">بالعربية</a>
+              </div>
+            </div>
             {/* App 1: Luca Download Manager */}
-            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
+            <div className="bg-white rounded-2xl p-4 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
               <div className="space-y-4">
                 <div className="flex items-start justify-between gap-4">
                   <div>
@@ -667,21 +699,13 @@ export default function App() {
                 </p>
               </div>
               <div className="pt-6 mt-6 border-t border-line-soft flex items-center justify-between">
-                <span className="text-xs font-medium text-moss">Google Play</span>
-                <a 
-                  href="https://play.google.com/store/apps/details?id=com.samotech.Lucadownloadmanager" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-sm font-semibold text-leaf hover:text-pine transition-colors"
-                >
-                  <span>View on Play Store</span>
-                  <ExternalLink size={14} />
-                </a>
+                <span className="text-xs font-medium text-moss">Android</span>
+                <span className="inline-flex items-center rounded-full bg-parchment px-3 py-1 text-sm font-semibold text-moss">Closed testing</span>
               </div>
             </div>
 
             {/* App 3: SamoTech Multi Model Chat */}
-            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
+            <div className="bg-white rounded-2xl p-4 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
               <div className="space-y-4">
                 <div className="flex items-start justify-between gap-4">
                   <div>
@@ -697,21 +721,13 @@ export default function App() {
                 </p>
               </div>
               <div className="pt-6 mt-6 border-t border-line-soft flex items-center justify-between">
-                <span className="text-xs font-medium text-moss">Google Play</span>
-                <a 
-                  href="https://play.google.com/store/apps/details?id=com.samotech.samotechmultimodelchat" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-sm font-semibold text-leaf hover:text-pine transition-colors"
-                >
-                  <span>View on Play Store</span>
-                  <ExternalLink size={14} />
-                </a>
+                <span className="text-xs font-medium text-moss">Android</span>
+                <span className="inline-flex items-center rounded-full bg-parchment px-3 py-1 text-sm font-semibold text-moss">Closed testing</span>
               </div>
             </div>
 
             {/* App 4: Egypt Travel Guide */}
-            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
+            <div className="bg-white rounded-2xl p-4 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
               <div className="space-y-4">
                 <div className="flex items-start justify-between gap-4">
                   <div>
@@ -727,288 +743,58 @@ export default function App() {
                 </p>
               </div>
               <div className="pt-6 mt-6 border-t border-line-soft flex items-center justify-between">
-                <span className="text-xs font-medium text-moss">Google Play</span>
-                <a 
-                  href="https://play.google.com/store/apps/details?id=com.samotech.museum" 
-                  target="_blank" 
+                <span className="text-xs font-medium text-moss">Android</span>
+                <span className="inline-flex items-center rounded-full bg-parchment px-3 py-1 text-sm font-semibold text-moss">Closed testing</span>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        {/* TOOLS */}
+        <section id="tools" className="scroll-mt-24 space-y-6 sm:space-y-8">
+          <div>
+            <h2 className="text-3xl font-serif font-bold text-ink tracking-tight">Tools</h2>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
+            <div className="bg-white rounded-2xl p-4 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
+              <div className="space-y-4">
+                <h3 className="text-xl font-serif font-bold text-ink">PolicyForge</h3>
+                <p className="text-moss text-sm leading-relaxed">
+                  Windows security policy intelligence - 207 Group Policy, registry, PowerShell and Intune mappings, plus a free read-only Windows audit
+                </p>
+              </div>
+              <div className="pt-6 mt-6 border-t border-line-soft flex items-center justify-between gap-4">
+                <a href="/work/" className="text-xs font-semibold text-leaf hover:text-pine transition-colors">Windows support &amp; hardening</a>
+                <a
+                  href="https://ms-gpo.vercel.app/"
+                  target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 text-sm font-semibold text-leaf hover:text-pine transition-colors"
                 >
-                  <span>View on Play Store</span>
+                  <span>Open PolicyForge</span>
                   <ExternalLink size={14} />
                 </a>
               </div>
             </div>
-
+<div className="bg-white rounded-2xl p-4 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow"><div className="space-y-4"><h3 className="text-xl font-serif font-bold text-ink">PriceHub Egypt</h3><p className="text-moss text-sm leading-relaxed">Compare mobile and electronics prices across Egyptian stores.</p></div><div className="pt-6 mt-6 border-t border-line-soft flex items-center justify-between gap-4"><span className="text-xs font-medium text-moss">Web tool</span><a href="https://pricehub-eg.web.app/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 text-sm font-semibold text-leaf"><span>Open PriceHub</span><ExternalLink size={14} /></a></div></div>
+<div className="bg-white rounded-2xl p-4 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow"><div className="space-y-4"><h3 className="text-xl font-serif font-bold text-ink">RepoSource Registry</h3><p className="text-moss text-sm leading-relaxed">Open, machine-readable GitHub repository discovery data.</p></div><div className="pt-6 mt-6 border-t border-line-soft flex items-center justify-between gap-4"><span className="text-xs font-medium text-moss">Open data</span><a href="https://repo-source-registry.vercel.app/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 text-sm font-semibold text-leaf"><span>Open RepoSource</span><ExternalLink size={14} /></a></div></div>
           </div>
         </section>
 
-        {/* 4b. GITHUB STATS SECTION (live from the GitHub API) */}
-        <GitHubStats />
-
-        {/* 5. OPEN SOURCE PROJECTS SECTION */}
-        <section id="projects" className="scroll-mt-24 space-y-8">
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
-            <div>
-              <div className="inline-flex items-center gap-2 text-leaf font-semibold text-sm uppercase tracking-wider">
-                <Code2 size={16} />
-                <span>Open Source</span>
-              </div>
-              <h2 className="text-3xl font-serif font-bold text-ink tracking-tight mt-1">
-                Open Source Projects
-              </h2>
-            </div>
-            <p className="text-moss text-sm max-w-md">
-              Tools, protocols, AI registries, and media players published under SamoTech.
-            </p>
+        {/* PROJECTS TEASER */}
+        <section id="projects" className="scroll-mt-24 bg-parchment rounded-3xl p-6 sm:p-10 border border-line shadow-xs flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+          <div>
+            <h2 className="text-3xl font-serif font-bold text-ink tracking-tight">Open Source Projects</h2>
+            <p className="text-moss mt-2">Tools, protocols, AI registries, and media players published under SamoTech.</p>
           </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {/* Project 1 */}
-            <div className="bg-white rounded-2xl p-6 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
-              <div className="space-y-3">
-                <div className="flex items-center justify-between">
-                  <h3 className="font-serif font-bold text-ink">Radio Atlas</h3>
-                  <Github size={18} className="text-moss" />
-                </div>
-                <p className="text-moss text-sm leading-relaxed">
-                  Smart directory of online radio stations and SDR receivers, updated automatically.
-                </p>
-              </div>
-              <div className="pt-4 mt-4 border-t border-line-soft flex flex-wrap items-center gap-3">
-                <a 
-                  href="https://samotech.github.io/Radio/" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="text-xs font-semibold text-leaf hover:text-pine inline-flex items-center gap-1"
-                >
-                  <span>Live Site</span>
-                  <ExternalLink size={12} />
-                </a>
-                <span className="text-line">•</span>
-                <a 
-                  href="https://github.com/SamoTech/Radio" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="text-xs font-semibold text-leaf hover:text-pine inline-flex items-center gap-1"
-                >
-                  <span>GitHub</span>
-                  <ExternalLink size={12} />
-                </a>
-              </div>
-            </div>
-
-            {/* Project 2 */}
-            <div className="bg-white rounded-2xl p-6 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
-              <div className="space-y-3">
-                <div className="flex items-center justify-between">
-                  <h3 className="font-bold text-ink font-mono text-sm">samotech-iptv-player</h3>
-                  <Github size={18} className="text-moss" />
-                </div>
-                <p className="text-moss text-sm leading-relaxed">
-                  A modern IPTV player — M3U playlists, EPG, and streaming protocols.
-                </p>
-              </div>
-              <div className="pt-4 mt-4 border-t border-line-soft">
-                <a 
-                  href="https://github.com/SamoTech/samotech-iptv-player" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="text-xs font-semibold text-leaf hover:text-pine inline-flex items-center gap-1"
-                >
-                  <span>GitHub Repository</span>
-                  <ExternalLink size={12} />
-                </a>
-              </div>
-            </div>
-
-            {/* Project 3 */}
-            <div className="bg-white rounded-2xl p-6 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
-              <div className="space-y-3">
-                <div className="flex items-center justify-between">
-                  <h3 className="font-bold text-ink font-mono text-sm">skills-tree</h3>
-                  <Github size={18} className="text-moss" />
-                </div>
-                <p className="text-moss text-sm leading-relaxed">
-                  Universal, platform-agnostic skills and capability registry for AI agents.
-                </p>
-              </div>
-              <div className="pt-4 mt-4 border-t border-line-soft">
-                <a 
-                  href="https://github.com/SamoTech/skills-tree" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="text-xs font-semibold text-leaf hover:text-pine inline-flex items-center gap-1"
-                >
-                  <span>GitHub Repository</span>
-                  <ExternalLink size={12} />
-                </a>
-              </div>
-            </div>
-
-            {/* Project 4 */}
-            <div className="bg-white rounded-2xl p-6 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
-              <div className="space-y-3">
-                <div className="flex items-center justify-between">
-                  <h3 className="font-bold text-ink font-mono text-sm">DRIXL</h3>
-                  <Github size={18} className="text-moss" />
-                </div>
-                <p className="text-moss text-sm leading-relaxed">
-                  Compressed inter-agent communication protocol for multi-agent AI systems.
-                </p>
-              </div>
-              <div className="pt-4 mt-4 border-t border-line-soft">
-                <a 
-                  href="https://github.com/SamoTech/DRIXL" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="text-xs font-semibold text-leaf hover:text-pine inline-flex items-center gap-1"
-                >
-                  <span>GitHub Repository</span>
-                  <ExternalLink size={12} />
-                </a>
-              </div>
-            </div>
-
-            {/* Project 5 */}
-            <div className="bg-white rounded-2xl p-6 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
-              <div className="space-y-3">
-                <div className="flex items-center justify-between">
-                  <h3 className="font-bold text-ink font-mono text-sm">memoryos</h3>
-                  <Github size={18} className="text-moss" />
-                </div>
-                <p className="text-moss text-sm leading-relaxed">
-                  Local-first AI memory layer — persistent, searchable memory for any AI assistant.
-                </p>
-              </div>
-              <div className="pt-4 mt-4 border-t border-line-soft">
-                <a 
-                  href="https://github.com/SamoTech/memoryos" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="text-xs font-semibold text-leaf hover:text-pine inline-flex items-center gap-1"
-                >
-                  <span>GitHub Repository</span>
-                  <ExternalLink size={12} />
-                </a>
-              </div>
-            </div>
-
-            {/* Project 6 */}
-            <div className="bg-white rounded-2xl p-6 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
-              <div className="space-y-3">
-                <div className="flex items-center justify-between">
-                  <h3 className="font-serif font-bold text-ink">Farik</h3>
-                  <Github size={18} className="text-moss" />
-                </div>
-                <p className="text-moss text-sm leading-relaxed">
-                  Free open-source HR for growing teams.
-                </p>
-              </div>
-              <div className="pt-4 mt-4 border-t border-line-soft">
-                <a 
-                  href="https://github.com/SamoTech/Farik" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="text-xs font-semibold text-leaf hover:text-pine inline-flex items-center gap-1"
-                >
-                  <span>GitHub Repository</span>
-                  <ExternalLink size={12} />
-                </a>
-              </div>
-            </div>
-
-            {/* Project 7 */}
-            <div className="bg-white rounded-2xl p-6 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
-              <div className="space-y-3">
-                <div className="flex items-center justify-between">
-                  <h3 className="font-bold text-ink font-mono text-sm">E2ScreenRecorder</h3>
-                  <Github size={18} className="text-moss" />
-                </div>
-                <p className="text-moss text-sm leading-relaxed">
-                  Full-featured Enigma2 Screen Recorder plugin — screenshots & video from the framebuffer.
-                </p>
-              </div>
-              <div className="pt-4 mt-4 border-t border-line-soft">
-                <a 
-                  href="https://github.com/SamoTech/E2ScreenRecorder" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="text-xs font-semibold text-leaf hover:text-pine inline-flex items-center gap-1"
-                >
-                  <span>GitHub Repository</span>
-                  <ExternalLink size={12} />
-                </a>
-              </div>
-            </div>
-
-            {/* Project 8 */}
-            <div className="bg-white rounded-2xl p-6 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
-              <div className="space-y-3">
-                <div className="flex items-center justify-between">
-                  <h3 className="font-bold text-ink font-mono text-sm">devlens</h3>
-                  <Github size={18} className="text-moss" />
-                </div>
-                <p className="text-moss text-sm leading-relaxed">
-                  GitHub Action that scores repository health across 9 transparent dimensions.
-                </p>
-              </div>
-              <div className="pt-4 mt-4 border-t border-line-soft">
-                <a 
-                  href="https://github.com/SamoTech/devlens" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="text-xs font-semibold text-leaf hover:text-pine inline-flex items-center gap-1"
-                >
-                  <span>GitHub Repository</span>
-                  <ExternalLink size={12} />
-                </a>
-              </div>
-            </div>
-
-            {/* Project 9 */}
-            <div className="bg-white rounded-2xl p-6 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
-              <div className="space-y-3">
-                <div className="flex items-center justify-between">
-                  <h3 className="font-bold text-ink font-mono text-sm">notevo</h3>
-                  <Github size={18} className="text-moss" />
-                </div>
-                <p className="text-moss text-sm leading-relaxed">
-                  Private encrypted notes with Markdown support.
-                </p>
-              </div>
-              <div className="pt-4 mt-4 border-t border-line-soft">
-                <a 
-                  href="https://github.com/SamoTech/notevo" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="text-xs font-semibold text-leaf hover:text-pine inline-flex items-center gap-1"
-                >
-                  <span>GitHub Repository</span>
-                  <ExternalLink size={12} />
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <div className="bg-parchment border border-line rounded-2xl p-6 text-center">
-            <p className="text-ink font-medium">
-              More on GitHub:{' '}
-              <a 
-                href="https://github.com/SamoTech" 
-                target="_blank" 
-                rel="noopener noreferrer"
-                className="underline font-semibold text-leaf hover:text-pine inline-flex items-center gap-1 ml-1 break-words"
-              >
-                <span>https://github.com/SamoTech</span>
-                <ExternalLink size={14} />
-              </a>
-            </p>
-          </div>
+          <a href="/projects/" className="inline-flex min-h-11 shrink-0 items-center justify-center gap-2 px-6 py-3 rounded-xl bg-pine hover:bg-pine-deep text-white font-medium shadow-sm transition-colors">
+            <span>See all projects</span><ArrowRight size={16} />
+          </a>
         </section>
 
         {/* FAQ SECTION */}
-        <section id="faq" className="scroll-mt-24 bg-white rounded-3xl p-8 sm:p-12 border border-line/80 shadow-xs space-y-6">
+        <section id="faq" className="scroll-mt-24 bg-white rounded-3xl p-6 sm:p-12 border border-line/80 shadow-xs space-y-6">
           <h2 className="text-3xl font-serif font-bold text-ink tracking-tight">Frequently asked questions</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             <div>
@@ -1021,7 +807,7 @@ export default function App() {
             </div>
             <div>
               <h3 className="text-lg font-serif font-bold text-ink">Are there free samples?</h3>
-              <p className="text-moss mt-1 leading-relaxed">Yes. You can download 2 large-print puzzles and 12 coloring pages from 3 books, and listen to Chapter 1 of The Names Beneath the Static. No account is needed on this site; the files open in Google Drive.</p>
+              <p className="text-moss mt-1 leading-relaxed">Yes. You can download 2 large-print puzzles and 12 coloring pages from 3 books, and listen to Chapter 1 of The Names Beneath the Static. No account is needed.</p>
             </div>
             <div>
               <h3 className="text-lg font-serif font-bold text-ink">What is Mandala Art?</h3>
@@ -1045,7 +831,7 @@ export default function App() {
         </section>
 
         {/* 6. CONTACT SECTION */}
-        <section id="contact" className="scroll-mt-24 bg-white rounded-3xl p-8 sm:p-12 border border-line/80 shadow-xs space-y-8">
+        <section id="contact" className="scroll-mt-24 bg-white rounded-3xl p-6 sm:p-12 border border-line/80 shadow-xs space-y-8">
           <div>
             <div className="inline-flex items-center gap-2 text-leaf font-semibold text-sm uppercase tracking-wider">
               <Mail size={16} />
@@ -1061,12 +847,12 @@ export default function App() {
               <div className="space-y-1">
                 <p className="text-xs font-semibold uppercase tracking-wider text-moss">Author Email</p>
                 <a
-                  href="mailto:samo.hossam@gmail.com"
+                  href="mailto:ossam.hashim@gmail.com"
                   className="block text-lg font-mono font-medium text-ink hover:text-leaf select-all"
                 >
-                  samo.hossam@gmail.com
+                  ossam.hashim@gmail.com
                 </a>
-                <p className="text-xs text-moss">Tap the address to write an email.</p>
+                <p className="text-xs text-moss">For reader and author mail. Tap the address to write an email.</p>
               </div>
 
               <div className="space-y-1">
@@ -1200,7 +986,7 @@ export default function App() {
       </main>
 
       {/* Footer */}
-      <footer className="bg-pine border-t border-brass/40 mt-24 py-8">
+      <footer className="bg-pine border-t border-brass/40 mt-14 sm:mt-24 py-8">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-cream/75">
           <p>© {new Date().getFullYear()} Ossama Hashim. All rights reserved.</p>
           <nav aria-label="Site" className="flex flex-wrap gap-x-4 gap-y-1">
