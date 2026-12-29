@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* Emerald & Brass — luxury theme (owner choice, 1 Dec 2026) */
+/* Emerald & Brass — luxury editorial theme (owner choice) */
 @theme {
   --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
   --font-sans: "Outfit", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -8,9 +8,9 @@
   --color-cream: #f4efe4;
   --color-parchment: #ece5d3;
   --color-ink: #1d2b23;
-  --color-moss: #5a6b60;
+  --color-moss: #4d5f54;
   --color-pine: #0e3d2c;
-  --color-pine-deep: #0a2e21;
+  --color-pine-deep: #092a1e;
   --color-leaf: #0e7a4f;
   --color-brass: #a97a1f;
   --color-brass-bright: #c9962e;
@@ -23,11 +23,13 @@ html {
 }
 
 body {
-  background-color: #f4efe4;
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+  text-rendering: optimizeLegibility;
 }
 
 ::selection {
-  background: #a97a1f;
+  background: var(--color-brass);
   color: #ffffff;
 }
 
@@ -35,6 +37,99 @@ body {
 :focus-visible {
   outline: 2px solid var(--color-brass);
   outline-offset: 2px;
+}
+
+/* Ensure anchor jumps never hide under the sticky header */
+:target {
+  scroll-margin-top: 5rem;
+}
+
+/* Below-the-fold rendering optimization (never applied above the fold) */
+.deferred-section {
+  content-visibility: auto;
+  contain-intrinsic-size: auto none auto 640px;
+}
+
+/* Accessible category filter tabs (non-color indicator via border on ::after) */
+.catalog-tab {
+  position: relative;
+}
+
+.catalog-tab[aria-selected="true"] {
+  color: var(--color-pine);
+}
+
+.catalog-tab[aria-selected="true"]::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  border-block-end: 2.5px solid var(--color-brass);
+}
+
+/* Native <details> FAQ accordion with custom rotating chevron & intrinsic-size animation */
+.faq-accordion details {
+  border-bottom: 1px solid var(--color-line-soft);
+}
+
+.faq-accordion details:last-child {
+  border-bottom: 0;
+}
+
+.faq-accordion summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding-block: 1.125rem;
+  cursor: pointer;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 1.0625rem;
+  color: var(--color-ink);
+}
+
+.faq-accordion summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-accordion summary::before {
+  content: "";
+  inline-size: 0.55rem;
+  block-size: 0.55rem;
+  flex-shrink: 0;
+  border-inline-end: 2px solid var(--color-brass);
+  border-block-end: 2px solid var(--color-brass);
+  rotate: -45deg;
+  margin-inline-end: 0.125rem;
+}
+
+.faq-accordion details[open] > summary::before {
+  rotate: 45deg;
+}
+
+.faq-accordion summary:hover {
+  color: var(--color-leaf);
+}
+
+.faq-accordion details::details-content {
+  interpolate-size: allow-keywords;
+  overflow: clip;
+  contain: layout;
+}
+
+.faq-accordion details:not([open])::details-content {
+  block-size: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .faq-accordion summary::before {
+    transition: rotate 0.2s ease;
+  }
+
+  .faq-accordion details::details-content {
+    transition: block-size 0.28s ease-in-out, content-visibility 0.28s ease-in-out, display 0.28s ease-in-out;
+    transition-behavior: allow-discrete;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
