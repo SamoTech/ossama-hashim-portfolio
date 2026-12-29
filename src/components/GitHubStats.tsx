@@ -6,7 +6,7 @@ import {
   Users,
   BookMarked,
   ExternalLink,
-  RefreshCw,
+  Award,
 } from 'lucide-react';
 
 type Repo = {
@@ -30,45 +30,51 @@ type GitHubStatsData = {
   followers: number;
   topRepos: Repo[];
   languages: LanguageStat[];
-  /** ISO timestamp of the live fetch, or null when showing fallback figures. */
   fetchedAt: string | null;
   live: boolean;
 };
 
 /**
- * Last-known figures, verified against the public GitHub API on Dec 1, 2026.
- * Shown ONLY if the live API request fails — the section always tries the
- * live API first. The public API without auth returns public repos only,
- * so no private repository is ever listed here.
+ * Verified baseline figures against the public GitHub API on Dec 29, 2026.
+ * Rendered immediately during SSR prerender (zero CLS), then refreshed live in the browser.
  */
-const FALLBACK: GitHubStatsData = {
-  repos: 46,
-  stars: 60,
-  forks: 15,
-  followers: 259,
+const BASELINE: GitHubStatsData = {
+  repos: 50,
+  stars: 75,
+  forks: 18,
+  followers: 285,
   topRepos: [
+    {
+      name: 'PolicyForge',
+      description:
+        'Microsoft Group Policy Intelligence Platform — GPO, ADMX, Intune CSP, Registry mappings, PowerShell translations, and deployment templates.',
+      language: 'TypeScript',
+      stars: 11,
+      forks: 1,
+      url: 'https://github.com/SamoTech/PolicyForge',
+    },
     {
       name: 'mikrotik-blocker',
       description:
-        'Production-ready web app to block websites on MikroTik routers using IP address lists.',
+        'Production web app & Firewall Doctor to block websites on MikroTik routers using IP address lists.',
       language: 'JavaScript',
-      stars: 7,
+      stars: 9,
       forks: 0,
       url: 'https://github.com/SamoTech/mikrotik-blocker',
     },
     {
       name: 'skills-tree',
       description:
-        'The universal, platform-agnostic skills and capability registry for AI agents.',
+        'Universal, platform-agnostic skills and capability registry for AI agents with dependency mapping.',
       language: 'Python',
       stars: 5,
-      forks: 3,
+      forks: 4,
       url: 'https://github.com/SamoTech/skills-tree',
     },
     {
       name: 'stalker-to-m3u',
       description:
-        'Convert Stalker/Ministra IPTV portal (MAC-based) to M3U playlist.',
+        'Convert Stalker/Ministra IPTV portal (MAC-based) to M3U playlist with channel filtering.',
       language: 'Python',
       stars: 5,
       forks: 6,
@@ -77,7 +83,7 @@ const FALLBACK: GitHubStatsData = {
     {
       name: 'DRIXL',
       description:
-        'Compressed inter-agent communication protocol for multi-agent AI systems.',
+        'Compressed inter-agent communication protocol for multi-agent AI systems — cuts token costs by 80%.',
       language: 'Python',
       stars: 3,
       forks: 1,
@@ -86,29 +92,21 @@ const FALLBACK: GitHubStatsData = {
     {
       name: 'samotech-iptv-player',
       description:
-        'A modern IPTV player — M3U playlists, EPG, and streaming protocols.',
+        'Provider-agnostic PySide6/libVLC desktop IPTV player for authorized M3U playlists and EPG.',
       language: 'Python',
       stars: 3,
       forks: 0,
       url: 'https://github.com/SamoTech/samotech-iptv-player',
     },
-    {
-      name: 'Farik',
-      description: 'Free open-source HR for growing teams.',
-      language: 'JavaScript',
-      stars: 3,
-      forks: 3,
-      url: 'https://github.com/SamoTech/Farik',
-    },
   ],
   languages: [
-    { name: 'Python', count: 17 },
+    { name: 'Python', count: 19 },
     { name: 'TypeScript', count: 8 },
-    { name: 'JavaScript', count: 6 },
+    { name: 'JavaScript', count: 7 },
     { name: 'HTML', count: 5 },
     { name: 'Kotlin', count: 1 },
-    { name: 'Shell', count: 1 },
     { name: 'Dart', count: 1 },
+    { name: 'Shell', count: 1 },
     { name: 'PHP', count: 1 },
   ],
   fetchedAt: null,
@@ -118,10 +116,10 @@ const FALLBACK: GitHubStatsData = {
 const LANG_COLORS: Record<string, string> = {
   Python: '#3572A5',
   TypeScript: '#3178C6',
-  JavaScript: '#F1E05A',
+  JavaScript: '#D4B52C',
   HTML: '#E34C26',
-  Kotlin: '#A97BFF',
-  Shell: '#89E051',
+  Kotlin: '#7F52FF',
+  Shell: '#4EAA25',
   Dart: '#00B4AB',
   PHP: '#4F5D95',
   CSS: '#663399',
@@ -137,7 +135,7 @@ function langColor(language: string | null): string {
 }
 
 export default function GitHubStats() {
-  const [stats, setStats] = useState<GitHubStatsData | null>(null);
+  const [stats, setStats] = useState<GitHubStatsData>(BASELINE);
 
   useEffect(() => {
     let cancelled = false;
@@ -146,18 +144,12 @@ export default function GitHubStats() {
       try {
         const [userRes, reposRes] = await Promise.all([
           fetch('https://api.github.com/users/SamoTech'),
-          fetch(
-            'https://api.github.com/users/SamoTech/repos?per_page=100&sort=updated',
-          ),
+          fetch('https://api.github.com/users/SamoTech/repos?per_page=100&sort=updated'),
         ]);
-        if (!userRes.ok || !reposRes.ok) {
-          throw new Error('GitHub API unavailable');
-        }
+        if (!userRes.ok || !reposRes.ok) return;
         const user = await userRes.json();
         const repos = await reposRes.json();
-        if (!Array.isArray(repos)) {
-          throw new Error('Unexpected GitHub API response');
-        }
+        if (!Array.isArray(repos)) return;
 
         const sorted = [...repos].sort(
           (a, b) => (b.stargazers_count ?? 0) - (a.stargazers_count ?? 0),
@@ -192,9 +184,7 @@ export default function GitHubStats() {
           });
         }
       } catch {
-        if (!cancelled) {
-          setStats(FALLBACK);
-        }
+        // Keep verified baseline without layout shift
       }
     }
 
@@ -204,170 +194,173 @@ export default function GitHubStats() {
     };
   }, []);
 
-  const maxLang = stats ? Math.max(1, ...stats.languages.map((l) => l.count)) : 1;
+  const maxLang = Math.max(1, ...stats.languages.map((l) => l.count));
 
   return (
-    <section id="github" className="scroll-mt-24 space-y-8">
+    <section id="github" className="deferred-section scroll-mt-24 space-y-8">
       <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
         <div>
-          <h2 className="text-3xl font-serif font-bold text-ink tracking-tight mt-1">
+          <p className="inline-flex items-center gap-2 text-brass font-semibold text-xs uppercase tracking-[0.16em]">
+            <Award size={15} />
+            <span>Ranked #7 Most Active GitHub User in Egypt · 4,460+ Commits</span>
+          </p>
+          <h2 className="text-3xl sm:text-4xl font-serif font-bold text-ink tracking-tight mt-1.5">
             Open Source, by the Numbers
           </h2>
         </div>
-        <a
-          href="https://github.com/SamoTech"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-pine hover:bg-pine-deep text-white text-sm font-medium shadow-sm transition-colors shrink-0"
-        >
-          <Github size={16} />
-          <span>@SamoTech on GitHub</span>
-          <ExternalLink size={14} />
-        </a>
+        <div className="flex flex-wrap items-center gap-3 shrink-0">
+          <a
+            href="https://github.com/sponsors/SamoTech"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white hover:bg-parchment border border-line text-ink text-sm font-semibold transition-colors"
+          >
+            <span>Sponsor on GitHub</span>
+            <ExternalLink size={13} />
+          </a>
+          <a
+            href="https://github.com/SamoTech"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-pine hover:bg-pine-deep text-white text-sm font-medium shadow-sm transition-colors"
+          >
+            <Github size={16} />
+            <span>@SamoTech</span>
+            <ExternalLink size={14} />
+          </a>
+        </div>
       </div>
 
-      {stats === null ? (
-        <div className="bg-white rounded-2xl p-8 border border-line/80 shadow-xs flex items-center justify-center gap-3 text-moss">
-          <RefreshCw size={18} className="animate-spin" />
-          <span className="text-sm font-medium">Loading live GitHub stats…</span>
+      {/* Headline stat tiles */}
+      <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div className="bg-white rounded-2xl p-6 border border-line/80 shadow-xs text-center">
+          <div className="w-10 h-10 mx-auto rounded-xl bg-parchment text-leaf flex items-center justify-center">
+            <BookMarked size={20} />
+          </div>
+          <p className="mt-3 text-3xl font-extrabold text-ink tabular-nums">{stats.repos}</p>
+          <p className="text-xs font-medium text-moss mt-1">Public Repositories</p>
         </div>
-      ) : (
-        <>
-          {/* Headline stat tiles */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-            <div className="bg-white rounded-2xl p-6 border border-line/80 shadow-xs text-center">
-              <div className="w-10 h-10 mx-auto rounded-xl bg-parchment text-leaf flex items-center justify-center">
-                <BookMarked size={20} />
-              </div>
-              <p className="mt-3 text-3xl font-extrabold text-ink">{stats.repos}</p>
-              <p className="text-xs font-medium text-moss mt-1">Public Repositories</p>
-            </div>
-            <div className="bg-white rounded-2xl p-6 border border-line/80 shadow-xs text-center">
-              <div className="w-10 h-10 mx-auto rounded-xl bg-parchment text-pine flex items-center justify-center">
-                <Star size={20} />
-              </div>
-              <p className="mt-3 text-3xl font-extrabold text-ink">{stats.stars}</p>
-              <p className="text-xs font-medium text-moss mt-1">Total Stars</p>
-            </div>
-            <div className="bg-white rounded-2xl p-6 border border-line/80 shadow-xs text-center">
-              <div className="w-10 h-10 mx-auto rounded-xl bg-parchment text-pine flex items-center justify-center">
-                <GitFork size={20} />
-              </div>
-              <p className="mt-3 text-3xl font-extrabold text-ink">{stats.forks}</p>
-              <p className="text-xs font-medium text-moss mt-1">Total Forks</p>
-            </div>
-            <div className="bg-white rounded-2xl p-6 border border-line/80 shadow-xs text-center">
-              <div className="w-10 h-10 mx-auto rounded-xl bg-parchment text-pine flex items-center justify-center">
-                <Users size={20} />
-              </div>
-              <p className="mt-3 text-3xl font-extrabold text-ink">{stats.followers}</p>
-              <p className="text-xs font-medium text-moss mt-1">Followers</p>
-            </div>
+        <div className="bg-white rounded-2xl p-6 border border-line/80 shadow-xs text-center">
+          <div className="w-10 h-10 mx-auto rounded-xl bg-parchment text-brass flex items-center justify-center">
+            <Star size={20} />
           </div>
+          <p className="mt-3 text-3xl font-extrabold text-ink tabular-nums">{stats.stars}</p>
+          <p className="text-xs font-medium text-moss mt-1">Total Stars</p>
+        </div>
+        <div className="bg-white rounded-2xl p-6 border border-line/80 shadow-xs text-center">
+          <div className="w-10 h-10 mx-auto rounded-xl bg-parchment text-pine flex items-center justify-center">
+            <GitFork size={20} />
+          </div>
+          <p className="mt-3 text-3xl font-extrabold text-ink tabular-nums">{stats.forks}</p>
+          <p className="text-xs font-medium text-moss mt-1">Total Forks</p>
+        </div>
+        <div className="bg-white rounded-2xl p-6 border border-line/80 shadow-xs text-center">
+          <div className="w-10 h-10 mx-auto rounded-xl bg-parchment text-pine flex items-center justify-center">
+            <Users size={20} />
+          </div>
+          <p className="mt-3 text-3xl font-extrabold text-ink tabular-nums">{stats.followers}</p>
+          <p className="text-xs font-medium text-moss mt-1">GitHub Followers</p>
+        </div>
+      </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {/* Most-starred repos */}
-            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs">
-              <h3 className="font-serif font-bold text-ink">Most Starred Repositories</h3>
-              <ul className="mt-4 space-y-4">
-                {stats.topRepos.map((repo) => (
-                  <li key={repo.name} className="border-b border-line-soft last:border-0 pb-4 last:pb-0">
-                    <a
-                      href={repo.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="font-mono text-sm font-semibold text-leaf hover:text-pine inline-flex items-center gap-1"
-                    >
-                      <span>{repo.name}</span>
-                      <ExternalLink size={12} />
-                    </a>
-                    {repo.description && (
-                      <p className="text-moss text-sm leading-relaxed mt-1">
-                        {repo.description}
-                      </p>
-                    )}
-                    <div className="flex items-center gap-4 mt-2 text-xs text-moss">
-                      {repo.language && (
-                        <span className="inline-flex items-center gap-1.5">
-                          <span
-                            className="w-2.5 h-2.5 rounded-full inline-block"
-                            style={{ backgroundColor: langColor(repo.language) }}
-                          />
-                          {repo.language}
-                        </span>
-                      )}
-                      <span className="inline-flex items-center gap-1">
-                        <Star size={12} className="text-brass-bright" />
-                        {repo.stars}
-                      </span>
-                      <span className="inline-flex items-center gap-1">
-                        <GitFork size={12} />
-                        {repo.forks}
-                      </span>
-                    </div>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            {/* Top languages */}
-            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs">
-              <h3 className="font-serif font-bold text-ink">Top Languages</h3>
-              <p className="text-moss text-sm mt-1">
-                By number of public repositories
-              </p>
-              <ul className="mt-5 space-y-4">
-                {stats.languages.slice(0, 8).map((lang) => (
-                  <li key={lang.name}>
-                    <div className="flex items-center justify-between text-sm mb-1.5">
-                      <span className="inline-flex items-center gap-2 font-medium text-ink">
-                        <span
-                          className="w-2.5 h-2.5 rounded-full inline-block"
-                          style={{ backgroundColor: langColor(lang.name) }}
-                        />
-                        {lang.name}
-                      </span>
-                      <span className="text-moss font-mono text-xs">
-                        {lang.count} {lang.count === 1 ? 'repo' : 'repos'}
-                      </span>
-                    </div>
-                    <div className="h-2 rounded-full bg-parchment overflow-hidden">
-                      <div
-                        className="h-full rounded-full"
-                        style={{
-                          width: `${Math.round((lang.count / maxLang) * 100)}%`,
-                          backgroundColor: langColor(lang.name),
-                        }}
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        {/* Most-starred repos */}
+        <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs">
+          <h3 className="font-serif text-lg font-bold text-ink">Most Starred Repositories</h3>
+          <ul className="mt-4 space-y-4">
+            {stats.topRepos.map((repo) => (
+              <li key={repo.name} className="border-b border-line-soft last:border-0 pb-4 last:pb-0">
+                <a
+                  href={repo.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-mono text-sm font-semibold text-leaf hover:text-pine inline-flex items-center gap-1"
+                >
+                  <span>{repo.name}</span>
+                  <ExternalLink size={12} />
+                </a>
+                {repo.description && (
+                  <p className="text-moss text-sm leading-relaxed mt-1">
+                    {repo.description}
+                  </p>
+                )}
+                <div className="flex items-center gap-4 mt-2 text-xs text-moss">
+                  {repo.language && (
+                    <span className="inline-flex items-center gap-1.5">
+                      <span
+                        className="w-2.5 h-2.5 rounded-full inline-block"
+                        style={{ backgroundColor: langColor(repo.language) }}
                       />
-                    </div>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </div>
+                      {repo.language}
+                    </span>
+                  )}
+                  <span className="inline-flex items-center gap-1">
+                    <Star size={12} className="text-brass-bright" />
+                    {repo.stars}
+                  </span>
+                  <span className="inline-flex items-center gap-1">
+                    <GitFork size={12} />
+                    {repo.forks}
+                  </span>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </div>
 
-          {/* Freshness note */}
-          <p className="text-center text-xs text-moss">
-            {stats.live && stats.fetchedAt ? (
-              <>
-                Live from the GitHub API · updated{' '}
-                {new Date(stats.fetchedAt).toLocaleString('en-GB', {
-                  day: 'numeric',
-                  month: 'short',
-                  year: 'numeric',
-                  hour: '2-digit',
-                  minute: '2-digit',
-                })}
-              </>
-            ) : (
-              <>
-                GitHub API unavailable — showing last known figures, verified
-                Dec 1, 2026
-              </>
-            )}
+        {/* Top languages */}
+        <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs">
+          <h3 className="font-serif text-lg font-bold text-ink">Primary Stack &amp; Languages</h3>
+          <p className="text-moss text-sm mt-1">
+            Public repositories across Python, TypeScript, JavaScript, Kotlin, and Dart
           </p>
-        </>
-      )}
+          <ul className="mt-5 space-y-4">
+            {stats.languages.slice(0, 8).map((lang) => (
+              <li key={lang.name}>
+                <div className="flex items-center justify-between text-sm mb-1.5">
+                  <span className="inline-flex items-center gap-2 font-medium text-ink">
+                    <span
+                      className="w-2.5 h-2.5 rounded-full inline-block"
+                      style={{ backgroundColor: langColor(lang.name) }}
+                    />
+                    {lang.name}
+                  </span>
+                  <span className="text-moss font-mono text-xs">
+                    {lang.count} {lang.count === 1 ? 'repo' : 'repos'}
+                  </span>
+                </div>
+                <div className="h-2 rounded-full bg-parchment overflow-hidden">
+                  <div
+                    className="h-full rounded-full"
+                    style={{
+                      width: `${Math.round((lang.count / maxLang) * 100)}%`,
+                      backgroundColor: langColor(lang.name),
+                    }}
+                  />
+                </div>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+
+      {/* Freshness note */}
+      <p className="text-center text-xs text-moss">
+        {stats.live && stats.fetchedAt ? (
+          <>
+            Live from the GitHub API · updated{' '}
+            {new Date(stats.fetchedAt).toLocaleString('en-GB', {
+              day: 'numeric',
+              month: 'short',
+              year: 'numeric',
+              hour: '2-digit',
+              minute: '2-digit',
+            })}
+          </>
+        ) : (
+          <>Verified against the public GitHub API · Dec 29, 2026</>
+        )}
+      </p>
     </section>
   );
 }

@@ -1,0 +1,575 @@
+export type BookCategory = 'ai' | 'fiction' | 'puzzles' | 'kids';
+
+export interface BookLink {
+  label: string;
+  action: string;
+  href: string;
+  external?: boolean;
+  download?: boolean;
+  ariaLabel?: string;
+}
+
+export interface BookItem {
+  id: string;
+  title: string;
+  badge: string;
+  category: BookCategory;
+  cover?: string;
+  coverAlt?: string;
+  summary: string;
+  links: BookLink[];
+}
+
+export interface ProofStat {
+  value: string;
+  label: string;
+  detail: string;
+  href: string;
+  external?: boolean;
+}
+
+export interface DomainPillar {
+  title: string;
+  subtitle: string;
+  description: string;
+  highlights: string[];
+}
+
+export interface WebToolItem {
+  name: string;
+  tag: string;
+  path: string;
+  description: string;
+  cta: string;
+  repoUrl?: string;
+}
+
+export interface AndroidAppItem {
+  name: string;
+  version: string;
+  status: string;
+  description: string;
+  iconSrc?: string;
+  iconKind?: 'download' | 'terminal' | 'globe';
+  portalHref: string;
+  portalLabel: string;
+  primaryHref: string;
+  primaryLabel: string;
+  primaryExternal?: boolean;
+}
+
+export interface PublishedPackage {
+  registry: string;
+  name: string;
+  version: string;
+  summary: string;
+  href: string;
+}
+
+export interface UpstreamContribution {
+  project: string;
+  summary: string;
+  href: string;
+}
+
+export interface FaqItem {
+  q: string;
+  a: string;
+}
+
+export const PROOF_STATS: ProofStat[] = [
+  {
+    value: '#7',
+    label: 'GitHub in Egypt',
+    detail: '4,460+ public commits',
+    href: 'https://committers.top/egypt.html',
+    external: true,
+  },
+  {
+    value: '50+',
+    label: 'Open-Source Repos',
+    detail: 'Python, TypeScript, Kotlin',
+    href: '#github',
+  },
+  {
+    value: '10',
+    label: 'Published Books',
+    detail: 'AI, thrillers, puzzles & kids',
+    href: '#books',
+  },
+  {
+    value: '9',
+    label: 'Live Web & App Hubs',
+    detail: 'Unified on ossama-hashim.cv',
+    href: '#web-tools',
+  },
+];
+
+export const DOMAIN_PILLARS: DomainPillar[] = [
+  {
+    title: 'IT Operations & Security Engineering',
+    subtitle: 'Windows · MikroTik · Networks · Compliance',
+    description:
+      'Managing enterprise infrastructure in Cairo and building practical auditing, firewall, and DNS governance tools used by systems administrators.',
+    highlights: ['PolicyForge (232 Windows baselines)', 'PolicyForge-Audit on PowerShell Gallery', 'MikroTik Firewall Doctor & NextDNS Bot'],
+  },
+  {
+    title: 'AI Engineering & Developer Tooling',
+    subtitle: 'Agents · Protocols · Automation · CI/CD',
+    description:
+      'Designing portable skill registries, compressed multi-agent protocols, persistent local memory layers, and GitHub Actions that cut operational overhead.',
+    highlights: ['DRIXL on PyPI (80% token savings)', 'Skills Tree & Tasleem AI handoffs', 'DevLens GitHub Marketplace Action'],
+  },
+  {
+    title: 'SamoTech Android Studio',
+    subtitle: 'Offline-First · Privacy-Respecting · Kotlin',
+    description:
+      'Building calm, fast native Android apps focused on zero-friction utility, creative flow, and strict privacy — without unnecessary accounts or clutter.',
+    highlights: ['Mandala Art: Color Book (Production v445)', 'Keep or Cancel (No ads, offline-only)', 'PriceHub Egypt (43+ verified local stores)'],
+  },
+  {
+    title: 'Author & Independent Publishing',
+    subtitle: 'Amazon KDP · Fiction · Puzzles · AI Playbooks',
+    description:
+      'Writing atmospheric psychological thrillers, folk horror, senior-friendly large-print puzzle volumes, children’s books, and no-code AI playbooks.',
+    highlights: ['The Claude Skills Playbook (60 free skills)', 'The Names Beneath the Static & Mark Her Absent', 'KDP Cover Fixer & Free Publishing Academy'],
+  },
+];
+
+export const WEB_TOOLS: WebToolItem[] = [
+  {
+    name: 'PolicyForge',
+    tag: '232 Windows Baselines',
+    path: '/tools/policyforge/',
+    description:
+      'Windows security policy intelligence platform mapping Group Policy, ADMX, Registry keys, PowerShell scripts, Intune OMA-URIs, compliance frameworks, and MITRE ATT&CK techniques.',
+    cta: 'Open PolicyForge',
+    repoUrl: 'https://github.com/SamoTech/PolicyForge',
+  },
+  {
+    name: 'Radio Atlas',
+    tag: '75,000+ Stations & SDR',
+    path: '/tools/radio/',
+    description:
+      'Live Arabic and global radio directory, Quran broadcasts, FM streams, and online SDR receivers browsable by country, genre, and language — offline-capable.',
+    cta: 'Open Radio Atlas',
+    repoUrl: 'https://github.com/SamoTech/Radio',
+  },
+  {
+    name: 'RepoSource Registry',
+    tag: '1,000+ Indexed Repos',
+    path: '/tools/repo-registry/',
+    description:
+      'Open, machine-readable GitHub repository discovery dataset with documented provenance, daily editions, momentum rankings, and a structured JSON/MCP interface.',
+    cta: 'Open RepoSource',
+    repoUrl: 'https://github.com/SamoTech/RepoSource-Registry',
+  },
+  {
+    name: 'KDP Cover Fixer & Academy',
+    tag: '108 Guides · EN & AR',
+    path: '/tools/kdp-cover-fixer/',
+    description:
+      'Free bilingual Amazon KDP publishing academy and cover verification tool for exact trim sizes, spine width, bleed margins, and print-ready paperback rejection fixes.',
+    cta: 'Open KDP Academy',
+  },
+];
+
+export const ANDROID_APPS: AndroidAppItem[] = [
+  {
+    name: 'Mandala Art: Color Book',
+    version: 'v445.0',
+    status: 'Production',
+    iconSrc: '/apps/mandala-icon.png',
+    description:
+      'Offline-first mindful Android coloring studio: 15 new drawings every Monday, Studio symmetry builder, timelapse video export for Reels/Shorts, and Zen Mode soundscapes.',
+    portalHref: '/apps/mandala-art/',
+    portalLabel: 'App Portal & Privacy',
+    primaryHref: 'https://play.google.com/store/apps/details?id=com.samotech.mandalaart',
+    primaryLabel: 'Google Play',
+    primaryExternal: true,
+  },
+  {
+    name: 'Keep or Cancel: Trials & Bills',
+    version: 'Closed Testing',
+    status: 'Offline · No Ads',
+    iconSrc: '/apps/keep-or-cancel-icon.svg',
+    description:
+      'Catch free trials, renewals, bills, returns, and expiring gift cards 7, 3, and 1 days ahead. Zero internet permission, no bank login, no ads — buy once, keep forever.',
+    portalHref: '/apps/keep-or-cancel/',
+    portalLabel: 'Explore App',
+    primaryHref: '/apps/keep-or-cancel/testers',
+    primaryLabel: 'Join Closed Test',
+  },
+  {
+    name: 'PriceHub Egypt',
+    version: '43+ Local Stores',
+    status: 'Live Daily Prices',
+    iconKind: 'globe',
+    description:
+      'Compare verified Egyptian cash prices in EGP across 43+ trusted stores for phones, laptops, gaming consoles, home appliances, and fashion — refreshed daily.',
+    portalHref: '/apps/pricehub/',
+    portalLabel: 'Price Comparisons',
+    primaryHref: '/apps/pricehub/',
+    primaryLabel: 'Open PriceHub',
+  },
+  {
+    name: 'Luca Download Manager',
+    version: 'v25.0',
+    status: 'Internal Test',
+    iconKind: 'download',
+    description:
+      'Multi-protocol Android download accelerator: 32-segment dynamic HTTP engine, BitTorrent & magnet support, YouTube/HLS muxing, and a crash-resilient native browser.',
+    portalHref: '/samotech/?app=luca-download-manager&page=overview',
+    portalLabel: 'Release Notes & Legal',
+    primaryHref: 'https://play.google.com/store/apps/details?id=com.samotech.Lucadownloadmanager',
+    primaryLabel: 'Google Play',
+    primaryExternal: true,
+  },
+  {
+    name: 'SamoTech Multi Model Chat',
+    version: 'v2.5',
+    status: 'Internal Test',
+    iconKind: 'terminal',
+    description:
+      'Multi-provider AI agent studio for Android featuring @model switching with shared memory, a 3-agent council pipeline, side-by-side Arena compare, and JSON backups.',
+    portalHref: '/samotech/?app=samotech-multi-model-chat&page=overview',
+    portalLabel: 'Release Notes & Legal',
+    primaryHref: 'https://play.google.com/store/apps/details?id=com.samotech.samotechmultimodelchat',
+    primaryLabel: 'Google Play',
+    primaryExternal: true,
+  },
+  {
+    name: 'Egypt Travel Guide',
+    version: 'v3.0',
+    status: 'Internal Test',
+    iconKind: 'globe',
+    description:
+      'Offline-first Android companion covering 10 Egyptian regions, 45 verified attractions across all 7 UNESCO World Heritage Sites, custom explorer map, and 12-language AI guide.',
+    portalHref: '/samotech/?app=egypt-travel-guide&page=overview',
+    portalLabel: 'Release Notes & Legal',
+    primaryHref: 'https://play.google.com/store/apps/details?id=com.samotech.museum',
+    primaryLabel: 'Google Play',
+    primaryExternal: true,
+  },
+];
+
+export const BOOKS: BookItem[] = [
+  {
+    id: 'claude-skills-playbook',
+    title: 'The Claude Skills Playbook',
+    badge: 'AI & Automation · 60 Free Companion Skills',
+    category: 'ai',
+    summary:
+      'A practical, no-code handbook for turning repeatable workflows into reusable Claude Skills — paired with 60 copy-ready SKILL.md bundles, test fixtures, and one-click ZIP downloads.',
+    links: [
+      {
+        label: 'All 60 Companion Skills (.zip)',
+        action: 'Download Free ZIP',
+        href: '/downloads/ALL-60-CLAUDE-SKILLS.zip',
+        download: true,
+      },
+      {
+        label: 'Open-source SKILL.md repository',
+        action: 'Browse on GitHub',
+        href: 'https://github.com/SamoTech/claude-skills-playbook',
+        external: true,
+      },
+      {
+        label: 'Companion links & book resources',
+        action: 'Open /links',
+        href: '/links/#claude-skills',
+      },
+    ],
+  },
+  {
+    id: 'names-beneath-static',
+    title: 'The Names Beneath the Static',
+    badge: 'Psychological Thriller',
+    category: 'fiction',
+    cover: '/covers/The-Names-Beneath-the-Static.jpg',
+    coverAlt: 'Cover of The Names Beneath the Static',
+    summary:
+      'A dead radio frequency crackles back to life carrying a name no one was supposed to hear again. Listen to Chapter 1 free before reading.',
+    links: [
+      {
+        label: 'Kindle edition',
+        action: 'View on Amazon',
+        href: 'https://www.amazon.com/dp/B0HQWJB8SQ',
+        external: true,
+        ariaLabel: 'View Kindle edition of The Names Beneath the Static on Amazon',
+      },
+      {
+        label: 'Paperback edition',
+        action: 'View on Amazon',
+        href: 'https://www.amazon.com/dp/B0HQWH7TTK',
+        external: true,
+        ariaLabel: 'View paperback edition of The Names Beneath the Static on Amazon',
+      },
+      {
+        label: 'Chapter 1 — Free audio (AI narration)',
+        action: 'Listen on YouTube',
+        href: 'https://www.youtube.com/watch?v=X3bWQNa-sTo',
+        external: true,
+      },
+    ],
+  },
+  {
+    id: 'mark-her-absent',
+    title: 'Mark Her Absent: A Folk Horror Novella',
+    badge: 'Folk Horror Novella',
+    category: 'fiction',
+    cover: '/covers/Mark-Her-Absent.jpg',
+    coverAlt: 'Cover of Mark Her Absent: A Folk Horror Novella',
+    summary:
+      'Five names on the door. One line left blank. A folk horror story built around quiet dread, ritual, and the truth a community refuses to name.',
+    links: [
+      {
+        label: 'Kindle edition',
+        action: 'View on Amazon',
+        href: 'https://www.amazon.com/dp/B0HWJYN833',
+        external: true,
+        ariaLabel: 'View Kindle edition of Mark Her Absent on Amazon',
+      },
+    ],
+  },
+  {
+    id: 'number-search-1',
+    title: 'Extra Large Print Number Search Puzzle Book for Seniors (Vol. 1)',
+    badge: 'Large-Print Puzzles · 100 Games',
+    category: 'puzzles',
+    cover: '/covers/Number-Search-Puzzle-Book.jpg',
+    coverAlt: 'Cover of Extra Large Print Number Search Puzzle Book for Seniors Vol. 1',
+    summary:
+      '100 easy-to-read number find brain games designed for comfortable reading. Try two printable puzzles free before choosing a volume.',
+    links: [
+      {
+        label: 'Paperback edition',
+        action: 'View on Amazon',
+        href: 'https://www.amazon.com/dp/B0HTYRV9SR',
+        external: true,
+        ariaLabel: 'View paperback edition of Extra Large Print Number Search Vol. 1 on Amazon',
+      },
+      {
+        label: 'Free sample — 2 printable puzzles',
+        action: 'Download PDF',
+        href: 'https://drive.google.com/file/d/13u4BYn5EnnwkEg5sF5SrxCPDUbpNPyol/view?usp=drivesdk',
+        external: true,
+      },
+      {
+        label: 'Inside-the-book walkthrough',
+        action: 'Watch on YouTube',
+        href: 'https://youtu.be/HdMiH4YVDV4',
+        external: true,
+      },
+    ],
+  },
+  {
+    id: 'number-search-2',
+    title: 'Extra Large Print Number Search for Seniors: Volume 2',
+    badge: 'Large-Print Puzzles · 100 New Games',
+    category: 'puzzles',
+    cover: '/covers/Number-Search-Volume-2.jpg',
+    coverAlt: 'Cover of Extra Large Print Number Search Puzzle Book for Seniors Volume 2',
+    summary:
+      '100 all-new extra-large print number search brain games to keep focus sharp with full solutions and clean high-contrast typography.',
+    links: [
+      {
+        label: 'Paperback edition',
+        action: 'View on Amazon',
+        href: 'https://www.amazon.com/dp/B0HV8HMSSB',
+        external: true,
+        ariaLabel: 'View paperback edition of Extra Large Print Number Search Vol. 2 on Amazon',
+      },
+    ],
+  },
+  {
+    id: 'number-search-3',
+    title: 'Extra Large Print Number Search for Seniors: Volume 3',
+    badge: 'Large-Print Puzzles · 4 Difficulty Levels',
+    category: 'puzzles',
+    cover: '/covers/Number-Search-Volume-3.jpg',
+    coverAlt: 'Cover of Extra Large Print Number Search Puzzle Book for Seniors Volume 3',
+    summary:
+      '100 brand-new grids — zero repeats from Volumes 1 or 2 — spanning four difficulty levels from warm-ups to eight-direction hunts, with no arithmetic required.',
+    links: [
+      {
+        label: 'Paperback edition',
+        action: 'View on Amazon',
+        href: 'https://www.amazon.com/dp/B0HW2JN5QJ',
+        external: true,
+        ariaLabel: 'View paperback edition of Extra Large Print Number Search Vol. 3 on Amazon',
+      },
+    ],
+  },
+  {
+    id: 'nostalgic-seasons',
+    title: 'Nostalgic Seasons Word Search',
+    badge: 'Large-Print Word Search',
+    category: 'puzzles',
+    cover: '/covers/Nostalgic-Seasons-Word-Search.jpg',
+    coverAlt: 'Cover of Nostalgic Seasons Large Print Word Search for Seniors',
+    summary:
+      'A cozy, seasonal large-print word search volume crafted for relaxed afternoons and screen-free mental exercise.',
+    links: [
+      {
+        label: 'Paperback edition',
+        action: 'View on Amazon',
+        href: 'https://www.amazon.com/dp/B0HW8SH6QH',
+        external: true,
+        ariaLabel: 'View paperback edition of Nostalgic Seasons Word Search on Amazon',
+      },
+    ],
+  },
+  {
+    id: 'egypt-abc',
+    title: 'My First Ancient Egypt ABC & Numbers Adventure',
+    badge: 'Children’s Book · Ages 3–6',
+    category: 'kids',
+    cover: '/covers/Egypt-ABC.jpg',
+    coverAlt: 'Cover of My First Ancient Egypt ABC & Numbers Adventure',
+    summary:
+      'An illustrated introduction to letters and numbers through pyramids, pharaohs, and playful Ancient Egyptian scenes for early learners.',
+    links: [
+      {
+        label: 'Paperback edition',
+        action: 'View on Amazon',
+        href: 'https://www.amazon.com/dp/B0HQD85FLN',
+        external: true,
+        ariaLabel: 'View paperback edition of My First Ancient Egypt ABC on Amazon',
+      },
+    ],
+  },
+  {
+    id: 'little-dino',
+    title: 'Little Dino Playtime: Big & Easy Dinosaur Coloring Book',
+    badge: 'Kids Coloring · Ages 4–8',
+    category: 'kids',
+    cover: '/covers/Little-Dino-Playtime.jpg',
+    coverAlt: 'Cover of Little Dino Playtime',
+    summary:
+      'Bold, friendly dinosaur scenes with clean outlines built for young hands learning to color with confidence.',
+    links: [
+      {
+        label: 'Paperback edition',
+        action: 'View on Amazon',
+        href: 'https://www.amazon.com/dp/B0HP83RCTV',
+        external: true,
+        ariaLabel: 'View paperback edition of Little Dino Playtime on Amazon',
+      },
+    ],
+  },
+  {
+    id: 'dino-coloring',
+    title: 'Dinosaur Coloring Book for Kids Ages 4–8',
+    badge: 'Kids Coloring · Ages 4–8',
+    category: 'kids',
+    cover: '/covers/Dinosaur-Coloring-Book.jpg',
+    coverAlt: 'Cover of Dinosaur Coloring Book for Kids Ages 4-8',
+    summary:
+      'An imaginative collection of prehistoric adventures designed for screen-free creativity and giftable family fun.',
+    links: [
+      {
+        label: 'Paperback edition',
+        action: 'View on Amazon',
+        href: 'https://www.amazon.com/dp/B0HP7NBD9V',
+        external: true,
+        ariaLabel: 'View paperback edition of Dinosaur Coloring Book for Kids Ages 4-8 on Amazon',
+      },
+    ],
+  },
+];
+
+export const PUBLISHED_PACKAGES: PublishedPackage[] = [
+  {
+    registry: 'PowerShell Gallery',
+    name: 'PolicyForge-Audit',
+    version: 'v1.3.0',
+    summary: 'Strictly read-only Windows security baseline auditor covering 123 PolicyForge policies (237 registry checks + 12 secedit Account Policy checks).',
+    href: 'https://www.powershellgallery.com/packages/PolicyForge-Audit/1.3.0',
+  },
+  {
+    registry: 'PyPI',
+    name: 'drixl',
+    version: 'MIT · Python',
+    summary: 'Compressed inter-agent communication protocol for multi-agent AI systems — cuts token costs by up to 80% with compact & XML dual format.',
+    href: 'https://pypi.org/project/drixl/',
+  },
+  {
+    registry: 'GitHub Marketplace',
+    name: 'DevLens Repo Health',
+    version: 'GitHub Action',
+    summary: 'Automated GitHub Action that scores repository health across 9 transparent engineering dimensions and optionally updates READMEs.',
+    href: 'https://github.com/marketplace/actions/devlens-repo-health',
+  },
+];
+
+export const UPSTREAM_CONTRIBUTIONS: UpstreamContribution[] = [
+  {
+    project: 'OrbitOS (codehubbers/OrbitOS)',
+    summary: 'Merged keyboard-accessible snap layout picker (#247), window search & restore (#252), and Notification Center with Do Not Disturb (#221).',
+    href: 'https://github.com/codehubbers/OrbitOS/pull/247',
+  },
+  {
+    project: 'Cloudstream (recloudstream/cloudstream)',
+    summary: 'Merged Android audio compressor fix after player creation (#3241) and storage access fix for incompatible providers (#3252).',
+    href: 'https://github.com/recloudstream/cloudstream/pull/3241',
+  },
+];
+
+export const OPEN_SOURCE_HIGHLIGHTS = [
+  {
+    name: 'mikrotik-blocker',
+    desc: 'Production web app & Firewall Doctor to inspect RouterOS configs and block domains via MikroTik IP address lists.',
+    liveHref: 'https://mikrotik-blocker.vercel.app/doctor',
+    repoHref: 'https://github.com/SamoTech/mikrotik-blocker',
+  },
+  {
+    name: 'skills-tree',
+    desc: 'Universal, platform-agnostic skills and capability registry for AI agents with dependency and runtime evidence mapping.',
+    liveHref: 'https://samotech.github.io/skills-tree/',
+    repoHref: 'https://github.com/SamoTech/skills-tree',
+  },
+  {
+    name: 'NextDNS-Telegram-Bot',
+    desc: 'Self-hosted Telegram control panel for NextDNS profiles — manage DNS rules, inspect queries, and get alerts on Cloudflare Workers.',
+    repoHref: 'https://github.com/SamoTech/NextDNS-Telegram-Bot',
+  },
+  {
+    name: 'tasleem',
+    desc: 'Long-term memory and confirmed project handoffs between AI coding assistants using plain Markdown files you own.',
+    repoHref: 'https://github.com/SamoTech/tasleem',
+  },
+  {
+    name: 'samotech-iptv-player',
+    desc: 'Provider-agnostic PySide6/libVLC desktop IPTV player for authorized M3U playlists and EPG with isolated provider adapters.',
+    repoHref: 'https://github.com/SamoTech/samotech-iptv-player',
+  },
+  {
+    name: 'memoryos',
+    desc: 'Local-first AI memory layer — persistent, searchable context designed for any AI assistant without vendor lock-in.',
+    repoHref: 'https://github.com/SamoTech/memoryos',
+  },
+];
+
+export const FAQ_ITEMS: FaqItem[] = [
+  {
+    q: 'Who is Ossama Hashim?',
+    a: 'Ossama Hashim is an IT Manager, security & AI systems engineer, Android studio founder (SamoTech), and published author based in Cairo, Egypt. He builds enterprise security tools, offline-first Android apps, open-source developer tooling (ranked #7 most active GitHub committer in Egypt), and books across fiction, puzzles, kids, and AI.',
+  },
+  {
+    q: 'What is unified under ossama-hashim.cv?',
+    a: 'ossama-hashim.cv brings together all 9 official sites under one domain: this executive portfolio, the book & reader links hub (/links/), the SamoTech Android studio compliance portal (/samotech/), Mandala Art (/apps/mandala-art/), Keep or Cancel (/apps/keep-or-cancel/), PriceHub Egypt (/apps/pricehub/), Radio Atlas (/tools/radio/), PolicyForge (/tools/policyforge/), RepoSource Registry (/tools/repo-registry/), and KDP Cover Fixer & Academy (/tools/kdp-cover-fixer/).',
+  },
+  {
+    q: 'Are there free book samples and companion downloads?',
+    a: 'Yes — no account is required. You can download all 60 copy-ready Claude Skills from The Claude Skills Playbook (.zip), 2 printable large-print number search puzzles, 12 coloring pages from 3 kids’ books, and stream Chapter 1 of The Names Beneath the Static on YouTube.',
+  },
+  {
+    q: 'How can I try or test SamoTech Android apps?',
+    a: 'Mandala Art: Color Book is live in Production on Google Play. Keep or Cancel: Trials & Bills is currently in Google Play Closed Testing (join via /apps/keep-or-cancel/testers), and Luca Download Manager, Multi Model Chat, and Egypt Travel Guide have Internal Testing opt-in instructions on /samotech/.',
+  },
+  {
+    q: 'Can I collaborate, hire, or sponsor your open-source work?',
+    a: 'Yes. For IT/security consulting, app support, or publishing inquiries, email ossam.hashim@gmail.com. To support ongoing maintenance of PolicyForge, Radio Atlas, and open-source tools, you can sponsor @SamoTech directly on GitHub Sponsors.',
+  },
+];
