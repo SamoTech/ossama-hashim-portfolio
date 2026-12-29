@@ -40,11 +40,13 @@ export default function App() {
           </a>
 
           {/* Desktop Nav */}
-          <nav aria-label="Primary" className="hidden md:flex items-center gap-8 text-sm font-medium text-moss">
+          <nav aria-label="Primary" className="hidden md:flex items-center gap-7 text-sm font-medium text-moss">
             <a href="#books" className="hover:text-leaf transition-colors">Books</a>
-            <a href="/mandala/" className="hover:text-leaf transition-colors">Mandala Art</a>
+            <a href="#apps" className="hover:text-leaf transition-colors">Apps</a>
+            <a href="#web-tools" className="hover:text-leaf transition-colors">Web Tools</a>
             <a href="#free-samples" className="hover:text-leaf transition-colors">Free Samples</a>
-            <a href="#projects" className="hover:text-leaf transition-colors">Projects</a>
+            <a href="/samotech" className="hover:text-leaf transition-colors">SamoTech</a>
+            <a href="/links/" className="hover:text-leaf transition-colors">All Links</a>
           </nav>
 
           {/* Mobile Menu Button */}
@@ -62,9 +64,11 @@ export default function App() {
         {mobileMenuOpen && (
           <div className="md:hidden bg-white border-b border-line px-4 pt-2 pb-6 space-y-3 shadow-lg">
             <a href="#books" onClick={() => setMobileMenuOpen(false)} className="block py-3 text-ink hover:text-leaf font-medium border-b border-line-soft">Books</a>
-            <a href="/mandala/" onClick={() => setMobileMenuOpen(false)} className="block py-3 text-ink hover:text-leaf font-medium border-b border-line-soft">Mandala Art</a>
+            <a href="#apps" onClick={() => setMobileMenuOpen(false)} className="block py-3 text-ink hover:text-leaf font-medium border-b border-line-soft">Apps</a>
+            <a href="#web-tools" onClick={() => setMobileMenuOpen(false)} className="block py-3 text-ink hover:text-leaf font-medium border-b border-line-soft">Web Tools</a>
             <a href="#free-samples" onClick={() => setMobileMenuOpen(false)} className="block py-3 text-ink hover:text-leaf font-medium border-b border-line-soft">Free Samples</a>
-            <a href="#projects" onClick={() => setMobileMenuOpen(false)} className="block py-3 text-ink hover:text-leaf font-medium">Projects</a>
+            <a href="/samotech" onClick={() => setMobileMenuOpen(false)} className="block py-3 text-ink hover:text-leaf font-medium border-b border-line-soft">SamoTech Studio</a>
+            <a href="/links/" onClick={() => setMobileMenuOpen(false)} className="block py-3 text-ink hover:text-leaf font-medium">All Links</a>
           </div>
         )}
       </header>
@@ -74,20 +78,23 @@ export default function App() {
         <section className="pt-6 pb-2 text-center sm:text-left flex flex-col sm:flex-row items-center justify-between gap-8">
           <div className="max-w-2xl space-y-5">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-parchment border border-line text-leaf text-xs font-semibold tracking-wide uppercase">
-              <span>Ossama Hashim · Cairo, Egypt</span>
+              <span>Ossama Hashim · SamoTech · Cairo, Egypt</span>
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-serif font-extrabold text-ink tracking-tight leading-tight">
-              Books to get lost in. Coloring you can make your own.
+              Books, calm Android apps, and open web tools — all in one hub.
             </h1>
             <p className="text-lg sm:text-xl text-moss font-normal leading-relaxed">
-              I’m Ossama Hashim, an author and Android developer from Cairo. Explore thrillers, large-print puzzles and kids’ coloring books, or find a moment to unwind with Mandala Art.
+              I’m Ossama Hashim, an author and Android developer from Cairo. Explore thrillers, large-print puzzles, SamoTech Android apps, and free web tools — unified under ossama-hashim.cv.
             </p>
-            <div className="flex flex-wrap items-center justify-center sm:justify-start gap-4 pt-2">
-              <a href="#books" className="inline-flex min-h-11 items-center gap-2 px-6 py-3 rounded-xl bg-pine hover:bg-pine-deep text-white font-medium shadow-sm transition-colors">
+            <div className="flex flex-wrap items-center justify-center sm:justify-start gap-3 pt-2">
+              <a href="#books" className="inline-flex min-h-11 items-center gap-2 px-5 py-3 rounded-xl bg-pine hover:bg-pine-deep text-white font-medium shadow-sm transition-colors">
                 <BookOpen size={18} /><span>Browse books</span><ArrowRight size={16} />
               </a>
-              <a href="/mandala/" className="inline-flex min-h-11 items-center gap-2 px-6 py-3 rounded-xl bg-white hover:bg-parchment text-ink font-medium border border-line shadow-xs transition-colors">
-                <Smartphone size={18} /><span>Explore Mandala Art</span>
+              <a href="#apps" className="inline-flex min-h-11 items-center gap-2 px-5 py-3 rounded-xl bg-white hover:bg-parchment text-ink font-medium border border-line shadow-xs transition-colors">
+                <Smartphone size={18} /><span>Android apps</span>
+              </a>
+              <a href="#web-tools" className="inline-flex min-h-11 items-center gap-2 px-5 py-3 rounded-xl bg-white hover:bg-parchment text-ink font-medium border border-line shadow-xs transition-colors">
+                <Globe size={18} /><span>Web tools</span>
               </a>
             </div>
           </div>
@@ -115,12 +122,12 @@ export default function App() {
               </div>
             </article>
             <article className="bg-white rounded-2xl border-2 border-purple-300 shadow-xs overflow-hidden flex flex-col">
-              <img src="/mandala/shot-04.jpg" alt="Mandala Art coloring editor showing a fully colored mandala" width="1440" height="2560" loading="lazy" decoding="async" className="w-full aspect-[4/3] object-cover object-top" />
+              <img src="/apps/mandala-shot-04.jpg" alt="Mandala Art coloring editor showing a fully colored mandala" width="1440" height="2560" loading="lazy" decoding="async" className="w-full aspect-[4/3] object-cover object-top" />
               <div className="p-6 flex flex-col gap-3 grow">
                 <h3 className="text-xl font-serif font-bold text-ink">Mandala Art: Color Book</h3>
                 <p className="text-moss text-sm leading-relaxed grow">Pick a mandala, make it your own, and color at your pace. Free to start, with ads and optional purchases.</p>
                 <a href="https://play.google.com/store/apps/details?id=com.samotech.mandalaart" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center justify-center gap-2 px-4 py-2 rounded-xl bg-purple-700 text-white font-medium">Get it on Google Play<ExternalLink size={14} /></a>
-                <a href="/mandala/" className="text-sm font-semibold text-purple-700 hover:text-purple-900">Explore Mandala Art</a>
+                <a href="/apps/mandala-art" className="text-sm font-semibold text-purple-700 hover:text-purple-900">Explore Mandala Art</a>
               </div>
             </article>
             <article className="bg-white rounded-2xl border border-line/80 shadow-xs overflow-hidden flex flex-col">
@@ -597,7 +604,7 @@ export default function App() {
                 <div className="flex items-start justify-between gap-4">
                   <div>
                     <h3 className="text-xl font-serif font-bold text-ink">Mandala Art: Color Book</h3>
-                    <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-ink text-xs font-mono font-medium">v443.0</span>
+                    <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-ink text-xs font-mono font-medium">v445.0</span>
                   </div>
                   <img src="/apps/mandala-icon.png" alt="Mandala Art app icon" width="48" height="48" loading="lazy" className="w-12 h-12 rounded-xl shrink-0" />
                 </div>
@@ -606,7 +613,7 @@ export default function App() {
                 </p>
               </div>
               <div className="pt-6 mt-6 border-t border-line-soft flex items-center justify-between">
-                <a href="/mandala/" className="text-xs font-semibold text-leaf hover:text-pine transition-colors">About Mandala Art: Color Book</a>
+                <a href="/apps/mandala-art" className="text-xs font-semibold text-leaf hover:text-pine transition-colors">App Portal &amp; Privacy</a>
                 <a 
                   href="https://play.google.com/store/apps/details?id=com.samotech.mandalaart" 
                   target="_blank" 
@@ -638,18 +645,45 @@ export default function App() {
                 </p>
               </div>
               <div className="pt-6 mt-6 border-t border-line-soft flex items-center justify-between">
-                <span className="text-xs font-medium text-moss">Android 7+</span>
+                <a href="/apps/keep-or-cancel" className="text-xs font-semibold text-leaf hover:text-pine transition-colors">Explore App</a>
                 <a
-                  href="https://keep-or-cancel.web.app/testers"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="/apps/keep-or-cancel/testers"
                   className="inline-flex items-center gap-1.5 text-sm font-semibold text-leaf hover:text-pine transition-colors"
                 >
                   <span>Become a tester</span>
-                  <ExternalLink size={14} />
+                  <ArrowRight size={14} />
                 </a>
               </div>
             </div>
+
+            {/* App: PriceHub Egypt */}
+            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
+              <div className="space-y-4">
+                <div className="flex items-start justify-between gap-4">
+                  <div>
+                    <h3 className="text-xl font-serif font-bold text-ink">PriceHub Egypt</h3>
+                    <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-parchment text-ink text-xs font-mono font-medium">43+ Stores · Live</span>
+                  </div>
+                  <div className="w-10 h-10 rounded-xl bg-parchment text-leaf flex items-center justify-center shrink-0">
+                    <Globe size={20} />
+                  </div>
+                </div>
+                <p className="text-moss text-sm leading-relaxed">
+                  Compare live Egyptian cash prices in EGP across 43+ verified local stores for phones, laptops, gaming, home appliances, and fashion — updated daily.
+                </p>
+              </div>
+              <div className="pt-6 mt-6 border-t border-line-soft flex items-center justify-between">
+                <span className="text-xs font-medium text-moss">Web &amp; Mobile</span>
+                <a
+                  href="/apps/pricehub"
+                  className="inline-flex items-center gap-1.5 text-sm font-semibold text-leaf hover:text-pine transition-colors"
+                >
+                  <span>Open PriceHub</span>
+                  <ArrowRight size={14} />
+                </a>
+              </div>
+            </div>
+
             {/* App 1: Luca Download Manager */}
             <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
               <div className="space-y-4">
@@ -667,7 +701,7 @@ export default function App() {
                 </p>
               </div>
               <div className="pt-6 mt-6 border-t border-line-soft flex items-center justify-between">
-                <span className="text-xs font-medium text-moss">Google Play</span>
+                <a href="/samotech?app=luca-download-manager&page=overview" className="text-xs font-semibold text-leaf hover:text-pine transition-colors">Release Notes &amp; Legal</a>
                 <a 
                   href="https://play.google.com/store/apps/details?id=com.samotech.Lucadownloadmanager" 
                   target="_blank" 
@@ -697,7 +731,7 @@ export default function App() {
                 </p>
               </div>
               <div className="pt-6 mt-6 border-t border-line-soft flex items-center justify-between">
-                <span className="text-xs font-medium text-moss">Google Play</span>
+                <a href="/samotech?app=samotech-multi-model-chat&page=overview" className="text-xs font-semibold text-leaf hover:text-pine transition-colors">Release Notes &amp; Legal</a>
                 <a 
                   href="https://play.google.com/store/apps/details?id=com.samotech.samotechmultimodelchat" 
                   target="_blank" 
@@ -727,7 +761,7 @@ export default function App() {
                 </p>
               </div>
               <div className="pt-6 mt-6 border-t border-line-soft flex items-center justify-between">
-                <span className="text-xs font-medium text-moss">Google Play</span>
+                <a href="/samotech?app=egypt-travel-guide&page=overview" className="text-xs font-semibold text-leaf hover:text-pine transition-colors">Release Notes &amp; Legal</a>
                 <a 
                   href="https://play.google.com/store/apps/details?id=com.samotech.museum" 
                   target="_blank" 
@@ -740,6 +774,115 @@ export default function App() {
               </div>
             </div>
 
+          </div>
+
+          <div className="bg-parchment border border-line rounded-2xl p-6 text-center">
+            <p className="text-ink font-medium">
+              All SamoTech releases, internal testing opt-in links &amp; Play compliance portals:{' '}
+              <a
+                href="/samotech"
+                className="underline font-semibold text-leaf hover:text-pine inline-flex items-center gap-1 ml-1"
+              >
+                <span>Open SamoTech Hub</span>
+                <ArrowRight size={14} />
+              </a>
+            </p>
+          </div>
+        </section>
+
+        {/* 3b. UNIFIED WEB TOOLS & PLATFORMS SECTION */}
+        <section id="web-tools" className="scroll-mt-24 space-y-8">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+            <div>
+              <div className="inline-flex items-center gap-2 text-leaf font-semibold text-sm uppercase tracking-wider">
+                <Globe size={16} />
+                <span>Unified Web Tools</span>
+              </div>
+              <h2 className="text-3xl font-serif font-bold text-ink tracking-tight mt-1">
+                Free Web Tools on ossama-hashim.cv
+              </h2>
+            </div>
+            <p className="text-moss text-sm max-w-md">
+              Interactive tools for security engineering, open-source discovery, Amazon KDP publishing, and global radio — all hosted under one domain.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
+              <div className="space-y-3">
+                <div className="flex items-center justify-between">
+                  <h3 className="text-xl font-serif font-bold text-ink">Radio Atlas</h3>
+                  <span className="px-2.5 py-0.5 rounded-full bg-parchment text-pine text-xs font-mono font-medium">75,000+ stations</span>
+                </div>
+                <p className="text-moss text-sm leading-relaxed">
+                  Live Arabic &amp; global radio directory, Quran stations, FM broadcasts, and online SDR receivers with country, genre, and language browsing.
+                </p>
+              </div>
+              <div className="pt-5 mt-5 border-t border-line-soft flex items-center justify-between">
+                <span className="text-xs font-mono text-moss">/tools/radio</span>
+                <a href="/tools/radio" className="inline-flex items-center gap-1.5 text-sm font-semibold text-leaf hover:text-pine transition-colors">
+                  <span>Open Radio Atlas</span>
+                  <ArrowRight size={14} />
+                </a>
+              </div>
+            </div>
+
+            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
+              <div className="space-y-3">
+                <div className="flex items-center justify-between">
+                  <h3 className="text-xl font-serif font-bold text-ink">PolicyForge</h3>
+                  <span className="px-2.5 py-0.5 rounded-full bg-parchment text-pine text-xs font-mono font-medium">232 baselines</span>
+                </div>
+                <p className="text-moss text-sm leading-relaxed">
+                  Windows security policy intelligence: search Group Policy, Registry, PowerShell, Intune OMA-URIs, compliance mappings, and MITRE ATT&amp;CK techniques.
+                </p>
+              </div>
+              <div className="pt-5 mt-5 border-t border-line-soft flex items-center justify-between">
+                <span className="text-xs font-mono text-moss">/tools/policyforge</span>
+                <a href="/tools/policyforge" className="inline-flex items-center gap-1.5 text-sm font-semibold text-leaf hover:text-pine transition-colors">
+                  <span>Open PolicyForge</span>
+                  <ArrowRight size={14} />
+                </a>
+              </div>
+            </div>
+
+            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
+              <div className="space-y-3">
+                <div className="flex items-center justify-between">
+                  <h3 className="text-xl font-serif font-bold text-ink">RepoSource Registry</h3>
+                  <span className="px-2.5 py-0.5 rounded-full bg-parchment text-pine text-xs font-mono font-medium">Open dataset</span>
+                </div>
+                <p className="text-moss text-sm leading-relaxed">
+                  Open, machine-readable GitHub repository discovery portal with documented provenance, daily editions, and searchable momentum rankings.
+                </p>
+              </div>
+              <div className="pt-5 mt-5 border-t border-line-soft flex items-center justify-between">
+                <span className="text-xs font-mono text-moss">/tools/repo-registry</span>
+                <a href="/tools/repo-registry" className="inline-flex items-center gap-1.5 text-sm font-semibold text-leaf hover:text-pine transition-colors">
+                  <span>Open RepoSource</span>
+                  <ArrowRight size={14} />
+                </a>
+              </div>
+            </div>
+
+            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-line/80 shadow-xs flex flex-col justify-between hover:shadow-md transition-shadow">
+              <div className="space-y-3">
+                <div className="flex items-center justify-between">
+                  <h3 className="text-xl font-serif font-bold text-ink">KDP Cover Fixer &amp; Academy</h3>
+                  <span className="px-2.5 py-0.5 rounded-full bg-parchment text-pine text-xs font-mono font-medium">Free KDP tool</span>
+                </div>
+                <p className="text-moss text-sm leading-relaxed">
+                  Step-by-step Amazon KDP publishing academy and cover fixer utility for trim sizes, bleed margins, and print-ready paperback covers.
+                </p>
+              </div>
+              <div className="pt-5 mt-5 border-t border-line-soft flex items-center justify-between">
+                <span className="text-xs font-mono text-moss">/tools/kdp-cover-fixer</span>
+                <a href="/tools/kdp-cover-fixer" className="inline-flex items-center gap-1.5 text-sm font-semibold text-leaf hover:text-pine transition-colors">
+                  <span>Open KDP Cover Fixer</span>
+                  <ArrowRight size={14} />
+                </a>
+              </div>
+            </div>
           </div>
         </section>
 
@@ -777,13 +920,11 @@ export default function App() {
               </div>
               <div className="pt-4 mt-4 border-t border-line-soft flex flex-wrap items-center gap-3">
                 <a 
-                  href="https://samotech.github.io/Radio/" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
+                  href="/tools/radio" 
                   className="text-xs font-semibold text-leaf hover:text-pine inline-flex items-center gap-1"
                 >
                   <span>Live Site</span>
-                  <ExternalLink size={12} />
+                  <ArrowRight size={12} />
                 </a>
                 <span className="text-line">•</span>
                 <a 
@@ -1039,7 +1180,9 @@ export default function App() {
           <p className="flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold">
             <a href="#books" className="text-leaf hover:text-pine">Published books</a>
             <a href="#free-samples" className="text-leaf hover:text-pine">Free samples</a>
-            <a href="/mandala/" className="text-leaf hover:text-pine">Mandala Art</a>
+            <a href="/apps/mandala-art" className="text-leaf hover:text-pine">Mandala Art</a>
+            <a href="#web-tools" className="text-leaf hover:text-pine">Web tools</a>
+            <a href="/samotech" className="text-leaf hover:text-pine">SamoTech Hub</a>
             <a href="/links/" className="text-leaf hover:text-pine">All links</a>
           </p>
         </section>
@@ -1083,13 +1226,11 @@ export default function App() {
               <div className="space-y-1">
                 <p className="text-xs font-semibold uppercase tracking-wider text-moss">All Links Hub</p>
                 <a 
-                  href="https://ossama-hashim.web.app/links/" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
+                  href="https://ossama-hashim.cv/links/" 
                   className="text-base font-medium text-leaf hover:underline inline-flex items-center gap-1.5 break-words"
                 >
-                  <span>https://ossama-hashim.web.app/links/</span>
-                  <ExternalLink size={14} />
+                  <span>https://ossama-hashim.cv/links/</span>
+                  <ArrowRight size={14} />
                 </a>
               </div>
             </div>
@@ -1205,9 +1346,10 @@ export default function App() {
           <p>© {new Date().getFullYear()} Ossama Hashim. All rights reserved.</p>
           <nav aria-label="Site" className="flex flex-wrap gap-x-4 gap-y-1">
             <a href="#books" className="hover:text-cream">Books</a>
-            <a href="#free-samples" className="hover:text-cream">Free Samples</a>
-            <a href="/mandala/" className="hover:text-cream">Mandala Art</a>
             <a href="#apps" className="hover:text-cream">Apps</a>
+            <a href="#web-tools" className="hover:text-cream">Web Tools</a>
+            <a href="/apps/mandala-art" className="hover:text-cream">Mandala Art</a>
+            <a href="/samotech" className="hover:text-cream">SamoTech</a>
             <a href="#faq" className="hover:text-cream">FAQ</a>
             <a href="/links/" className="hover:text-cream">All Links</a>
           </nav>
