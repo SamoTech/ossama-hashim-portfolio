@@ -67,20 +67,35 @@ export default function BookCatalog() {
             <div className="space-y-4">
               <div className="flex items-start gap-4">
                 {book.cover ? (
-                  <img
-                    loading="lazy"
-                    decoding="async"
-                    src={book.cover}
-                    alt={book.coverAlt ?? book.title}
-                    width="112"
-                    height="149"
-                    className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm border border-line-soft"
-                  />
+                  book.coverWebp ? (
+                    <picture className="w-24 sm:w-28 shrink-0 self-start">
+                      <source srcSet={book.coverWebp} type="image/webp" />
+                      <img
+                        loading="lazy"
+                        decoding="async"
+                        src={book.cover}
+                        alt={book.coverAlt ?? book.title}
+                        width="112"
+                        height="149"
+                        className="w-full aspect-[3/4] rounded-xl object-cover shadow-sm border border-line-soft"
+                      />
+                    </picture>
+                  ) : (
+                    <img
+                      loading="lazy"
+                      decoding="async"
+                      src={book.cover}
+                      alt={book.coverAlt ?? book.title}
+                      width="112"
+                      height="149"
+                      className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl object-cover shadow-sm border border-line-soft"
+                    />
+                  )
                 ) : (
                   <div className="w-24 sm:w-28 shrink-0 self-start aspect-[3/4] rounded-xl bg-pine text-cream p-3 flex flex-col justify-between shadow-sm border border-brass/40">
                     <Sparkles size={18} className="text-brass-bright" />
                     <span className="font-serif text-xs font-bold leading-snug">
-                      The Claude Skills Playbook
+                      Claude Skills for Small Business
                     </span>
                     <span className="font-mono text-[10px] text-brass-bright uppercase tracking-wider">
                       60 Skills

@@ -436,48 +436,57 @@ export default function App() {
               </div>
             </article>
 
-            {/* Flagship 3: The Claude Skills Playbook */}
+            {/* Flagship 3: Claude Skills for Small Business */}
             <article className="bg-white rounded-2xl border border-line/80 shadow-xs overflow-hidden flex flex-col hover:border-brass/70 transition-colors">
-              <div className="aspect-[4/3] bg-parchment border-b border-line p-6 flex flex-col justify-between">
-                <div className="flex items-center justify-between">
-                  <span className="text-[11px] font-mono uppercase tracking-wider text-brass font-semibold">
-                    AI Playbook · Open Bundle
-                  </span>
-                  <Sparkles size={20} className="text-pine" />
-                </div>
-                <div className="space-y-1.5">
-                  <p className="font-serif text-2xl font-bold text-ink leading-tight">
-                    The Claude Skills Playbook
+              <div className="aspect-[4/3] bg-parchment border-b border-line p-5 flex items-center gap-4">
+                <picture className="w-24 sm:w-28 shrink-0">
+                  <source srcSet="/covers/Claude-Skills-for-Small-Business-thumb.webp" type="image/webp" />
+                  <img
+                    src="/covers/Claude-Skills-for-Small-Business-thumb.jpg"
+                    alt="Cover of Claude Skills for Small Business by Ossama Hashim"
+                    width="112"
+                    height="179"
+                    loading="lazy"
+                    decoding="async"
+                    className="w-full h-auto rounded-lg shadow-sm border border-line object-cover"
+                  />
+                </picture>
+                <div className="flex flex-col justify-between gap-2 min-w-0">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-[11px] font-mono uppercase tracking-wider text-brass font-semibold">
+                      AI Book · 60 Skills
+                    </span>
+                    <Sparkles size={18} className="text-pine shrink-0" />
+                  </div>
+                  <p className="font-serif text-xl font-bold text-ink leading-tight">
+                    Claude Skills for Small Business
                   </p>
                   <p className="text-xs text-moss font-mono">
-                    60 Copy-Ready No-Code SKILL.md Files
+                    60 SKILL.md ZIPs · Worked Examples · 90s QA
                   </p>
                 </div>
-                <span className="text-[11px] font-mono text-pine font-semibold">
-                  Free Companion ZIP + Test Fixtures
-                </span>
               </div>
               <div className="p-6 flex flex-col gap-3 grow">
                 <h3 className="text-xl font-serif font-bold text-ink">
-                  60 Reusable AI Workflows
+                  60 Ready-to-Install SKILL.md Packages
                 </h3>
                 <p className="text-moss text-sm leading-relaxed grow">
-                  Download all 60 production-tested companion skills from the book as ready-to-upload ZIP bundles — free, with no sign-up required.
+                  60 zero-code SKILL.md workflows with worked examples, failure repairs, 90-second QA checklists, safe test fixtures, and Free-Plan Claude Projects compatibility.
                 </p>
+                <a
+                  href="/books/claude-skills-for-small-business/"
+                  className="inline-flex min-h-11 items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-brass hover:bg-brass-bright text-white text-sm font-semibold transition-colors"
+                >
+                  <span>Explore Book &amp; 60 Skills</span>
+                  <ArrowRight size={15} />
+                </a>
                 <a
                   href="/downloads/ALL-60-CLAUDE-SKILLS.zip"
                   download
-                  className="inline-flex min-h-11 items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-brass hover:bg-brass-bright text-white text-sm font-semibold transition-colors"
-                >
-                  <span>Download 60 Skills (.zip)</span>
-                  <Download size={15} />
-                </a>
-                <a
-                  href="/links/#claude-skills"
                   className="text-xs font-semibold text-leaf hover:text-pine inline-flex items-center gap-1"
                 >
-                  <span>Open Companion Book Hub (/links)</span>
-                  <ArrowRight size={12} />
+                  <span>Download 60 Free Skills (.zip)</span>
+                  <Download size={12} />
                 </a>
               </div>
             </article>

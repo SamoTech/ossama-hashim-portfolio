@@ -7,6 +7,23 @@
       "**/.*",
       "**/node_modules/**"
     ],
+    "redirects": [
+      {
+        "source": "/books/the-claude-skills-playbook",
+        "destination": "/books/claude-skills-for-small-business/",
+        "type": 301
+      },
+      {
+        "source": "/books/the-claude-skills-playbook/**",
+        "destination": "/books/claude-skills-for-small-business/",
+        "type": 301
+      },
+      {
+        "source": "/claude-skills/manifest.json",
+        "destination": "/books/claude-skills-for-small-business/manifest.json",
+        "type": 301
+      }
+    ],
     "headers": [
       {
         "source": "/assets/**",
