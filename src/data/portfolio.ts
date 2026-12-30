@@ -15,6 +15,7 @@ export interface BookItem {
   badge: string;
   category: BookCategory;
   cover?: string;
+  coverWebp?: string;
   coverAlt?: string;
   summary: string;
   links: BookLink[];
@@ -132,7 +133,7 @@ export const DOMAIN_PILLARS: DomainPillar[] = [
     subtitle: 'Amazon KDP · Fiction · Puzzles · AI Playbooks',
     description:
       'Writing atmospheric psychological thrillers, folk horror, senior-friendly large-print puzzle volumes, children’s books, and no-code AI playbooks.',
-    highlights: ['The Claude Skills Playbook (60 free skills)', 'The Names Beneath the Static & Mark Her Absent', 'KDP Cover Fixer & Free Publishing Academy'],
+    highlights: ['Claude Skills for Small Business (60 free SKILL.md packages)', 'The Names Beneath the Static & Mark Her Absent', 'KDP Cover Fixer & Free Publishing Academy'],
   },
 ];
 
@@ -255,26 +256,35 @@ export const ANDROID_APPS: AndroidAppItem[] = [
 
 export const BOOKS: BookItem[] = [
   {
-    id: 'claude-skills-playbook',
-    title: 'The Claude Skills Playbook',
-    badge: 'AI & Automation · 60 Free Companion Skills',
+    id: 'claude-skills-for-small-business',
+    title: 'Claude Skills for Small Business',
+    badge: 'AI & Automation · 60 Ready-to-Install SKILL.md Packages',
     category: 'ai',
+    cover: '/covers/Claude-Skills-for-Small-Business-thumb.jpg',
+    coverWebp: '/covers/Claude-Skills-for-Small-Business-thumb.webp',
+    coverAlt: 'Cover of Claude Skills for Small Business by Ossama Hashim',
     summary:
-      'A practical, no-code handbook for turning repeatable workflows into reusable Claude Skills — paired with 60 copy-ready SKILL.md bundles, test fixtures, and one-click ZIP downloads.',
+      '60 ready-to-install SKILL.md packages with 60 worked examples, 60 safe test fixtures, failure repairs, 90-second QA checklists, an automated validator, and Free-Plan Claude Projects compatibility — zero code required.',
     links: [
+      {
+        label: 'Book guide, comparison & 60-Skill catalog',
+        action: 'Explore 60 Skills',
+        href: '/books/claude-skills-for-small-business/',
+        ariaLabel: 'Explore Claude Skills for Small Business book page and 60-Skill catalog',
+      },
       {
         label: 'Kindle edition ($4.99 / Kindle Unlimited)',
         action: 'Buy on Amazon',
         href: 'https://www.amazon.com/dp/B0HY6LR1L5',
         external: true,
-        ariaLabel: 'Buy The Claude Skills Playbook Kindle edition on Amazon',
+        ariaLabel: 'Buy Claude Skills for Small Business Kindle edition on Amazon',
       },
       {
-        label: 'Paperback edition ($16.99)',
+        label: 'Paperback edition ($16.99 · ISBN 9798158516283)',
         action: 'Paperback on Amazon',
         href: 'https://www.amazon.com/dp/B0HY6RGRTZ',
         external: true,
-        ariaLabel: 'Buy The Claude Skills Playbook Paperback edition on Amazon',
+        ariaLabel: 'Buy Claude Skills for Small Business Paperback edition on Amazon',
       },
       {
         label: 'All 60 Companion Skills (.zip)',
@@ -287,11 +297,6 @@ export const BOOKS: BookItem[] = [
         action: 'Browse on GitHub',
         href: 'https://github.com/SamoTech/claude-skills-playbook',
         external: true,
-      },
-      {
-        label: 'Companion links & book resources',
-        action: 'Open /links',
-        href: '/links/#claude-skills',
       },
     ],
   },
@@ -576,7 +581,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   },
   {
     q: 'Are there free book samples and companion downloads?',
-    a: 'Yes — no account is required. You can download all 60 copy-ready Claude Skills from The Claude Skills Playbook (.zip), 2 printable large-print number search puzzles, 12 coloring pages from 3 kids’ books, and stream Chapter 1 of The Names Beneath the Static on YouTube.',
+    a: 'Yes — no account is required. You can download all 60 ready-to-install SKILL.md packages from Claude Skills for Small Business (.zip), 2 printable large-print number search puzzles, 12 coloring pages from 3 kids’ books, and stream Chapter 1 of The Names Beneath the Static on YouTube.',
   },
   {
     q: 'How can I try or test SamoTech Android apps?',
