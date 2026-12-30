@@ -589,6 +589,6 @@ export const FAQ_ITEMS: FaqItem[] = [
   },
   {
     q: 'Can I collaborate, hire, or sponsor your open-source work?',
-    a: 'Yes. For IT/security consulting, app support, or publishing inquiries, email ossam.hashim@gmail.com. To support ongoing maintenance of PolicyForge, Radio Atlas, and open-source tools, you can sponsor @SamoTech directly on GitHub Sponsors.',
+    a: 'Yes. For IT/security consulting, app support, or publishing inquiries, email contact@ossama-hashim.cv (general & consulting), support@ossama-hashim.cv (apps & tools), or books@ossama-hashim.cv (publishing). To support ongoing maintenance of PolicyForge, Radio Atlas, and open-source tools, you can sponsor @SamoTech directly on GitHub Sponsors.',
   },
 ];
