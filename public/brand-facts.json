@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-30",
+  "canonical_domain": "https://ossama-hashim.cv/",
+  "identity": {
+    "name": "Ossama Hashim",
+    "studio": "SamoTech",
+    "location": "Cairo, Egypt",
+    "roles": [
+      "IT Manager",
+      "Windows Security & AI Systems Engineer",
+      "SamoTech Android Studio Founder",
+      "Independent Author"
+    ],
+    "github_rank_egypt": "#7 most active GitHub committer in Egypt (4,460+ public commits)",
+    "contact": {
+      "engineering_and_apps": "ossam.hashim@gmail.com",
+      "publishing": "samo.hossam@gmail.com"
+    },
+    "profiles": {
+      "github": "https://github.com/SamoTech",
+      "linkedin": "https://www.linkedin.com/in/ossamahashim/",
+      "amazon_author": "https://www.amazon.com/author/ossama.hashim",
+      "goodreads": "https://www.goodreads.com/author/show/73207591.Ossama_Hashim",
+      "youtube": "https://www.youtube.com/@OssamaHashimAudio",
+      "sponsors": "https://github.com/sponsors/SamoTech"
+    }
+  },
+  "machine_endpoints": {
+    "llms_txt": "https://ossama-hashim.cv/llms.txt",
+    "llms_full_txt": "https://ossama-hashim.cv/llms-full.txt",
+    "sitemap_index": "https://ossama-hashim.cv/sitemap.xml",
+    "claude_skills_manifest": "https://ossama-hashim.cv/books/claude-skills-for-small-business/manifest.json",
+    "claude_skills_llms": "https://ossama-hashim.cv/books/claude-skills-for-small-business/llms.txt",
+    "ads_txt": "https://ossama-hashim.cv/ads.txt",
+    "app_ads_txt": "https://ossama-hashim.cv/app-ads.txt"
+  },
+  "unified_sites": [
+    { "name": "Executive Portfolio", "url": "https://ossama-hashim.cv/", "category": "hub" },
+    { "name": "Official Links Hub", "url": "https://ossama-hashim.cv/links/", "category": "hub" },
+    { "name": "SamoTech Studio & Play Compliance", "url": "https://ossama-hashim.cv/samotech/", "category": "android" },
+    { "name": "Mandala Art: Color Book", "url": "https://ossama-hashim.cv/apps/mandala-art/", "category": "android" },
+    { "name": "Keep or Cancel: Trials & Bills", "url": "https://ossama-hashim.cv/apps/keep-or-cancel/", "category": "android" },
+    { "name": "PriceHub Egypt", "url": "https://ossama-hashim.cv/apps/pricehub/", "category": "commerce" },
+    { "name": "Radio Atlas", "url": "https://ossama-hashim.cv/tools/radio/", "category": "media" },
+    { "name": "PolicyForge", "url": "https://ossama-hashim.cv/tools/policyforge/", "category": "security" },
+    { "name": "RepoSource Registry", "url": "https://ossama-hashim.cv/tools/repo-registry/", "category": "developer" },
+    { "name": "KDP Cover Fixer & Academy", "url": "https://ossama-hashim.cv/tools/kdp-cover-fixer/", "category": "publishing" }
+  ],
+  "flagship_book": {
+    "title": "Claude Skills for Small Business",
+    "subtitle": "60 Ready-to-Install SKILL.md Packages with Worked Examples, Failure Repairs, and 90-Second QA Checklists",
+    "isbn13": "9798158516283",
+    "pages": 211,
+    "canonical_url": "https://ossama-hashim.cv/books/claude-skills-for-small-business/",
+    "kindle": { "asin": "B0HY6LR1L5", "price_usd": 4.99, "kindle_unlimited": true, "url": "https://www.amazon.com/dp/B0HY6LR1L5" },
+    "paperback": { "asin": "B0HY6RGRTZ", "price_usd": 16.99, "url": "https://www.amazon.com/dp/B0HY6RGRTZ" },
+    "free_zip_url": "https://ossama-hashim.cv/downloads/ALL-60-CLAUDE-SKILLS.zip",
+    "github_repo": "https://github.com/SamoTech/claude-skills-playbook",
+    "manifest_url": "https://ossama-hashim.cv/books/claude-skills-for-small-business/manifest.json",
+    "free_plan_compatible": true,
+    "code_required": false
+  },
+  "android_apps": [
+    { "name": "Mandala Art: Color Book", "package_id": "com.samotech.mandalaart", "status": "Production", "play_url": "https://play.google.com/store/apps/details?id=com.samotech.mandalaart", "portal_url": "https://ossama-hashim.cv/apps/mandala-art/" },
+    { "name": "Keep or Cancel: Trials & Bills", "package_id": "com.samotech.keeporcancel", "status": "Closed Testing", "portal_url": "https://ossama-hashim.cv/apps/keep-or-cancel/" },
+    { "name": "VitalDiary: Wellness Journal", "package_id": "com.samotech.vitaldiary", "status": "Closed Testing", "portal_url": "https://ossama-hashim.cv/samotech/apps/vitaldiary/" },
+    { "name": "Luca Download Manager", "package_id": "com.samotech.Lucadownloadmanager", "status": "Internal Test", "play_url": "https://play.google.com/store/apps/details?id=com.samotech.Lucadownloadmanager", "portal_url": "https://ossama-hashim.cv/samotech/?app=luca-download-manager&page=overview" },
+    { "name": "SamoTech Multi Model Chat", "package_id": "com.samotech.samotechmultimodelchat", "status": "Internal Test", "play_url": "https://play.google.com/store/apps/details?id=com.samotech.samotechmultimodelchat", "portal_url": "https://ossama-hashim.cv/samotech/?app=samotech-multi-model-chat&page=overview" },
+    { "name": "Egypt Travel Guide", "package_id": "com.samotech.museum", "status": "Internal Test", "play_url": "https://play.google.com/store/apps/details?id=com.samotech.museum", "portal_url": "https://ossama-hashim.cv/samotech/?app=egypt-travel-guide&page=overview" }
+  ],
+  "open_source_packages": [
+    { "name": "PolicyForge-Audit", "registry": "PowerShell Gallery", "version": "1.3.0", "url": "https://www.powershellgallery.com/packages/PolicyForge-Audit/1.3.0" },
+    { "name": "drixl", "registry": "PyPI", "url": "https://pypi.org/project/drixl/" },
+    { "name": "DevLens Repo Health", "registry": "GitHub Marketplace", "url": "https://github.com/marketplace/actions/devlens-repo-health" }
+  ]
+}
