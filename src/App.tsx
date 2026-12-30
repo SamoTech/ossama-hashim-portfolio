@@ -994,15 +994,23 @@ export default function App() {
               <ul className="space-y-1.5 text-xs">
                 <li><a href="/links/" className="hover:text-white">All Book &amp; Social Links</a></li>
                 <li><a href="/downloads/ALL-60-CLAUDE-SKILLS.zip" download className="hover:text-white">60 Free Claude Skills (.zip)</a></li>
+                <li><a href="/privacy/" className="hover:text-white">Privacy Policy</a></li>
+                <li><a href="/terms/" className="hover:text-white">Terms of Use</a></li>
                 <li><a href="/sitemap.xml" className="hover:text-white">Unified Sitemap Index</a></li>
-                <li><a href="/app-ads.txt" className="hover:text-white">app-ads.txt</a></li>
+                <li><a href="/ads.txt" className="hover:text-white">ads.txt</a> · <a href="/app-ads.txt" className="hover:text-white">app-ads.txt</a></li>
               </ul>
             </div>
           </div>
 
           <div className="pt-6 border-t border-cream/15 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-cream/70">
             <p>© {new Date().getFullYear()} Ossama Hashim · SamoTech. All rights reserved.</p>
-            <p className="font-mono">IT Manager · Security &amp; AI Engineer · Author</p>
+            <p className="flex flex-wrap items-center gap-3">
+              <a href="/privacy/" className="hover:text-white">Privacy Policy</a>
+              <span aria-hidden="true">·</span>
+              <a href="/terms/" className="hover:text-white">Terms of Use</a>
+              <span aria-hidden="true">·</span>
+              <span className="font-mono">IT Manager · Security &amp; AI Engineer · Author</span>
+            </p>
           </div>
         </div>
       </footer>
