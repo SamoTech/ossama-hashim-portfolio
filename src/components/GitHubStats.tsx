@@ -223,7 +223,7 @@ export default function GitHubStats() {
         <div>
           <p className="inline-flex items-center gap-2 text-brass font-semibold text-xs uppercase tracking-[0.16em]">
             <Award size={15} />
-            <span>Ranked #7 Most Active GitHub User in Egypt · 4,460+ Commits</span>
+            <span>Ranked #5 Most Active GitHub User in Egypt · 4,670+ Commits</span>
           </p>
           <h2 className="text-3xl sm:text-4xl font-serif font-bold text-ink tracking-tight mt-1.5">
             Open Source, by the Numbers

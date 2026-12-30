@@ -15,7 +15,7 @@
 - **Location:** Cairo, Egypt
 - **Roles:** IT Manager · Windows Security & AI Systems Engineer · SamoTech Android Studio Founder · Published Author
 - **Verified Recognition:**
-  - Ranked **#7 most active GitHub user in Egypt** (`4,460+` public commits, verified on https://committers.top/egypt.html)
+  - Ranked **#5 most active GitHub user in Egypt** (`4,670+` public commits, verified on https://committers.top/egypt.html)
   - **50+ public open-source repositories** and **285+ GitHub followers** (https://github.com/SamoTech)
   - Published packages across **PowerShell Gallery**, **PyPI**, **GitHub Marketplace**, **Google Play**, and **Amazon KDP**
   - Merged upstream open-source contributions to **OrbitOS** (`codehubbers/OrbitOS` PRs #221, #247, #252) and **Cloudstream** (`recloudstream/cloudstream` PRs #3241, #3252)
