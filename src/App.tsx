@@ -193,14 +193,21 @@ export default function App() {
 
             <div className="shrink-0">
               <div className="relative w-44 h-44 sm:w-56 sm:h-56 lg:w-64 lg:h-64 rounded-[28px] bg-gradient-to-br from-pine via-leaf to-brass p-1.5 shadow-xl">
-                <img
-                  src="/author-photo.jpg"
-                  alt="Ossama Hashim — IT Manager, Security & AI Engineer, Android Developer & Author"
-                  width="592"
-                  height="592"
-                  fetchPriority="high"
-                  className="w-full h-full object-cover rounded-[22px]"
-                />
+                <picture>
+                  <source
+                    type="image/webp"
+                    srcSet="/author-photo-320.webp 320w, /author-photo-592.webp 592w"
+                    sizes="(min-width: 1024px) 256px, (min-width: 640px) 224px, 176px"
+                  />
+                  <img
+                    src="/author-photo.jpg"
+                    alt="Ossama Hashim — IT Manager, Security & AI Engineer, Android Developer & Author"
+                    width="592"
+                    height="592"
+                    fetchPriority="high"
+                    className="w-full h-full object-cover rounded-[22px]"
+                  />
+                </picture>
               </div>
             </div>
           </div>
@@ -520,7 +527,8 @@ export default function App() {
                         href={tool.repoUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-xs font-semibold text-moss hover:text-pine inline-flex items-center gap-1"
+                        aria-label={`View ${tool.name} source code on GitHub`}
+                        className="text-xs font-semibold text-moss hover:text-pine inline-flex items-center gap-1 py-1.5"
                       >
                         <Github size={12} />
                         <span>Source</span>
@@ -754,26 +762,28 @@ export default function App() {
                     </div>
                     <p className="text-moss text-sm leading-relaxed">{proj.desc}</p>
                   </div>
-                  <div className="pt-3 border-t border-line-soft flex items-center gap-3 text-xs font-semibold">
+                  <div className="pt-3 border-t border-line-soft flex items-center gap-4 text-xs font-semibold">
                     {proj.liveHref && (
                       <>
                         <a
                           href={proj.liveHref}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="text-leaf hover:text-pine inline-flex items-center gap-1"
+                          aria-label={`Open ${proj.name} live tool`}
+                          className="text-leaf hover:text-pine inline-flex items-center gap-1 py-1.5"
                         >
                           <span>Live Tool</span>
                           <ExternalLink size={12} />
                         </a>
-                        <span className="text-line">·</span>
+                        <span className="text-line" aria-hidden="true">·</span>
                       </>
                     )}
                     <a
                       href={proj.repoHref}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-leaf hover:text-pine inline-flex items-center gap-1"
+                      aria-label={`View ${proj.name} repository on GitHub`}
+                      className="text-leaf hover:text-pine inline-flex items-center gap-1 py-1.5"
                     >
                       <span>GitHub</span>
                       <ExternalLink size={12} />
@@ -963,51 +973,51 @@ export default function App() {
               <p className="font-mono text-xs text-brass-bright">ossama-hashim.cv</p>
             </div>
 
-            <div className="space-y-2.5">
+            <div className="space-y-2">
               <p className="text-xs font-semibold uppercase tracking-wider text-brass-bright">
                 Web Tools
               </p>
-              <ul className="space-y-1.5 text-xs">
-                <li><a href="/tools/policyforge/" className="hover:text-white">PolicyForge</a></li>
-                <li><a href="/tools/radio/" className="hover:text-white">Radio Atlas</a></li>
-                <li><a href="/tools/repo-registry/" className="hover:text-white">RepoSource Registry</a></li>
-                <li><a href="/tools/kdp-cover-fixer/" className="hover:text-white">KDP Cover Fixer &amp; Academy</a></li>
+              <ul className="space-y-0.5 text-xs">
+                <li><a href="/tools/policyforge/" className="inline-block py-1.5 hover:text-white">PolicyForge</a></li>
+                <li><a href="/tools/radio/" className="inline-block py-1.5 hover:text-white">Radio Atlas</a></li>
+                <li><a href="/tools/repo-registry/" className="inline-block py-1.5 hover:text-white">RepoSource Registry</a></li>
+                <li><a href="/tools/kdp-cover-fixer/" className="inline-block py-1.5 hover:text-white">KDP Cover Fixer &amp; Academy</a></li>
               </ul>
             </div>
 
-            <div className="space-y-2.5">
+            <div className="space-y-2">
               <p className="text-xs font-semibold uppercase tracking-wider text-brass-bright">
                 Apps &amp; Studio
               </p>
-              <ul className="space-y-1.5 text-xs">
-                <li><a href="/apps/mandala-art/" className="hover:text-white">Mandala Art: Color Book</a></li>
-                <li><a href="/apps/keep-or-cancel/" className="hover:text-white">Keep or Cancel</a></li>
-                <li><a href="/apps/pricehub/" className="hover:text-white">PriceHub Egypt</a></li>
-                <li><a href="/samotech/" className="hover:text-white">SamoTech Compliance Hub</a></li>
+              <ul className="space-y-0.5 text-xs">
+                <li><a href="/apps/mandala-art/" className="inline-block py-1.5 hover:text-white">Mandala Art: Color Book</a></li>
+                <li><a href="/apps/keep-or-cancel/" className="inline-block py-1.5 hover:text-white">Keep or Cancel</a></li>
+                <li><a href="/apps/pricehub/" className="inline-block py-1.5 hover:text-white">PriceHub Egypt</a></li>
+                <li><a href="/samotech/" className="inline-block py-1.5 hover:text-white">SamoTech Compliance Hub</a></li>
               </ul>
             </div>
 
-            <div className="space-y-2.5">
+            <div className="space-y-2">
               <p className="text-xs font-semibold uppercase tracking-wider text-brass-bright">
                 Resources
               </p>
-              <ul className="space-y-1.5 text-xs">
-                <li><a href="/links/" className="hover:text-white">All Book &amp; Social Links</a></li>
-                <li><a href="/downloads/ALL-60-CLAUDE-SKILLS.zip" download className="hover:text-white">60 Free Claude Skills (.zip)</a></li>
-                <li><a href="/privacy/" className="hover:text-white">Privacy Policy</a></li>
-                <li><a href="/terms/" className="hover:text-white">Terms of Use</a></li>
-                <li><a href="/sitemap.xml" className="hover:text-white">Unified Sitemap Index</a></li>
-                <li><a href="/ads.txt" className="hover:text-white">ads.txt</a> · <a href="/app-ads.txt" className="hover:text-white">app-ads.txt</a></li>
+              <ul className="space-y-0.5 text-xs">
+                <li><a href="/links/" className="inline-block py-1.5 hover:text-white">All Book &amp; Social Links</a></li>
+                <li><a href="/downloads/ALL-60-CLAUDE-SKILLS.zip" download className="inline-block py-1.5 hover:text-white">60 Free Claude Skills (.zip)</a></li>
+                <li><a href="/privacy/" className="inline-block py-1.5 hover:text-white">Privacy Policy</a></li>
+                <li><a href="/terms/" className="inline-block py-1.5 hover:text-white">Terms of Use</a></li>
+                <li><a href="/sitemap.xml" className="inline-block py-1.5 hover:text-white">Unified Sitemap Index</a></li>
+                <li className="flex items-center gap-3"><a href="/ads.txt" className="inline-block py-1.5 hover:text-white">ads.txt</a> <span aria-hidden="true">·</span> <a href="/app-ads.txt" className="inline-block py-1.5 hover:text-white">app-ads.txt</a></li>
               </ul>
             </div>
           </div>
 
           <div className="pt-6 border-t border-cream/15 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-cream/70">
             <p>© {new Date().getFullYear()} Ossama Hashim · SamoTech. All rights reserved.</p>
-            <p className="flex flex-wrap items-center gap-3">
-              <a href="/privacy/" className="hover:text-white">Privacy Policy</a>
+            <p className="flex flex-wrap items-center gap-4">
+              <a href="/privacy/" className="inline-block py-1.5 hover:text-white">Privacy Policy</a>
               <span aria-hidden="true">·</span>
-              <a href="/terms/" className="hover:text-white">Terms of Use</a>
+              <a href="/terms/" className="inline-block py-1.5 hover:text-white">Terms of Use</a>
               <span aria-hidden="true">·</span>
               <span className="font-mono">IT Manager · Security &amp; AI Engineer · Author</span>
             </p>

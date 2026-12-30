@@ -12,7 +12,7 @@
   --color-pine: #0e3d2c;
   --color-pine-deep: #092a1e;
   --color-leaf: #0e7a4f;
-  --color-brass: #a97a1f;
+  --color-brass: #7c5612;
   --color-brass-bright: #c9962e;
   --color-line: #d9c9a6;
   --color-line-soft: #e7ddc4;
@@ -80,6 +80,7 @@ body {
   display: flex;
   align-items: center;
   gap: 0.75rem;
+  min-block-size: 3rem;
   padding-block: 1.125rem;
   cursor: pointer;
   font-family: var(--font-serif);

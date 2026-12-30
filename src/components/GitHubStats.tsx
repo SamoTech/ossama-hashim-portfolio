@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import {
   Github,
   Star,
@@ -136,11 +136,15 @@ function langColor(language: string | null): string {
 
 export default function GitHubStats() {
   const [stats, setStats] = useState<GitHubStatsData>(BASELINE);
+  const sectionRef = useRef<HTMLElement | null>(null);
 
   useEffect(() => {
     let cancelled = false;
+    let started = false;
 
     async function load() {
+      if (started) return;
+      started = true;
       try {
         const [userRes, reposRes] = await Promise.all([
           fetch('https://api.github.com/users/SamoTech'),
@@ -188,7 +192,24 @@ export default function GitHubStats() {
       }
     }
 
-    load();
+    const node = sectionRef.current;
+    if (typeof IntersectionObserver !== 'undefined' && node) {
+      const observer = new IntersectionObserver(
+        (entries) => {
+          if (entries.some((e) => e.isIntersecting)) {
+            observer.disconnect();
+            load();
+          }
+        },
+        { rootMargin: '400px 0px' },
+      );
+      observer.observe(node);
+      return () => {
+        cancelled = true;
+        observer.disconnect();
+      };
+    }
+
     return () => {
       cancelled = true;
     };
@@ -197,7 +218,7 @@ export default function GitHubStats() {
   const maxLang = Math.max(1, ...stats.languages.map((l) => l.count));
 
   return (
-    <section id="github" className="deferred-section scroll-mt-24 space-y-8">
+    <section ref={sectionRef} id="github" className="deferred-section scroll-mt-24 space-y-8">
       <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
         <div>
           <p className="inline-flex items-center gap-2 text-brass font-semibold text-xs uppercase tracking-[0.16em]">
