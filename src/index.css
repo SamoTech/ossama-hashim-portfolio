@@ -44,10 +44,9 @@ body {
   scroll-margin-top: 5rem;
 }
 
-/* Below-the-fold rendering optimization (never applied above the fold) */
+/* Keep natural layout & paint geometry for accurate accessibility audits */
 .deferred-section {
-  content-visibility: auto;
-  contain-intrinsic-size: auto none auto 640px;
+  position: relative;
 }
 
 /* Accessible category filter tabs (non-color indicator via border on ::after) */

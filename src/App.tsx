@@ -605,7 +605,8 @@ export default function App() {
                 <div className="pt-4 border-t border-line-soft flex items-center justify-between gap-2">
                   <a
                     href={app.portalHref}
-                    className="text-xs font-semibold text-moss hover:text-pine transition-colors"
+                    aria-label={`${app.portalLabel} — ${app.name}`}
+                    className="text-xs font-semibold text-moss hover:text-pine transition-colors py-1.5"
                   >
                     {app.portalLabel}
                   </a>
@@ -613,7 +614,8 @@ export default function App() {
                     href={app.primaryHref}
                     target={app.primaryExternal ? '_blank' : undefined}
                     rel={app.primaryExternal ? 'noopener noreferrer' : undefined}
-                    className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine transition-colors shrink-0"
+                    aria-label={`${app.primaryLabel} — ${app.name}`}
+                    className="inline-flex items-center gap-1 text-xs font-semibold text-leaf hover:text-pine transition-colors shrink-0 py-1.5"
                   >
                     <span>{app.primaryLabel}</span>
                     {app.primaryExternal ? (
@@ -703,7 +705,7 @@ export default function App() {
                         href={item.href}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="font-serif font-bold text-ink hover:text-leaf inline-flex items-center gap-1.5"
+                        className="font-serif font-bold text-ink hover:text-leaf inline-flex items-center gap-1.5 py-1.5"
                       >
                         <span>{item.project}</span>
                         <ExternalLink size={12} />
@@ -770,7 +772,7 @@ export default function App() {
                           target="_blank"
                           rel="noopener noreferrer"
                           aria-label={`Open ${proj.name} live tool`}
-                          className="text-leaf hover:text-pine inline-flex items-center gap-1 py-1.5"
+                          className="text-leaf hover:text-pine inline-flex items-center gap-1 py-2"
                         >
                           <span>Live Tool</span>
                           <ExternalLink size={12} />
@@ -783,7 +785,7 @@ export default function App() {
                       target="_blank"
                       rel="noopener noreferrer"
                       aria-label={`View ${proj.name} repository on GitHub`}
-                      className="text-leaf hover:text-pine inline-flex items-center gap-1 py-1.5"
+                      className="text-leaf hover:text-pine inline-flex items-center gap-1 py-2"
                     >
                       <span>GitHub</span>
                       <ExternalLink size={12} />
