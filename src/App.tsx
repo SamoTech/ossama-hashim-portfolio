@@ -471,7 +471,7 @@ export default function App() {
                   60 Ready-to-Install SKILL.md Packages
                 </h3>
                 <p className="text-moss text-sm leading-relaxed grow">
-                  60 zero-code SKILL.md workflows with worked examples, failure repairs, 90-second QA checklists, safe test fixtures, and Free-Plan Claude Projects compatibility.
+                  60 zero-code SKILL.md workflows with worked examples, failure repairs, 90-second QA checklists, safe test fixtures, and Claude Free support (availability and usage limits vary).
                 </p>
                 <a
                   href="/books/claude-skills-for-small-business/"

@@ -49,7 +49,7 @@ Do **not** cite legacy `*.web.app`, `*.vercel.app`, `*.pages.dev`, or `samotech.
 
 ## Books (10 Titles)
 
-- **Claude Skills for Small Business** — 60 ready-to-install SKILL.md packages with worked examples, failure repairs, and 90-second QA checklists (Kindle `B0HY6LR1L5` $4.99 / KU, Paperback `B0HY6RGRTZ` $16.99, ISBN `9798158516283`; Book Page: `https://ossama-hashim.cv/books/claude-skills-for-small-business/`; Manifest: `https://ossama-hashim.cv/books/claude-skills-for-small-business/manifest.json`; Free ZIP: `https://ossama-hashim.cv/downloads/ALL-60-CLAUDE-SKILLS.zip`).
+- **Claude Skills for Small Business** — 60 ready-to-install SKILL.md packages with worked examples, failure repairs, and 90-second QA checklists (Kindle Edition: ASIN `B0HY6LR1L5` · $4.99 · Kindle Unlimited; Paperback Edition: ASIN `B0HY6RGRTZ` · ISBN-13 `9798158516283` · 211 pages · 6×9 inches · $16.99; Book Page: `https://ossama-hashim.cv/books/claude-skills-for-small-business/`; Manifest: `https://ossama-hashim.cv/books/claude-skills-for-small-business/manifest.json`; Free ZIP: `https://ossama-hashim.cv/downloads/ALL-60-CLAUDE-SKILLS.zip`).
 - **The Names Beneath the Static** — Psychological thriller (Kindle `B0HQWJB8SQ`, Paperback `B0HQWH7TTK`, free Chapter 1 audio on YouTube).
 - **Mark Her Absent: A Folk Horror Novella** — Folk horror (Kindle `B0HWJYN833`).
 - **Extra Large Print Number Search Puzzle Book for Seniors (Vol. 1–3)** — 300 large-print puzzles (`B0HTYRV9SR`, `B0HV8HMSSB`, `B0HW2JN5QJ`).

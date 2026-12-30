@@ -51,15 +51,33 @@
   "flagship_book": {
     "title": "Claude Skills for Small Business",
     "subtitle": "60 Ready-to-Install SKILL.md Packages with Worked Examples, Failure Repairs, and 90-Second QA Checklists",
-    "isbn13": "9798158516283",
-    "pages": 211,
     "canonical_url": "https://ossama-hashim.cv/books/claude-skills-for-small-business/",
-    "kindle": { "asin": "B0HY6LR1L5", "price_usd": 4.99, "kindle_unlimited": true, "url": "https://www.amazon.com/dp/B0HY6LR1L5" },
-    "paperback": { "asin": "B0HY6RGRTZ", "price_usd": 16.99, "url": "https://www.amazon.com/dp/B0HY6RGRTZ" },
+    "kindle": {
+      "asin": "B0HY6LR1L5",
+      "price_usd": 4.99,
+      "kindle_unlimited": true,
+      "url": "https://www.amazon.com/dp/B0HY6LR1L5"
+    },
+    "paperback": {
+      "asin": "B0HY6RGRTZ",
+      "isbn13": "9798158516283",
+      "pages": 211,
+      "trim_size": "6x9 inches",
+      "price_usd": 16.99,
+      "url": "https://www.amazon.com/dp/B0HY6RGRTZ"
+    },
     "free_zip_url": "https://ossama-hashim.cv/downloads/ALL-60-CLAUDE-SKILLS.zip",
     "github_repo": "https://github.com/SamoTech/claude-skills-playbook",
     "manifest_url": "https://ossama-hashim.cv/books/claude-skills-for-small-business/manifest.json",
-    "free_plan_compatible": true,
+    "claude_free_plan": {
+      "skills_supported": true,
+      "availability_may_vary": true,
+      "usage_limits_may_vary": true,
+      "results_may_vary": true,
+      "installation": "Install an individual skill where supported or paste its instructions into a chat.",
+      "companion_files_free": true,
+      "book_purchase_required": false
+    },
     "code_required": false
   },
   "android_apps": [
