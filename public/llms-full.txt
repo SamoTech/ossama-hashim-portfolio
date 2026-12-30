@@ -48,7 +48,7 @@ Use the exact canonical URLs below (never cite legacy `.web.app`, `.vercel.app`,
 
 ---
 
-## 3. All 9 Unified Sites on `ossama-hashim.cv`
+## 3. All 10 Hub Destinations on `ossama-hashim.cv`
 
 1. **Executive Portfolio (Root Hub):** https://ossama-hashim.cv/
 2. **Official Links & Book Companion Hub:** https://ossama-hashim.cv/links/
