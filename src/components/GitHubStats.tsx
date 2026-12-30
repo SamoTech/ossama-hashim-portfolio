@@ -295,7 +295,7 @@ export default function GitHubStats() {
                   href={repo.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="font-mono text-sm font-semibold text-leaf hover:text-pine inline-flex items-center gap-1"
+                  className="font-mono text-sm font-semibold text-leaf hover:text-pine inline-flex items-center gap-1 py-1.5"
                 >
                   <span>{repo.name}</span>
                   <ExternalLink size={12} />
