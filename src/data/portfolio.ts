@@ -264,7 +264,7 @@ export const BOOKS: BookItem[] = [
     coverWebp: '/covers/Claude-Skills-for-Small-Business-thumb.webp',
     coverAlt: 'Cover of Claude Skills for Small Business by Ossama Hashim',
     summary:
-      '60 ready-to-install SKILL.md packages with 60 worked examples, 60 safe test fixtures, failure repairs, 90-second QA checklists, an automated validator, and Free-Plan Claude Projects compatibility — zero code required.',
+      '60 ready-to-install SKILL.md packages with 60 worked examples, 60 safe test fixtures, failure repairs, 90-second QA checklists, an automated validator, and Claude Free support (availability and usage limits vary) — zero code required.',
     links: [
       {
         label: 'Book guide, comparison & 60-Skill catalog',
