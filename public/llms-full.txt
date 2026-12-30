@@ -143,8 +143,9 @@ Amazon Author Page: https://www.amazon.com/author/ossama.hashim
 
 ## 6. Contact & Official Channels
 
-- **IT/Security Consulting, Collaborations & SamoTech Support:** ossam.hashim@gmail.com
-- **Author & Publishing Inquiries:** samo.hossam@gmail.com
+- **General & IT/Security Consulting:** contact@ossama-hashim.cv
+- **SamoTech Apps & Technical Support:** support@ossama-hashim.cv
+- **Author & Publishing Inquiries:** books@ossama-hashim.cv
 - **GitHub:** https://github.com/SamoTech
 - **GitHub Sponsors:** https://github.com/sponsors/SamoTech
 - **LinkedIn:** https://www.linkedin.com/in/ossamahashim/

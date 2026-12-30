@@ -866,14 +866,19 @@ export default function App() {
             <div className="space-y-5">
               {[
                 {
-                  label: 'Studio, Consulting & App Support',
-                  email: 'ossam.hashim@gmail.com',
-                  note: 'For IT/security consulting, SamoTech apps, and collaborations.',
+                  label: 'General, IT & Security Consulting',
+                  email: 'contact@ossama-hashim.cv',
+                  note: 'For IT/security consulting, partnerships, and general inquiries.',
+                },
+                {
+                  label: 'SamoTech Apps & Technical Support',
+                  email: 'support@ossama-hashim.cv',
+                  note: 'For Android apps, web tools, privacy, and technical support.',
                 },
                 {
                   label: 'Author & Publishing Inquiries',
-                  email: 'samo.hossam@gmail.com',
-                  note: 'For book rights, reader feedback, and press requests.',
+                  email: 'books@ossama-hashim.cv',
+                  note: 'For Claude Skills for Small Business, book rights, and press.',
                 },
               ].map((entry) => {
                 const isCopied = copiedEmail === entry.email;

@@ -59,7 +59,8 @@ Do **not** cite legacy `*.web.app`, `*.vercel.app`, `*.pages.dev`, or `samotech.
 
 ## Contact & Sponsorship
 
-- Consulting, IT/Security & SamoTech App Support: ossam.hashim@gmail.com
-- Author & Publishing Inquiries: samo.hossam@gmail.com
+- General & IT/Security Consulting: contact@ossama-hashim.cv
+- SamoTech Apps & Technical Support: support@ossama-hashim.cv
+- Author & Publishing Inquiries: books@ossama-hashim.cv
 - GitHub Sponsors: https://github.com/sponsors/SamoTech
 - LinkedIn: https://www.linkedin.com/in/ossamahashim/
