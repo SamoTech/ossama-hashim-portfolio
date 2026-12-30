@@ -263,6 +263,20 @@ export const BOOKS: BookItem[] = [
       'A practical, no-code handbook for turning repeatable workflows into reusable Claude Skills — paired with 60 copy-ready SKILL.md bundles, test fixtures, and one-click ZIP downloads.',
     links: [
       {
+        label: 'Kindle edition ($4.99 / Kindle Unlimited)',
+        action: 'Buy on Amazon',
+        href: 'https://www.amazon.com/dp/B0HY6LR1L5',
+        external: true,
+        ariaLabel: 'Buy The Claude Skills Playbook Kindle edition on Amazon',
+      },
+      {
+        label: 'Paperback edition ($16.99)',
+        action: 'Paperback on Amazon',
+        href: 'https://www.amazon.com/dp/B0HY6RGRTZ',
+        external: true,
+        ariaLabel: 'Buy The Claude Skills Playbook Paperback edition on Amazon',
+      },
+      {
         label: 'All 60 Companion Skills (.zip)',
         action: 'Download Free ZIP',
         href: '/downloads/ALL-60-CLAUDE-SKILLS.zip',
