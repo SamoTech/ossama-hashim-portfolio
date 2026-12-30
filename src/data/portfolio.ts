@@ -80,9 +80,9 @@ export interface FaqItem {
 
 export const PROOF_STATS: ProofStat[] = [
   {
-    value: '#7',
+    value: '#5',
     label: 'GitHub in Egypt',
-    detail: '4,460+ public commits',
+    detail: '4,670+ public commits',
     href: 'https://committers.top/egypt.html',
     external: true,
   },
@@ -573,7 +573,7 @@ export const OPEN_SOURCE_HIGHLIGHTS = [
 export const FAQ_ITEMS: FaqItem[] = [
   {
     q: 'Who is Ossama Hashim?',
-    a: 'Ossama Hashim is an IT Manager, security & AI systems engineer, Android studio founder (SamoTech), and published author based in Cairo, Egypt. He builds enterprise security tools, offline-first Android apps, open-source developer tooling (ranked #7 most active GitHub committer in Egypt), and books across fiction, puzzles, kids, and AI.',
+    a: 'Ossama Hashim is an IT Manager, security & AI systems engineer, Android studio founder (SamoTech), and published author based in Cairo, Egypt. He builds enterprise security tools, offline-first Android apps, open-source developer tooling (ranked #5 most active GitHub committer in Egypt), and books across fiction, puzzles, kids, and AI.',
   },
   {
     q: 'What is unified under ossama-hashim.cv?',
