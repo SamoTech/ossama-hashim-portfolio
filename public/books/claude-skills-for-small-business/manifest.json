@@ -7,8 +7,6 @@
     "author_url": "https://ossama-hashim.cv/",
     "kindle": {
       "asin": "B0HY6LR1L5",
-      "price_usd": 4.99,
-      "kindle_unlimited": true,
       "url": "https://www.amazon.com/dp/B0HY6LR1L5"
     },
     "paperback": {
@@ -16,7 +14,6 @@
       "isbn13": "9798158516283",
       "pages": 211,
       "trim_size": "6x9 inches",
-      "price_usd": 16.99,
       "url": "https://www.amazon.com/dp/B0HY6RGRTZ"
     },
     "kindle_asin": "B0HY6LR1L5",

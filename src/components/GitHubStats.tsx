@@ -83,7 +83,7 @@ const BASELINE: GitHubStatsData = {
     {
       name: 'DRIXL',
       description:
-        'Compressed inter-agent communication protocol for multi-agent AI systems — cuts token costs by 80%.',
+        'Compressed inter-agent communication protocol for multi-agent AI systems — supports compact and XML messages.',
       language: 'Python',
       stars: 3,
       forks: 1,
@@ -223,7 +223,7 @@ export default function GitHubStats() {
         <div>
           <p className="inline-flex items-center gap-2 text-brass font-semibold text-xs uppercase tracking-[0.16em]">
             <Award size={15} />
-            <span>Ranked #5 Most Active GitHub User in Egypt · 4,670+ Commits</span>
+            <span>Ranked #5 in Egypt on Committers.top · 4,740 commits · 31 Dec 2026</span>
           </p>
           <h2 className="text-3xl sm:text-4xl font-serif font-bold text-ink tracking-tight mt-1.5">
             Open Source, by the Numbers

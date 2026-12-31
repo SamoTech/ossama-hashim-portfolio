@@ -125,7 +125,7 @@ export default function BookCatalog() {
                   <span className="text-sm font-medium text-ink">{item.label}</span>
                   <a
                     href={item.href}
-                    aria-label={item.ariaLabel}
+                    aria-label={item.ariaLabel?.includes(item.action) ? item.ariaLabel : [item.action, item.ariaLabel].filter(Boolean).join(" — ")}
                     target={item.external ? '_blank' : undefined}
                     rel={item.external ? 'noopener noreferrer' : undefined}
                     download={item.download ? true : undefined}

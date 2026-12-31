@@ -85,7 +85,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:1rem;margin-bottom:.5rem}
       <p class="lede">100 brand-new number search grids—zero repeats from Volumes 1 or 2—structured across four progressive difficulty levels from relaxed warm-ups to full eight-direction hunts.</p>
       <div class="cta-row">
         <a class="btn btn-primary" data-event="book_cta_click" data-product="number_search_3" href="https://www.amazon.com/dp/B0HW2JN5QJ" target="_blank" rel="noopener" aria-label="Buy Paperback of Extra Large Print Number Search Vol. 3 on Amazon">Buy Paperback (Vol. 3)</a>
-<a class="btn btn-brass" data-event="book_cta_click" data-product="sample_number_search" href="https://drive.google.com/file/d/13u4BYn5EnnwkEg5sF5SrxCPDUbpNPyol/view?usp=drivesdk" target="_blank" rel="noopener" aria-label="Download free 2-puzzle printable PDF sample">Download 2 Free Printable Puzzles (PDF)</a>
+<a class="btn btn-brass" data-event="book_cta_click" data-product="sample_number_search" href="https://drive.google.com/file/d/13u4BYn5EnnwkEg5sF5SrxCPDUbpNPyol/view?usp=drivesdk" target="_blank" rel="noopener" aria-label="Open the shared Number Search series sample PDF">Try 2 puzzles · shared series sample (PDF)</a>
 <a class="btn btn-ghost" data-event="book_cta_click" data-product="compare_ns" href="/books/number-search-series/" aria-label="Compare all 3 volumes of Extra Large Print Number Search">Compare Volumes 1, 2 &amp; 3</a>
       </div>
     </div>
@@ -123,7 +123,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:1rem;margin-bottom:.5rem}
 </div></footer>
 <script>
 document.querySelectorAll('[data-event]').forEach(function(a){a.addEventListener('click',function(){
-  if(window.gtag) gtag('event',a.dataset.event,{product_id:a.dataset.product,book_slug:"number-search-volume-3",link_url:a.href});
+  if(window.gtag) gtag('event',a.dataset.event,{product_id:a.dataset.product,book_slug:"number-search-volume-3",action_type:a.dataset.event,placement:a.dataset.position||'book_page',link_domain:a.hostname,link_type:a.hostname==='drive.google.com'?'sample':a.hostname==='www.amazon.com'?'book':'navigation'});
 });});
 </script>
 </body>

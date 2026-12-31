@@ -121,7 +121,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:1rem;margin-bottom:.5rem}
 </div></footer>
 <script>
 document.querySelectorAll('[data-event]').forEach(function(a){a.addEventListener('click',function(){
-  if(window.gtag) gtag('event',a.dataset.event,{product_id:a.dataset.product,book_slug:"mark-her-absent",link_url:a.href});
+  if(window.gtag) gtag('event',a.dataset.event,{product_id:a.dataset.product,book_slug:"mark-her-absent",action_type:a.dataset.event,placement:a.dataset.position||'book_page',link_domain:a.hostname,link_type:a.hostname==='drive.google.com'?'sample':a.hostname==='www.amazon.com'?'book':'navigation'});
 });});
 </script>
 </body>

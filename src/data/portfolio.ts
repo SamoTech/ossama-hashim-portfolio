@@ -81,8 +81,8 @@ export interface FaqItem {
 export const PROOF_STATS: ProofStat[] = [
   {
     value: '#5',
-    label: 'GitHub in Egypt',
-    detail: '4,670+ public commits',
+    label: 'Egypt · Committers.top',
+    detail: '4,740 public commits · 31 Dec 2026',
     href: 'https://committers.top/egypt.html',
     external: true,
   },
@@ -119,14 +119,14 @@ export const DOMAIN_PILLARS: DomainPillar[] = [
     subtitle: 'Agents · Protocols · Automation · CI/CD',
     description:
       'Designing portable skill registries, compressed multi-agent protocols, persistent local memory layers, and GitHub Actions that cut operational overhead.',
-    highlights: ['DRIXL on PyPI (80% token savings)', 'Skills Tree & Tasleem AI handoffs', 'DevLens GitHub Marketplace Action'],
+    highlights: ['DRIXL on PyPI (compact message format)', 'Skills Tree & Tasleem AI handoffs', 'DevLens GitHub Marketplace Action'],
   },
   {
     title: 'SamoTech Android Studio',
     subtitle: 'Offline-First · Privacy-Respecting · Kotlin',
     description:
       'Building calm, fast native Android apps focused on zero-friction utility, creative flow, and strict privacy — without unnecessary accounts or clutter.',
-    highlights: ['Mandala Art: Color Book (Production v446)', 'Keep or Cancel (No ads, offline-only)', 'PriceHub Egypt (43+ verified local stores)'],
+    highlights: ['Mandala Art: Color Book (Production v446)', 'Keep or Cancel (No ads, offline-only)', 'PriceHub Egypt (Egyptian price comparison)'],
   },
   {
     title: 'Author & Independent Publishing',
@@ -182,7 +182,7 @@ export const ANDROID_APPS: AndroidAppItem[] = [
     status: 'Production',
     iconSrc: '/apps/mandala-icon.png',
     description:
-      'Offline-first mindful Android coloring studio: 15 new drawings every Monday, Studio symmetry builder, timelapse video export for Reels/Shorts, and Zen Mode soundscapes.',
+      'Offline-first mindful Android coloring studio: weekly designs, Studio symmetry builder, timelapse video export for Reels/Shorts, and five Zen Mode soundscapes.',
     portalHref: '/apps/mandala-art/',
     portalLabel: 'App Portal & Privacy',
     primaryHref: 'https://play.google.com/store/apps/details?id=com.samotech.mandalaart',
@@ -203,11 +203,11 @@ export const ANDROID_APPS: AndroidAppItem[] = [
   },
   {
     name: 'PriceHub Egypt',
-    version: '43+ Local Stores',
-    status: 'Live Daily Prices',
+    version: 'Egypt · EGP',
+    status: 'Price Comparison',
     iconKind: 'globe',
     description:
-      'Compare verified Egyptian cash prices in EGP across 43+ trusted stores for phones, laptops, gaming consoles, home appliances, and fashion — refreshed daily.',
+      'Compare cash prices in EGP for phones, laptops, consoles, appliances and fashion. Check the store, warranty and time of the last price check before buying.',
     portalHref: '/apps/pricehub/',
     portalLabel: 'Price Comparisons',
     primaryHref: '/apps/pricehub/',
@@ -270,14 +270,14 @@ export const BOOKS: BookItem[] = [
         ariaLabel: 'Explore Claude Skills for Small Business book page and 60-Skill catalog',
       },
       {
-        label: 'Kindle edition ($4.99 / Kindle Unlimited)',
+        label: 'Kindle edition (Check current price on Amazon)',
         action: 'Buy on Amazon',
         href: 'https://www.amazon.com/dp/B0HY6LR1L5',
         external: true,
         ariaLabel: 'Buy Claude Skills for Small Business Kindle edition on Amazon',
       },
       {
-        label: 'Paperback edition ($16.99 · ISBN 9798158516283)',
+        label: 'Paperback edition (ISBN 9798158516283)',
         action: 'Paperback on Amazon',
         href: 'https://www.amazon.com/dp/B0HY6RGRTZ',
         external: true,
@@ -601,7 +601,7 @@ export const PUBLISHED_PACKAGES: PublishedPackage[] = [
     registry: 'PyPI',
     name: 'drixl',
     version: 'MIT · Python',
-    summary: 'Compressed inter-agent communication protocol for multi-agent AI systems — cuts token costs by up to 80% with compact & XML dual format.',
+    summary: 'Compressed inter-agent communication protocol for multi-agent AI systems — offers compact and XML formats.',
     href: 'https://pypi.org/project/drixl/',
   },
   {
@@ -664,7 +664,7 @@ export const OPEN_SOURCE_HIGHLIGHTS = [
 export const FAQ_ITEMS: FaqItem[] = [
   {
     q: 'Who is Ossama Hashim?',
-    a: 'Ossama Hashim is an IT Manager, security & AI systems engineer, Android studio founder (SamoTech), and published author based in Cairo, Egypt. He builds enterprise security tools, offline-first Android apps, open-source developer tooling (ranked #5 most active GitHub committer in Egypt), and books across fiction, puzzles, kids, and AI.',
+    a: 'Ossama Hashim is an IT Manager, security & AI systems engineer, Android studio founder (SamoTech), and published author based in Cairo, Egypt. He builds enterprise security tools, offline-first Android apps, open-source developer tooling (ranked #5 for Egypt on Committers.top on 31 Dec 2026), and books across fiction, puzzles, kids, and AI.',
   },
   {
     q: 'What is unified under ossama-hashim.cv?',

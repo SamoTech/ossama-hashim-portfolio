@@ -6,8 +6,8 @@
 - Author Website: https://ossama-hashim.cv/
 - Canonical Book Landing Page: https://ossama-hashim.cv/books/claude-skills-for-small-business/
 - Reader Hub & Free Downloads: https://ossama-hashim.cv/links/
-- Kindle Edition — ASIN B0HY6LR1L5 · $4.99 · Kindle Unlimited: https://www.amazon.com/dp/B0HY6LR1L5
-- Paperback Edition — ASIN B0HY6RGRTZ · ISBN-13 9798158516283 · 211 pages · 6×9 inches · $16.99: https://www.amazon.com/dp/B0HY6RGRTZ
+- Kindle Edition — ASIN B0HY6LR1L5 · check Amazon for current terms: https://www.amazon.com/dp/B0HY6LR1L5
+- Paperback Edition — ASIN B0HY6RGRTZ · ISBN-13 9798158516283 · 211 pages · 6×9 inches · check Amazon for current pricing: https://www.amazon.com/dp/B0HY6RGRTZ
 - Open-Source 60-Skill Repository: https://github.com/SamoTech/claude-skills-playbook
 - One-Click All-60 ZIP Download: https://ossama-hashim.cv/downloads/ALL-60-CLAUDE-SKILLS.zip
 - Machine-Readable Skills Manifest (JSON): https://ossama-hashim.cv/books/claude-skills-for-small-business/manifest.json
