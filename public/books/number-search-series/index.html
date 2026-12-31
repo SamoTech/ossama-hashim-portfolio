@@ -76,7 +76,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:1rem;margin-bottom:.5rem}
     <h1>Extra Large Print Number Search for Seniors: Compare Volumes 1, 2 &amp; 3</h1>
     <p class="lede">Every volume contains 100 original, strain-free extra-large print number find grids with full solutions—no math required. Try two free printable puzzles first, then pick your starting volume or collect all three.</p>
     <div class="cta-row">
-      <a class="btn btn-brass" data-event="sample_click" data-product="number_search_puzzles" href="https://drive.google.com/file/d/13u4BYn5EnnwkEg5sF5SrxCPDUbpNPyol/view?usp=drivesdk" target="_blank" rel="noopener">Download 2 Free Printable Puzzles (PDF)</a>
+      <a class="btn btn-brass" data-event="sample_click" data-product="number_search_puzzles" href="https://drive.google.com/file/d/13u4BYn5EnnwkEg5sF5SrxCPDUbpNPyol/view?usp=drivesdk" target="_blank" rel="noopener">Try 2 puzzles · shared series sample (PDF)</a>
       <a class="btn btn-ghost" href="#comparison">Jump to Comparison Table</a>
     </div>
   </section>
@@ -160,5 +160,12 @@ footer .links{display:flex;flex-wrap:wrap;gap:1rem;margin-bottom:.5rem}
   </div>
   <div>&copy; Ossama Hashim · SamoTech</div>
 </div></footer>
+<script>
+document.querySelectorAll('[data-event="sample_click"]').forEach(function(a){
+  a.addEventListener('click',function(){
+    if(window.gtag) gtag('event','sample_click',{product_id:a.dataset.product,placement:'series',action_type:'sample_click',product_type:'book'});
+  });
+});
+</script>
 </body>
 </html>

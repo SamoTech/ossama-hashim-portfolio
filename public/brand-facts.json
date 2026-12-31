@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "canonical_domain": "https://ossama-hashim.cv/",
   "identity": {
     "name": "Ossama Hashim",
@@ -12,7 +12,7 @@
       "SamoTech Android Studio Founder",
       "Independent Author"
     ],
-    "github_rank_egypt": "#5 most active GitHub committer in Egypt (4,670+ public commits)",
+    "github_rank_egypt": "#5 most active GitHub committer in Egypt (4,740 public commits · 31 Dec 2026)",
     "contact": {
       "general_and_consulting": "contact@ossama-hashim.cv",
       "apps_and_support": "support@ossama-hashim.cv",
@@ -54,8 +54,6 @@
     "canonical_url": "https://ossama-hashim.cv/books/claude-skills-for-small-business/",
     "kindle": {
       "asin": "B0HY6LR1L5",
-      "price_usd": 4.99,
-      "kindle_unlimited": true,
       "url": "https://www.amazon.com/dp/B0HY6LR1L5"
     },
     "paperback": {
@@ -63,7 +61,6 @@
       "isbn13": "9798158516283",
       "pages": 211,
       "trim_size": "6x9 inches",
-      "price_usd": 16.99,
       "url": "https://www.amazon.com/dp/B0HY6RGRTZ"
     },
     "free_zip_url": "https://ossama-hashim.cv/downloads/ALL-60-CLAUDE-SKILLS.zip",

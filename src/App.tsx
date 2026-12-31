@@ -267,7 +267,7 @@ export default function App() {
               </p>
               <p className="text-sm sm:text-base">
                 Whether it is a read-only PowerShell security auditor published to the{' '}
-                <strong className="font-medium text-ink">PowerShell Gallery</strong>, an 80%-compressed
+                <strong className="font-medium text-ink">PowerShell Gallery</strong>, a compact
                 multi-agent protocol on <strong className="font-medium text-ink">PyPI</strong>, a
                 75,000-station global radio atlas, an offline Android coloring studio on{' '}
                 <strong className="font-medium text-ink">Google Play</strong>, or a psychological
@@ -612,13 +612,13 @@ export default function App() {
                 </div>
 
                 <div className="pt-4 border-t border-line-soft flex items-center justify-between gap-2">
-                  <a
+                  {app.portalHref !== app.primaryHref && <a
                     href={app.portalHref}
                     aria-label={`${app.portalLabel} — ${app.name}`}
                     className="text-xs font-semibold text-moss hover:text-pine transition-colors py-1.5"
                   >
                     {app.portalLabel}
-                  </a>
+                  </a>}
                   <a
                     href={app.primaryHref}
                     target={app.primaryExternal ? '_blank' : undefined}

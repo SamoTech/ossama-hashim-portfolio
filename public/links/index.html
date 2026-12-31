@@ -429,10 +429,10 @@
     <span>Explore Full Book Guide &amp; 60-Skill Catalog</span><small>Searchable 6-domain directory &amp; FAQ</small>
   </a>
   <a class="btn" data-event="amazon_click" data-product="claude_skills_kindle" data-position="claude_skills" href="https://www.amazon.com/dp/B0HY6LR1L5" target="_blank" rel="noopener">
-    <span>Buy Kindle Edition</span><small>Amazon · $4.99 / Kindle Unlimited</small>
+    <span>Buy Kindle Edition</span><small>Amazon · Check current price on Amazon</small>
   </a>
   <a class="btn" data-event="amazon_click" data-product="claude_skills_paperback" data-position="claude_skills" href="https://www.amazon.com/dp/B0HY6RGRTZ" target="_blank" rel="noopener">
-    <span>Buy Paperback Edition</span><small>Amazon · 211 pp · 6×9 Print ($16.99)</small>
+    <span>Buy Paperback Edition</span><small>Amazon · 211 pp · 6×9 Print · See Amazon for price</small>
   </a>
   <a class="btn" data-event="skills_repo_click" data-product="claude_skills_github" data-position="claude_skills" href="https://github.com/SamoTech/claude-skills-playbook" target="_blank" rel="noopener">
     <span>Browse the 60 Skills on GitHub</span><small>Open-source SKILL.md repo</small>
@@ -460,7 +460,7 @@
     <span>Keep or Cancel: Trials &amp; Bills</span><small>Closed testing · No ads</small>
   </a>
   <a class="btn" href="/apps/pricehub/">
-    <span>PriceHub Egypt</span><small>Live cash prices · 43+ stores</small>
+    <span>PriceHub Egypt</span><small>EGP prices · Check availability</small>
   </a>
   <a class="btn" href="/samotech/">
     <span>SamoTech Studio &amp; Play Hub</span><small>Luca, Multi-Model Chat &amp; Egypt Guide</small>
@@ -588,9 +588,9 @@
   var q=new URLSearchParams(location.search),src=(q.get('utm_source')||'direct').toLowerCase().replace(/[^a-z0-9_]/g,'_');
   var known={instagram:1,facebook:1,tiktok:1,threads:1,pinterest:1,x:1,linkedin:1,youtube:1,goodreads:1,reddit:1,linktree:1};
   var play=document.getElementById('play');
-  if(play&&known[src]) play.href='https://play.google.com/store/apps/details?id=com.samotech.mandalaart&referrer='+encodeURIComponent('utm_source='+src+'_bio&utm_medium=organic_social&utm_campaign=mandala_art');
+  if(play&&Object.prototype.hasOwnProperty.call(known,src)) play.href='https://play.google.com/store/apps/details?id=com.samotech.mandalaart&referrer='+encodeURIComponent('utm_source='+src+'_bio&utm_medium=organic_social&utm_campaign=mandala_art');
   document.querySelectorAll('[data-event]').forEach(function(a){a.addEventListener('click',function(){
-    if(window.gtag) gtag('event',a.dataset.event,{product_id:a.dataset.product,position:a.dataset.position,source_platform:src,link_url:a.href});
+    if(window.gtag) gtag('event',a.dataset.event,{product_id:a.dataset.product,position:a.dataset.position,source_platform:Object.prototype.hasOwnProperty.call(known,src)?src:'direct',action_type:a.dataset.event,placement:a.dataset.position||'book_page',link_domain:a.hostname,link_type:a.hostname==='drive.google.com'?'sample':a.hostname==='www.amazon.com'?'book':a.hostname==='play.google.com'?'play':'navigation'});
   });});
 })();
 </script>

@@ -85,7 +85,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:1rem;margin-bottom:.5rem}
       <p class="lede">An imaginative collection of prehistoric dinosaur adventures designed for screen-free creativity, rainy afternoons, and giftable family fun for ages 4–8.</p>
       <div class="cta-row">
         <a class="btn btn-primary" data-event="book_cta_click" data-product="dinosaur_coloring" href="https://www.amazon.com/dp/B0HP7NBD9V" target="_blank" rel="noopener" aria-label="Buy Paperback of Dinosaur Coloring Book for Kids Ages 4-8 on Amazon">Buy Paperback</a>
-<a class="btn btn-brass" data-event="book_cta_click" data-product="sample_coloring" href="https://drive.google.com/file/d/1d-QVzT2xoBsgjVqVCQlUW9LbgLuZVNVr/view?usp=drivesdk" target="_blank" rel="noopener" aria-label="Download free 12 kids coloring pages PDF sample">Download 12 Free Kids’ Coloring Pages (PDF)</a>
+<a class="btn btn-brass" data-event="book_cta_click" data-product="sample_coloring" href="https://drive.google.com/file/d/1d-QVzT2xoBsgjVqVCQlUW9LbgLuZVNVr/view?usp=drivesdk" target="_blank" rel="noopener" aria-label="Open the shared children’s coloring pack">Try the shared 12-page kids’ coloring pack (PDF)</a>
       </div>
     </div>
   </section>
@@ -121,7 +121,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:1rem;margin-bottom:.5rem}
 </div></footer>
 <script>
 document.querySelectorAll('[data-event]').forEach(function(a){a.addEventListener('click',function(){
-  if(window.gtag) gtag('event',a.dataset.event,{product_id:a.dataset.product,book_slug:"dinosaur-coloring-book-ages-4-8",link_url:a.href});
+  if(window.gtag) gtag('event',a.dataset.event,{product_id:a.dataset.product,book_slug:"dinosaur-coloring-book-ages-4-8",action_type:a.dataset.event,placement:a.dataset.position||'book_page',link_domain:a.hostname,link_type:a.hostname==='drive.google.com'?'sample':a.hostname==='www.amazon.com'?'book':'navigation'});
 });});
 </script>
 </body>
