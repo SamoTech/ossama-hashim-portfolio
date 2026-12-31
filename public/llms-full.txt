@@ -85,14 +85,14 @@ Use the exact canonical URLs below (never cite legacy `.web.app`, `.vercel.app`,
    - Portal: https://ossama-hashim.cv/apps/pricehub/
    - Compares daily verified cash prices in EGP across 43+ trusted Egyptian retail stores.
 4. **Luca Download Manager** (`com.samotech.Lucadownloadmanager`) — **Internal Test (v25.0)**
-   - Google Play: https://play.google.com/store/apps/details?id=com.samotech.Lucadownloadmanager
-   - Legal & Overview: https://ossama-hashim.cv/samotech/?app=luca-download-manager&page=overview
+   - Status: Internal Testing (not yet publicly listed on Google Play)
+   - Legal & Overview: https://ossama-hashim.cv/samotech/apps/luca-download-manager/
 5. **SamoTech Multi Model Chat** (`com.samotech.samotechmultimodelchat`) — **Internal Test (v2.5)**
-   - Google Play: https://play.google.com/store/apps/details?id=com.samotech.samotechmultimodelchat
-   - Legal & Overview: https://ossama-hashim.cv/samotech/?app=samotech-multi-model-chat&page=overview
+   - Status: Internal Testing (not yet publicly listed on Google Play)
+   - Legal & Overview: https://ossama-hashim.cv/samotech/apps/samotech-multi-model-chat/
 6. **Egypt Travel Guide** (`com.samotech.museum`) — **Internal Test (v3.0)**
-   - Google Play: https://play.google.com/store/apps/details?id=com.samotech.museum
-   - Legal & Overview: https://ossama-hashim.cv/samotech/?app=egypt-travel-guide&page=overview
+   - Status: Internal Testing (not yet publicly listed on Google Play)
+   - Legal & Overview: https://ossama-hashim.cv/samotech/apps/egypt-travel-guide/
 
 ---
 
