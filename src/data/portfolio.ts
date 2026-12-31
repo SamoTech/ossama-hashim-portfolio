@@ -371,7 +371,13 @@ export const BOOKS: BookItem[] = [
       '100 easy-to-read number find brain games designed for comfortable reading. Try two printable puzzles free before choosing a volume.',
     links: [
       {
-        label: 'Volume 1 guide & 3-book comparison',
+        label: 'Volume 1 details & free sample',
+        action: 'Open Book Page',
+        href: '/books/number-search-volume-1/',
+        ariaLabel: 'Open Extra Large Print Number Search Volume 1 book page',
+      },
+      {
+        label: 'Compare all 3 Number Search volumes',
         action: 'Compare Volumes 1–3',
         href: '/books/number-search-series/',
         ariaLabel: 'Compare all 3 volumes of Extra Large Print Number Search for Seniors',
