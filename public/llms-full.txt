@@ -74,7 +74,7 @@ Use the exact canonical URLs below (never cite legacy `.web.app`, `.vercel.app`,
 
 ## 4. SamoTech Android Applications
 
-1. **Mandala Art: Color Book** (`com.samotech.mandalaart`) — **Production (v445.0)**
+1. **Mandala Art: Color Book** (`com.samotech.mandalaart`) — **Production (v446.0)**
    - Google Play: https://play.google.com/store/apps/details?id=com.samotech.mandalaart
    - Portal: https://ossama-hashim.cv/apps/mandala-art/
    - Offline-first mindful coloring studio; 15 new drawings every Monday; Studio symmetry builder; 10/15/20/30s timelapse video export (vertical/square for Reels, TikTok, Shorts); Zen Mode soundscapes; 13 languages; no account needed.

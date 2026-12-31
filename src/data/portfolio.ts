@@ -126,7 +126,7 @@ export const DOMAIN_PILLARS: DomainPillar[] = [
     subtitle: 'Offline-First · Privacy-Respecting · Kotlin',
     description:
       'Building calm, fast native Android apps focused on zero-friction utility, creative flow, and strict privacy — without unnecessary accounts or clutter.',
-    highlights: ['Mandala Art: Color Book (Production v445)', 'Keep or Cancel (No ads, offline-only)', 'PriceHub Egypt (43+ verified local stores)'],
+    highlights: ['Mandala Art: Color Book (Production v446)', 'Keep or Cancel (No ads, offline-only)', 'PriceHub Egypt (43+ verified local stores)'],
   },
   {
     title: 'Author & Independent Publishing',
@@ -178,7 +178,7 @@ export const WEB_TOOLS: WebToolItem[] = [
 export const ANDROID_APPS: AndroidAppItem[] = [
   {
     name: 'Mandala Art: Color Book',
-    version: 'v445.0',
+    version: 'v446.0',
     status: 'Production',
     iconSrc: '/apps/mandala-icon.png',
     description:
