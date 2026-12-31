@@ -220,11 +220,10 @@ export const ANDROID_APPS: AndroidAppItem[] = [
     iconKind: 'download',
     description:
       'Multi-protocol Android download accelerator: 32-segment dynamic HTTP engine, BitTorrent & magnet support, YouTube/HLS muxing, and a crash-resilient native browser.',
-    portalHref: '/samotech/?app=luca-download-manager&page=overview',
-    portalLabel: 'Release Notes & Legal',
-    primaryHref: 'https://play.google.com/store/apps/details?id=com.samotech.Lucadownloadmanager',
-    primaryLabel: 'Google Play',
-    primaryExternal: true,
+    portalHref: '/samotech/apps/luca-download-manager/',
+    portalLabel: 'App Details & Legal',
+    primaryHref: '/samotech/apps/luca-download-manager/#support',
+    primaryLabel: 'Internal Test & Support',
   },
   {
     name: 'SamoTech Multi Model Chat',
@@ -233,11 +232,10 @@ export const ANDROID_APPS: AndroidAppItem[] = [
     iconKind: 'terminal',
     description:
       'Multi-provider AI agent studio for Android featuring @model switching with shared memory, a 3-agent council pipeline, side-by-side Arena compare, and JSON backups.',
-    portalHref: '/samotech/?app=samotech-multi-model-chat&page=overview',
-    portalLabel: 'Release Notes & Legal',
-    primaryHref: 'https://play.google.com/store/apps/details?id=com.samotech.samotechmultimodelchat',
-    primaryLabel: 'Google Play',
-    primaryExternal: true,
+    portalHref: '/samotech/apps/samotech-multi-model-chat/',
+    portalLabel: 'App Details & Legal',
+    primaryHref: '/samotech/apps/samotech-multi-model-chat/#support',
+    primaryLabel: 'Internal Test & Support',
   },
   {
     name: 'Egypt Travel Guide',
@@ -246,11 +244,10 @@ export const ANDROID_APPS: AndroidAppItem[] = [
     iconKind: 'globe',
     description:
       'Offline-first Android companion covering 10 Egyptian regions, 45 verified attractions across all 7 UNESCO World Heritage Sites, custom explorer map, and 12-language AI guide.',
-    portalHref: '/samotech/?app=egypt-travel-guide&page=overview',
-    portalLabel: 'Release Notes & Legal',
-    primaryHref: 'https://play.google.com/store/apps/details?id=com.samotech.museum',
-    primaryLabel: 'Google Play',
-    primaryExternal: true,
+    portalHref: '/samotech/apps/egypt-travel-guide/',
+    portalLabel: 'App Details & Legal',
+    primaryHref: '/samotech/apps/egypt-travel-guide/#support',
+    primaryLabel: 'Internal Test & Support',
   },
 ];
 
@@ -311,15 +308,21 @@ export const BOOKS: BookItem[] = [
       'A dead radio frequency crackles back to life carrying a name no one was supposed to hear again. Listen to Chapter 1 free before reading.',
     links: [
       {
+        label: 'Book page & free Chapter 1 audio',
+        action: 'Open Book Page',
+        href: '/books/the-names-beneath-the-static/',
+        ariaLabel: 'Open The Names Beneath the Static book page with free Chapter 1 audio and both editions',
+      },
+      {
         label: 'Kindle edition',
-        action: 'View on Amazon',
+        action: 'Read on Kindle',
         href: 'https://www.amazon.com/dp/B0HQWJB8SQ',
         external: true,
         ariaLabel: 'View Kindle edition of The Names Beneath the Static on Amazon',
       },
       {
         label: 'Paperback edition',
-        action: 'View on Amazon',
+        action: 'Buy Paperback',
         href: 'https://www.amazon.com/dp/B0HQWH7TTK',
         external: true,
         ariaLabel: 'View paperback edition of The Names Beneath the Static on Amazon',
@@ -343,8 +346,14 @@ export const BOOKS: BookItem[] = [
       'Five names on the door. One line left blank. A folk horror story built around quiet dread, ritual, and the truth a community refuses to name.',
     links: [
       {
+        label: 'Book overview & details',
+        action: 'Open Book Page',
+        href: '/books/mark-her-absent/',
+        ariaLabel: 'Open Mark Her Absent: A Folk Horror Novella book page',
+      },
+      {
         label: 'Kindle edition',
-        action: 'View on Amazon',
+        action: 'Read on Kindle',
         href: 'https://www.amazon.com/dp/B0HWJYN833',
         external: true,
         ariaLabel: 'View Kindle edition of Mark Her Absent on Amazon',
@@ -362,8 +371,14 @@ export const BOOKS: BookItem[] = [
       '100 easy-to-read number find brain games designed for comfortable reading. Try two printable puzzles free before choosing a volume.',
     links: [
       {
+        label: 'Volume 1 guide & 3-book comparison',
+        action: 'Compare Volumes 1–3',
+        href: '/books/number-search-series/',
+        ariaLabel: 'Compare all 3 volumes of Extra Large Print Number Search for Seniors',
+      },
+      {
         label: 'Paperback edition',
-        action: 'View on Amazon',
+        action: 'Buy Paperback',
         href: 'https://www.amazon.com/dp/B0HTYRV9SR',
         external: true,
         ariaLabel: 'View paperback edition of Extra Large Print Number Search Vol. 1 on Amazon',
@@ -393,11 +408,24 @@ export const BOOKS: BookItem[] = [
       '100 all-new extra-large print number search brain games to keep focus sharp with full solutions and clean high-contrast typography.',
     links: [
       {
+        label: 'Volume 2 details & comparison',
+        action: 'Open Book Page',
+        href: '/books/number-search-volume-2/',
+        ariaLabel: 'Open Extra Large Print Number Search Volume 2 book page',
+      },
+      {
         label: 'Paperback edition',
-        action: 'View on Amazon',
+        action: 'Buy Paperback',
         href: 'https://www.amazon.com/dp/B0HV8HMSSB',
         external: true,
-        ariaLabel: 'View paperback edition of Extra Large Print Number Search Vol. 2 on Amazon',
+        ariaLabel: 'Buy paperback edition of Extra Large Print Number Search Vol. 2 on Amazon',
+      },
+      {
+        label: 'Free sample — 2 printable puzzles',
+        action: 'Download PDF',
+        href: 'https://drive.google.com/file/d/13u4BYn5EnnwkEg5sF5SrxCPDUbpNPyol/view?usp=drivesdk',
+        external: true,
+        ariaLabel: 'Download free 2-puzzle printable PDF sample for Extra Large Print Number Search Vol. 2',
       },
     ],
   },
@@ -412,11 +440,23 @@ export const BOOKS: BookItem[] = [
       '100 brand-new grids — zero repeats from Volumes 1 or 2 — spanning four difficulty levels from warm-ups to eight-direction hunts, with no arithmetic required.',
     links: [
       {
+        label: 'Volume 3 details & 4 difficulty levels',
+        action: 'Open Book Page',
+        href: '/books/number-search-volume-3/',
+        ariaLabel: 'Open Extra Large Print Number Search Volume 3 book page',
+      },
+      {
         label: 'Paperback edition',
-        action: 'View on Amazon',
+        action: 'Buy Paperback',
         href: 'https://www.amazon.com/dp/B0HW2JN5QJ',
         external: true,
-        ariaLabel: 'View paperback edition of Extra Large Print Number Search Vol. 3 on Amazon',
+        ariaLabel: 'Buy paperback edition of Extra Large Print Number Search Vol. 3 on Amazon',
+      },
+      {
+        label: 'Compare all 3 Number Search volumes',
+        action: 'Compare Volumes 1–3',
+        href: '/books/number-search-series/',
+        ariaLabel: 'Compare Volumes 1, 2, and 3 of Extra Large Print Number Search for Seniors',
       },
     ],
   },
@@ -431,8 +471,14 @@ export const BOOKS: BookItem[] = [
       'A cozy, seasonal large-print word search volume crafted for relaxed afternoons and screen-free mental exercise.',
     links: [
       {
+        label: 'Book overview & seasonal themes',
+        action: 'Open Book Page',
+        href: '/books/nostalgic-seasons-word-search/',
+        ariaLabel: 'Open Nostalgic Seasons Word Search book page',
+      },
+      {
         label: 'Paperback edition',
-        action: 'View on Amazon',
+        action: 'Buy Paperback',
         href: 'https://www.amazon.com/dp/B0HW8SH6QH',
         external: true,
         ariaLabel: 'View paperback edition of Nostalgic Seasons Word Search on Amazon',
@@ -450,11 +496,24 @@ export const BOOKS: BookItem[] = [
       'An illustrated introduction to letters and numbers through pyramids, pharaohs, and playful Ancient Egyptian scenes for early learners.',
     links: [
       {
+        label: 'Book page & free coloring sample',
+        action: 'Open Book Page',
+        href: '/books/my-first-ancient-egypt-abc/',
+        ariaLabel: 'Open My First Ancient Egypt ABC book page',
+      },
+      {
         label: 'Paperback edition',
-        action: 'View on Amazon',
+        action: 'Buy Paperback',
         href: 'https://www.amazon.com/dp/B0HQD85FLN',
         external: true,
-        ariaLabel: 'View paperback edition of My First Ancient Egypt ABC on Amazon',
+        ariaLabel: 'Buy paperback edition of My First Ancient Egypt ABC on Amazon',
+      },
+      {
+        label: 'Free sample — 12 kids’ coloring pages',
+        action: 'Download PDF',
+        href: 'https://drive.google.com/file/d/1d-QVzT2xoBsgjVqVCQlUW9LbgLuZVNVr/view?usp=drivesdk',
+        external: true,
+        ariaLabel: 'Download free 12 kids coloring pages PDF sample',
       },
     ],
   },
@@ -469,11 +528,24 @@ export const BOOKS: BookItem[] = [
       'Bold, friendly dinosaur scenes with clean outlines built for young hands learning to color with confidence.',
     links: [
       {
+        label: 'Book page & free coloring sample',
+        action: 'Open Book Page',
+        href: '/books/little-dino-playtime/',
+        ariaLabel: 'Open Little Dino Playtime book page',
+      },
+      {
         label: 'Paperback edition',
-        action: 'View on Amazon',
+        action: 'Buy Paperback',
         href: 'https://www.amazon.com/dp/B0HP83RCTV',
         external: true,
-        ariaLabel: 'View paperback edition of Little Dino Playtime on Amazon',
+        ariaLabel: 'Buy paperback edition of Little Dino Playtime on Amazon',
+      },
+      {
+        label: 'Free sample — 12 kids’ coloring pages',
+        action: 'Download PDF',
+        href: 'https://drive.google.com/file/d/1d-QVzT2xoBsgjVqVCQlUW9LbgLuZVNVr/view?usp=drivesdk',
+        external: true,
+        ariaLabel: 'Download free 12 kids coloring pages PDF sample for Little Dino Playtime',
       },
     ],
   },
@@ -488,11 +560,24 @@ export const BOOKS: BookItem[] = [
       'An imaginative collection of prehistoric adventures designed for screen-free creativity and giftable family fun.',
     links: [
       {
+        label: 'Book page & free coloring sample',
+        action: 'Open Book Page',
+        href: '/books/dinosaur-coloring-book-ages-4-8/',
+        ariaLabel: 'Open Dinosaur Coloring Book for Kids Ages 4-8 book page',
+      },
+      {
         label: 'Paperback edition',
-        action: 'View on Amazon',
+        action: 'Buy Paperback',
         href: 'https://www.amazon.com/dp/B0HP7NBD9V',
         external: true,
-        ariaLabel: 'View paperback edition of Dinosaur Coloring Book for Kids Ages 4-8 on Amazon',
+        ariaLabel: 'Buy paperback edition of Dinosaur Coloring Book for Kids Ages 4-8 on Amazon',
+      },
+      {
+        label: 'Free sample — 12 kids’ coloring pages',
+        action: 'Download PDF',
+        href: 'https://drive.google.com/file/d/1d-QVzT2xoBsgjVqVCQlUW9LbgLuZVNVr/view?usp=drivesdk',
+        external: true,
+        ariaLabel: 'Download free 12 kids coloring pages PDF sample for Dinosaur Coloring Book',
       },
     ],
   },

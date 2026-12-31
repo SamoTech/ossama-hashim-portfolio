@@ -84,9 +84,9 @@
     { "name": "Mandala Art: Color Book", "package_id": "com.samotech.mandalaart", "status": "Production", "play_url": "https://play.google.com/store/apps/details?id=com.samotech.mandalaart", "portal_url": "https://ossama-hashim.cv/apps/mandala-art/" },
     { "name": "Keep or Cancel: Trials & Bills", "package_id": "com.samotech.keeporcancel", "status": "Closed Testing", "portal_url": "https://ossama-hashim.cv/apps/keep-or-cancel/" },
     { "name": "VitalDiary: Wellness Journal", "package_id": "com.samotech.vitaldiary", "status": "Closed Testing", "portal_url": "https://ossama-hashim.cv/samotech/apps/vitaldiary/" },
-    { "name": "Luca Download Manager", "package_id": "com.samotech.Lucadownloadmanager", "status": "Internal Test", "play_url": "https://play.google.com/store/apps/details?id=com.samotech.Lucadownloadmanager", "portal_url": "https://ossama-hashim.cv/samotech/?app=luca-download-manager&page=overview" },
-    { "name": "SamoTech Multi Model Chat", "package_id": "com.samotech.samotechmultimodelchat", "status": "Internal Test", "play_url": "https://play.google.com/store/apps/details?id=com.samotech.samotechmultimodelchat", "portal_url": "https://ossama-hashim.cv/samotech/?app=samotech-multi-model-chat&page=overview" },
-    { "name": "Egypt Travel Guide", "package_id": "com.samotech.museum", "status": "Internal Test", "play_url": "https://play.google.com/store/apps/details?id=com.samotech.museum", "portal_url": "https://ossama-hashim.cv/samotech/?app=egypt-travel-guide&page=overview" }
+    { "name": "Luca Download Manager", "package_id": "com.samotech.Lucadownloadmanager", "status": "Internal Test", "portal_url": "https://ossama-hashim.cv/samotech/apps/luca-download-manager/" },
+    { "name": "SamoTech Multi Model Chat", "package_id": "com.samotech.samotechmultimodelchat", "status": "Internal Test", "portal_url": "https://ossama-hashim.cv/samotech/apps/samotech-multi-model-chat/" },
+    { "name": "Egypt Travel Guide", "package_id": "com.samotech.museum", "status": "Internal Test", "portal_url": "https://ossama-hashim.cv/samotech/apps/egypt-travel-guide/" }
   ],
   "open_source_packages": [
     { "name": "PolicyForge-Audit", "registry": "PowerShell Gallery", "version": "1.3.0", "url": "https://www.powershellgallery.com/packages/PolicyForge-Audit/1.3.0" },
