@@ -1,0 +1,5 @@
+/books/nostalgic-seasons /books/nostalgic-seasons-word-search/ 301
+/books/nostalgic-seasons/ /books/nostalgic-seasons-word-search/ 301
+/books/the-claude-skills-playbook /books/claude-skills-for-small-business/ 301
+/books/the-claude-skills-playbook/* /books/claude-skills-for-small-business/ 301
+/claude-skills/manifest.json /books/claude-skills-for-small-business/manifest.json 301
