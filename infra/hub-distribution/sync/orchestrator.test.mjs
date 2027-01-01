@@ -33,5 +33,7 @@ test("dispatch candidate never overrides the pin", () => {
 test("build-plan covers every project; unverified outputs are named, not hidden", () => {
   const { errors, unverified } = validateBuildPlan(manifest, plan);
   assert.deepEqual(errors, []);
-  assert.ok(unverified.length > 0, "expected known unverified outputs to be reported");
+  assert.equal(unverified.length, 0, "expected all 8 projects in build-plan.json to be verified");
+  const fake = structuredClone(plan); fake.projects.kdp.verified = false;
+  assert.deepEqual(validateBuildPlan(manifest, fake).unverified, ["kdp"]);
 });
