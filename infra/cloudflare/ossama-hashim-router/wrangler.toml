@@ -1,0 +1,15 @@
+# Reference configuration matching the deployed ossama-hashim-router
+# recovered 2027-01-01. Source control only — do not deploy without
+# explicit owner approval. See README.md.
+name = "ossama-hashim-router"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+# Deployed routes are fail-closed (request_limit_fail_open = false),
+# which Wrangler config cannot express; verify via API/dashboard.
+routes = [
+  { pattern = "ossama-hashim.cv/*", zone_name = "ossama-hashim.cv" },
+  { pattern = "www.ossama-hashim.cv/*", zone_name = "ossama-hashim.cv" },
+]
+
+# No bindings, no secrets, no compatibility flags at recovery time.
