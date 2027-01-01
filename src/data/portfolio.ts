@@ -99,8 +99,8 @@ export const PROOF_STATS: ProofStat[] = [
     href: '#books',
   },
   {
-    value: '9',
-    label: 'Live Web & App Hubs',
+    value: '10',
+    label: 'Core Hub Destinations',
     detail: 'Unified on ossama-hashim.cv',
     href: '#web-tools',
   },
@@ -186,7 +186,7 @@ export const ANDROID_APPS: AndroidAppItem[] = [
     portalHref: '/apps/mandala-art/',
     portalLabel: 'App Portal & Privacy',
     primaryHref: 'https://play.google.com/store/apps/details?id=com.samotech.mandalaart',
-    primaryLabel: 'Google Play',
+    primaryLabel: 'Get on Google Play',
     primaryExternal: true,
   },
   {
@@ -200,6 +200,17 @@ export const ANDROID_APPS: AndroidAppItem[] = [
     portalLabel: 'Explore App',
     primaryHref: '/apps/keep-or-cancel/testers',
     primaryLabel: 'Join Closed Test',
+  },
+  {
+    name: 'VitalDiary: Wellness Journal',
+    version: 'Closed Beta',
+    status: 'Wellness Journal',
+    iconKind: 'globe',
+    description: 'Explore the wellness journal, its privacy information and current closed beta participation details.',
+    portalHref: '/samotech/apps/vitaldiary/',
+    portalLabel: 'App Details & Privacy',
+    primaryHref: '/samotech/apps/vitaldiary/',
+    primaryLabel: 'View Closed Beta Details',
   },
   {
     name: 'PriceHub Egypt',
@@ -668,7 +679,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   },
   {
     q: 'What is unified under ossama-hashim.cv?',
-    a: 'ossama-hashim.cv brings together all 9 official sites under one domain: this executive portfolio, the book & reader links hub (/links/), the SamoTech Android studio compliance portal (/samotech/), Mandala Art (/apps/mandala-art/), Keep or Cancel (/apps/keep-or-cancel/), PriceHub Egypt (/apps/pricehub/), Radio Atlas (/tools/radio/), PolicyForge (/tools/policyforge/), RepoSource Registry (/tools/repo-registry/), and KDP Cover Fixer & Academy (/tools/kdp-cover-fixer/).',
+    a: 'ossama-hashim.cv brings together 10 core destinations under one domain: this executive portfolio, the book & reader links hub (/links/), the SamoTech Android studio compliance portal (/samotech/), Mandala Art (/apps/mandala-art/), Keep or Cancel (/apps/keep-or-cancel/), PriceHub Egypt (/apps/pricehub/), Radio Atlas (/tools/radio/), PolicyForge (/tools/policyforge/), RepoSource Registry (/tools/repo-registry/), and KDP Cover Fixer & Academy (/tools/kdp-cover-fixer/).',
   },
   {
     q: 'Are there free book samples and companion downloads?',
@@ -676,7 +687,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   },
   {
     q: 'How can I try or test SamoTech Android apps?',
-    a: 'Mandala Art: Color Book is live in Production on Google Play. Keep or Cancel: Trials & Bills is currently in Google Play Closed Testing (join via /apps/keep-or-cancel/testers), and Luca Download Manager, Multi Model Chat, and Egypt Travel Guide have Internal Testing opt-in instructions on /samotech/.',
+    a: 'Mandala Art: Color Book is live in Production on Google Play. Keep or Cancel: Trials & Bills is currently in Google Play Closed Testing (join via /apps/keep-or-cancel/testers), VitalDiary is in Closed Beta (details at /samotech/apps/vitaldiary/), and Luca Download Manager, Multi Model Chat, and Egypt Travel Guide have Internal Testing opt-in instructions on /samotech/.',
   },
   {
     q: 'Can I collaborate, hire, or sponsor your open-source work?',
