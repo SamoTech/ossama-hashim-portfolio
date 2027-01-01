@@ -1,0 +1,84 @@
+<script>(function hubChoice(id) {
+  if (window.__ohUnifiedGa) return;
+  window.__ohUnifiedGa = 1;
+  const key = 'oh.hub.analytics.v1';
+  const allowed = () => {
+    try { return localStorage.getItem(key) === 'yes'; } catch { return false; }
+  };
+  window.dataLayer = window.dataLayer || [];
+  if (!window.gtag) window.gtag = function(){ window.dataLayer.push(arguments); };
+  const tag = window.gtag;
+  if (!window.__ohConsentDefault) {
+    window.__ohConsentDefault = 1;
+    tag('consent', 'default', {ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',functionality_storage:'granted',security_storage:'granted',wait_for_update:500});
+    tag('set', 'ads_data_redaction', true);
+    tag('set', 'url_passthrough', true);
+    if (allowed()) tag('consent', 'update', { analytics_storage: 'granted' });
+  }
+  tag('js', new Date());
+  tag('config', id, { cookie_prefix:'oh', cookie_domain:'none', cookie_path:'/',
+    allow_google_signals:false, allow_ad_personalization_signals:false,
+    page_location:location.origin + location.pathname, page_referrer:'', send_page_view:true });
+  if (!document.querySelector('script[src*="googletagmanager.com/gtag/js"]')) {
+    const js = document.createElement('script');
+    js.async = true;
+    js.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+    document.head.append(js);
+  }
+  document.addEventListener('click', e => {
+    const a = e.target.closest?.('a[href]');
+    if (!a || a.hasAttribute('data-event') || a.hasAttribute('data-outbound-retailer')) return;
+    const target = new URL(a.href, location.href);
+    const host = target.hostname, path = target.pathname;
+    const local = target.origin === location.origin;
+    let event;
+    if (['www.amazon.com','amazon.com'].includes(host)) event = 'amazon_click';
+    else if (host === 'play.google.com' && path === '/store/apps/details') event = 'play_click';
+    else if (host === 'play.google.com' && path.startsWith('/apps/testing/')) event = 'tester_join_click';
+    else if (host === 'github.com') event = 'github_click';
+    else if (local && path.startsWith('/downloads/') && /\.zip$/i.test(path)) event = 'zip_download';
+    else if (local && /\.pdf$/i.test(path)) event = 'sample_download';
+    else if (local && path.startsWith('/books/claude-skills-for-small-business') &&
+      !location.pathname.startsWith('/books/claude-skills-for-small-business')) event = 'book_cta_click';
+    if (!event) return;
+    const attr = s => /^[a-z0-9._-]{1,72}$/i.test(s || '') ? s : undefined;
+    const asin = path.match(/\/dp\/([A-Z0-9]{10})(?:\/|$)/)?.[1];
+    tag('event', event, {link_domain:host, position:attr(a.dataset.position),
+      action_type:event, placement:attr(a.dataset.position) || 'page',
+      product_type:event === 'amazon_click' ? 'book' : event === 'play_click' ? 'app' : 'resource',
+      product_id:attr(a.dataset.product || asin || (host === 'play.google.com' && target.searchParams.get('id')))});
+  }, true);
+  let box;
+  function sync() {
+    const yes = allowed();
+    if (box) box.checked = yes;
+    tag('consent', 'update', { analytics_storage: yes ? 'granted' : 'denied' });
+    if (!yes) {
+      for (const name of ['_oh', '_oh_' + id.slice(2), 'oh_ga', 'oh_ga_' + id.slice(2)]) {
+        document.cookie = name + '=; Path=/; Max-Age=0; Secure; SameSite=Lax';
+      }
+    }
+  }
+  document.addEventListener('DOMContentLoaded', () => {
+    // Mandala and Keep render their own choice UI writing the same key.
+    if (/^\/apps\/(mandala-art|keep-or-cancel)(\/|$)/.test(location.pathname)) return;
+    const label = document.createElement('label');
+    label.id = 'hub-analytics-choice';
+    label.style.cssText = 'display:block;background:white;color:#18232f;padding:14px;font:16px/1.6 system-ui;text-align:center';
+    box = document.createElement('input');
+    box.type = 'checkbox';
+    box.checked = allowed();
+    label.append(box, document.documentElement.lang.startsWith('ar')
+      ? ' أوافق على ملفات ارتباط Google Analytics لقياس الزيارات والنقرات في صفحات المنصة المشتركة. من غير موافقة، بتتحسب زيارات مجمعة مجهولة من غير ملفات ارتباط. أقدر ألغي اختياري هنا.'
+      : ' Allow Google Analytics cookies to measure visits and clicks on shared Hub pages. Without consent, only anonymous aggregate visits are counted without cookies. Uncheck here to withdraw.');
+    document.body.append(label);
+    box.onchange = () => {
+      try { localStorage.setItem(key, box.checked ? 'yes' : 'no'); }
+      catch { box.checked = false; }
+      sync();
+      dispatchEvent(new CustomEvent('oh-consent'));
+    };
+  }, { once:true });
+  addEventListener('storage', e => { if (!e.key || e.key === key) sync(); });
+  addEventListener('oh-consent', sync);
+})("G-Q0JDCHJVJL");</script>
