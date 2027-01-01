@@ -9,6 +9,16 @@
     ],
     "redirects": [
       {
+        "source": "/books/nostalgic-seasons",
+        "destination": "/books/nostalgic-seasons-word-search/",
+        "type": 301
+      },
+      {
+        "source": "/books/nostalgic-seasons/",
+        "destination": "/books/nostalgic-seasons-word-search/",
+        "type": 301
+      },
+      {
         "source": "/books/the-claude-skills-playbook",
         "destination": "/books/claude-skills-for-small-business/",
         "type": 301
