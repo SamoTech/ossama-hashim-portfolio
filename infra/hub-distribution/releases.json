@@ -5,7 +5,7 @@
       "mount": "",
       "name": "portfolio",
       "repo": "SamoTech/ossama-hashim-portfolio",
-      "sha": "eb9c9905fcde8673447071258e82ed04bd67c797"
+      "sha": "833a1ee33a0858eaed6b98bc6d1fa3767a84856a"
     },
     {
       "injectGa": true,
@@ -19,7 +19,7 @@
       "mount": "apps/keep-or-cancel",
       "name": "keep",
       "repo": "SamoTech/keep-or-cancel",
-      "sha": "8689fcbf6290c19cf28ea6efbb68861614ab150b"
+      "sha": "1e0816d7690d202bd965a5d02f44ddc9dbfab169"
     },
     {
       "injectGa": true,
@@ -33,7 +33,7 @@
       "mount": "tools/radio",
       "name": "radio",
       "repo": "SamoTech/Radio",
-      "sha": "1a4fde1dff22be273e07e54c1e4ca75f6e7751d7"
+      "sha": "265e5f480b45b2be4b651a7d63e6a2b85fffaafa"
     },
     {
       "injectGa": true,
@@ -47,14 +47,14 @@
       "mount": "tools/repo-registry",
       "name": "reposource",
       "repo": "SamoTech/RepoSource-Registry",
-      "sha": "ecc140fdd3ba34f96af7ee0cae78b8c94c3467bc"
+      "sha": "373c25f124f5345eca652ec6c18a5ef7458b4f0f"
     },
     {
       "injectGa": false,
       "mount": "tools/kdp-cover-fixer",
       "name": "kdp",
       "repo": "SamoTech/KDP-Cover-Fixer",
-      "sha": "0c2b24f3ca6ee45c074776b64f7035232cd9c4a6"
+      "sha": "de6b443e606903576a3b57c398ee6b11b1a201d2"
     }
   ]
 }
