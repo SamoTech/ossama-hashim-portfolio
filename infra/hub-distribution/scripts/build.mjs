@@ -5,7 +5,9 @@ import { createHash } from "node:crypto";
 import { join, relative } from "node:path";
 
 const root = new URL("..", import.meta.url).pathname;
-const releases = JSON.parse(readFileSync(join(root, "releases.json"), "utf8"));
+// RELEASES_FILE lets sync/orchestrator.mjs inject localPath artifact dirs
+// without editing the pinned releases.json.
+const releases = JSON.parse(readFileSync(process.env.RELEASES_FILE || join(root, "releases.json"), "utf8"));
 const ga = readFileSync(join(root, "src/ga-snippet.html"), "utf8").trim();
 const dist = join(root, "dist");
 rmSync(dist, { recursive: true, force: true });

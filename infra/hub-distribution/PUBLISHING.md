@@ -23,3 +23,10 @@ freshness gate at build time).
 
 Rollback: redeploy previous distribution Worker version; routing/legacy 301
 hosts untouched until separately approved cutover per section.
+
+Staging automation (implemented, staging-only): `.github/workflows/hub-staging-sync.yml`
++ `sync/orchestrator.mjs` — workflow_dispatch / repository_dispatch
+(`hub-source-released`) / 6-hourly schedule reconciliation, pinned SHAs only,
+concurrency debounce, Direct Upload to `samotech-hub-staging` preview branch
+via Cloudflare secret placeholders (unset = fail-closed). No production path.
+See `sync/README.md`.
