@@ -1,0 +1,98 @@
+# Hub STAGING sync orchestrator. Thin caller only — all logic lives in
+# infra/hub-distribution/sync/ (GitHub requires workflow files under .github/).
+# Staging only: deploys the pinned releases.json assembly to the
+# samotech-hub-staging Pages project (preview branch "staging"). No production
+# target exists in this workflow. $0: no paid services; schedule runs are
+# validate+drift only (~1 min), full builds run on dispatch/manual only.
+name: hub-staging-sync
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "dry-run = validate/plan only; deploy-staging = build + Direct Upload to samotech-hub-staging"
+        type: choice
+        options: [dry-run, deploy-staging]
+        default: dry-run
+      debounce_seconds:
+        description: "Wait before starting (coalesces bursts; 0 for manual)"
+        type: string
+        default: "0"
+  repository_dispatch:
+    types: [hub-source-released]
+  schedule:
+    - cron: "17 */6 * * *" # reconciliation: validate + pin-vs-main drift report
+
+# Debounce: one run at a time; a queued run is replaced by the newest, and a
+# running deploy is never cancelled mid-upload (cancel-in-progress: false).
+concurrency:
+  group: hub-staging-sync
+  cancel-in-progress: false
+
+permissions:
+  contents: read # never writes back: pin bumps stay approved PRs
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment: hub-staging # scope Cloudflare secrets to this environment
+    defaults:
+      run:
+        working-directory: infra/hub-distribution
+    env:
+      # Secret PLACEHOLDERS — unset until Samo adds them (environment secrets).
+      # Deploy step fails closed with instructions while they are missing.
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      HUB_SOURCE_TOKEN: ${{ secrets.HUB_SOURCE_TOKEN }}
+      HUB_DISPATCH_PROJECT: ${{ github.event.client_payload.project }}
+      HUB_DISPATCH_SHA: ${{ github.event.client_payload.sha }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Debounce (repository_dispatch bursts coalesce in the queue)
+        if: github.event_name == 'repository_dispatch'
+        run: sleep 90
+      - name: Debounce (manual input)
+        if: github.event_name == 'workflow_dispatch' && inputs.debounce_seconds != '0'
+        run: sleep "${{ inputs.debounce_seconds }}"
+
+      - name: Validate manifest + build plan (pinned SHAs, allowlist, mounts)
+        run: node sync/orchestrator.mjs validate
+      - name: Unit tests
+        run: node --test sync/orchestrator.test.mjs
+      - name: Plan (dispatch candidate is checked against the pin, never deployed)
+        run: node sync/orchestrator.mjs plan
+
+      - name: Reconciliation — pin vs source main drift report
+        if: github.event_name == 'schedule' || github.event_name == 'repository_dispatch'
+        run: node sync/orchestrator.mjs drift | tee "$GITHUB_STEP_SUMMARY.drift.json"
+
+      # Full build+deploy: manual deploy-staging, or a source-release dispatch
+      # whose candidate matches the approved pin. Schedule never deploys.
+      - name: Build pinned assembly
+        if: >-
+          (github.event_name == 'workflow_dispatch' && inputs.mode == 'deploy-staging') ||
+          github.event_name == 'repository_dispatch'
+        run: node sync/orchestrator.mjs build
+      - name: Deploy to samotech-hub-staging (Direct Upload, preview branch)
+        if: >-
+          (github.event_name == 'workflow_dispatch' && inputs.mode == 'deploy-staging') ||
+          github.event_name == 'repository_dispatch'
+        run: node sync/orchestrator.mjs deploy --mode=deploy-staging
+      - name: Dry-run deploy preview
+        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'dry-run'
+        run: node sync/orchestrator.mjs deploy --mode=dry-run
+
+      - name: Summary
+        if: always()
+        run: |
+          {
+            echo "### hub-staging-sync (${{ github.event_name }})"
+            echo "Target: samotech-hub-staging (preview branch staging) — production untouched."
+            node sync/orchestrator.mjs plan
+          } >> "$GITHUB_STEP_SUMMARY"
