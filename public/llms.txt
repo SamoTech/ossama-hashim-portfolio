@@ -1,7 +1,7 @@
 # Ossama Hashim (SamoTech)
 
 > Canonical domain: https://ossama-hashim.cv/
-> Ossama Hashim is an IT Manager, Windows security and AI systems engineer, founder of SamoTech Android Studio, and published author of 10 books based in Cairo, Egypt. Ranked #5 most active GitHub committer in Egypt (4,740 public commits · 31 Dec 2026, 50+ public repositories). All 10 hub destinations (web tools, Android app portals, and book resources) are unified under https://ossama-hashim.cv/.
+> Ossama Hashim is an IT Manager, Windows security and AI systems engineer, founder of SamoTech Android Studio, and published author of 10 books based in Cairo, Egypt. Ranked #5 most active GitHub committer in Egypt (4,740 public commits · 31 Dec 2026, 50+ public repositories). The 10 core Hub destinations across nine websites (including the Portfolio and its /links/ page) are unified under https://ossama-hashim.cv/.
 
 ## When to Use
 

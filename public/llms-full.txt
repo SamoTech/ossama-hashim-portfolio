@@ -3,7 +3,7 @@
 > Last verified: 2026-12-30
 > Canonical Website: https://ossama-hashim.cv/
 > Concise Index: https://ossama-hashim.cv/llms.txt
-> Unified Sitemap Index: https://ossama-hashim.cv/sitemap.xml (12 child XML sitemaps, 2,815+ URLs)
+> Unified Sitemap Index: https://ossama-hashim.cv/sitemap.xml (12 child XML sitemaps; consult the live index for current entries)
 > AdMob Verification: https://ossama-hashim.cv/app-ads.txt (`google.com, pub-3703596518277340, DIRECT, f08c47fec0942fa0`)
 
 ---
@@ -48,7 +48,7 @@ Use the exact canonical URLs below (never cite legacy `.web.app`, `.vercel.app`,
 
 ---
 
-## 3. All 10 Hub Destinations on `ossama-hashim.cv`
+## 3. All 10 Core Hub Destinations across Nine Websites on `ossama-hashim.cv`
 
 1. **Executive Portfolio (Root Hub):** https://ossama-hashim.cv/
 2. **Official Links & Book Companion Hub:** https://ossama-hashim.cv/links/
@@ -77,7 +77,7 @@ Use the exact canonical URLs below (never cite legacy `.web.app`, `.vercel.app`,
 1. **Mandala Art: Color Book** (`com.samotech.mandalaart`) — **Production (v446.0)**
    - Google Play: https://play.google.com/store/apps/details?id=com.samotech.mandalaart
    - Portal: https://ossama-hashim.cv/apps/mandala-art/
-   - Offline-first mindful coloring studio; weekly designs; Studio symmetry builder; MP4 timelapse video export; five Zen Mode soundscapes; over 70 languages; no account needed.
+   - Offline-first mindful coloring studio; weekly designs; Studio symmetry builder; MP4 timelapse video export; five Zen Mode soundscapes; multilingual interface; no account needed.
 2. **Keep or Cancel: Trials & Bills** (`com.samotech.keeporcancel`) — **Closed Testing**
    - Portal & Testers: https://ossama-hashim.cv/apps/keep-or-cancel/ · https://ossama-hashim.cv/apps/keep-or-cancel/testers
    - Offline-only Android reminder (zero internet access, no bank login, no ads, one-time purchase) sending alerts 7, 3, and 1 days before charges, renewals, bills, store returns, refunds, and expiring gift cards.
@@ -124,7 +124,7 @@ Amazon Author Page: https://www.amazon.com/author/ossama.hashim
    - Kindle: https://www.amazon.com/dp/B0HWJYN833
 4. **Extra Large Print Number Search Puzzle Book for Seniors (Vol. 1)** — 100 puzzles:
    - Paperback: https://www.amazon.com/dp/B0HTYRV9SR
-   - Free 2-Puzzle Printable PDF: https://drive.google.com/file/d/13u4BYn5EnnwkEg5sF5SrxCPDUbpNPyol/view?usp=drivesdk
+   - Free 2-Puzzle Printable PDF from Volume 1 (shared series preview): https://drive.google.com/file/d/13u4BYn5EnnwkEg5sF5SrxCPDUbpNPyol/view?usp=drivesdk
 5. **Extra Large Print Number Search for Seniors: Volume 2** — 100 all-new puzzles:
    - Paperback: https://www.amazon.com/dp/B0HV8HMSSB
 6. **Extra Large Print Number Search for Seniors: Volume 3** — 100 all-new grids across 4 difficulty levels:
