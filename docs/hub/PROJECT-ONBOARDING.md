@@ -1,0 +1,3 @@
+# Project onboarding
+
+Use [governance template](templates/PROJECT-GOVERNANCE.md). Confirm independent repo and visibility, public route, lifecycle, origin and legacy redirects; preserve existing URLs. Verify canonical, sitemap, internal links, GA4 privacy and deduplication, accessibility, security, performance, cost and monetization eligibility. Add public-safe registry entry and restricted details separately. Test locally, record rollback, submit PR; request owner approval before infrastructure or production changes. Pin central standard to reviewed version/commit and check for updates before each task.

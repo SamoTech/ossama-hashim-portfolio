@@ -1,0 +1,3 @@
+# Cloudflare recovery preparation
+
+Owner-reported authenticated baseline: v24, 100% traffic, compatibility date 2025-01-01, no bindings reported by settings API. Full source/modules export and SHA-256 verification pending. No placeholder Worker code is provided. Export exact deployed modules, version/deployment metadata, routes, settings and binding names without secret values; distinguish deployed bundle from editable source. Hash all files, verify archive, review sensitivity, store in approved restricted GitHub location if needed. Do not publish private origins or credentials. No Cloudflare modifications or deployment authorized.

@@ -1,0 +1,3 @@
+# Architecture
+
+Browser → canonical Hub domain → Cloudflare routing layer → independent hosting origins or direct Worker content. Each project retains independent source and release lifecycle. Portfolio uses React/Vite SSR prerender and Firebase Hosting, as verified in [README](../../README.md) and [package configuration](../../package.json). Owner-supplied authenticated baseline reports Worker v24 at 100% on 2027-01-01; full source export pending. Do not infer deployed bytes from GitHub HEAD. Earlier v23 and portal recovery labels are historical, not current edge version. See [routing](ROUTING-MAP.md).
