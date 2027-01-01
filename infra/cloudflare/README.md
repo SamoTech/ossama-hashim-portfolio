@@ -1,3 +1,12 @@
-# Cloudflare recovery preparation
+# Cloudflare infrastructure source
 
-The exact deployed V25 Worker module export was verified privately, including SHA-256 checksums and offline reconstruction. This deployed bundle is a recovery artifact, not a designated editable source. The owner has deferred establishing a separate restricted source repository; the verified private backup remains in Muse’s custody. No raw Worker code, private infrastructure details, or credentials are provided here. Any future source export or infrastructure change requires the appropriate owner authorization and sensitivity review.
+Owner decision (2027-01-01): the deployed `ossama-hashim-router` Worker
+source lives here, superseding the earlier deferral of a separate restricted
+repository. See `ossama-hashim-router/` for the exact recovered deployed
+module (version 25), its non-secret configuration, recovery metadata, and
+offline verification. No credentials, bindings, or secrets are stored here —
+the Worker has none.
+
+This is source control only. No Worker upload, route change, or origin
+change is authorised by this directory; any deploy requires explicit owner
+approval and a rollback plan.
