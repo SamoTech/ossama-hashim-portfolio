@@ -1,0 +1,60 @@
+{
+  "projects": [
+    {
+      "injectGa": true,
+      "mount": "",
+      "name": "portfolio",
+      "repo": "SamoTech/ossama-hashim-portfolio",
+      "sha": "eb9c9905fcde8673447071258e82ed04bd67c797"
+    },
+    {
+      "injectGa": true,
+      "mount": "samotech",
+      "name": "portal+mandala",
+      "repo": "SamoTech/SamoTech-Portal",
+      "sha": "44122de1333012aedebf1da9232ab081c59dce47"
+    },
+    {
+      "injectGa": false,
+      "mount": "apps/keep-or-cancel",
+      "name": "keep",
+      "repo": "SamoTech/keep-or-cancel",
+      "sha": "8689fcbf6290c19cf28ea6efbb68861614ab150b"
+    },
+    {
+      "injectGa": true,
+      "mount": "apps/pricehub",
+      "name": "pricehub",
+      "repo": "SamoTech/pricehub-egypt",
+      "sha": "7e70d9b8529768ccb8862e7b5faeefbbaae1d4fc"
+    },
+    {
+      "injectGa": false,
+      "mount": "tools/radio",
+      "name": "radio",
+      "repo": "SamoTech/Radio",
+      "sha": "1a4fde1dff22be273e07e54c1e4ca75f6e7751d7"
+    },
+    {
+      "injectGa": true,
+      "mount": "tools/policyforge",
+      "name": "policyforge",
+      "repo": "SamoTech/PolicyForge",
+      "sha": "3e43d55bac03b8c6b662bc34bb63c462c3a616ae"
+    },
+    {
+      "injectGa": true,
+      "mount": "tools/repo-registry",
+      "name": "reposource",
+      "repo": "SamoTech/RepoSource-Registry",
+      "sha": "ecc140fdd3ba34f96af7ee0cae78b8c94c3467bc"
+    },
+    {
+      "injectGa": false,
+      "mount": "tools/kdp-cover-fixer",
+      "name": "kdp",
+      "repo": "SamoTech/KDP-Cover-Fixer",
+      "sha": "0c2b24f3ca6ee45c074776b64f7035232cd9c4a6"
+    }
+  ]
+}
