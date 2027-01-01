@@ -78,6 +78,13 @@ export interface FaqItem {
   a: string;
 }
 
+// Public navigation roots: nine distinct web sites, with /links/ a second destination on the Portfolio.
+export const CORE_HUB_PATHS = [
+  '/', '/links/', '/samotech/', '/apps/mandala-art/', '/apps/keep-or-cancel/',
+  '/apps/pricehub/', '/tools/radio/', '/tools/policyforge/', '/tools/repo-registry/', '/tools/kdp-cover-fixer/',
+] as const;
+export const CORE_HUB_DESTINATION_COUNT = CORE_HUB_PATHS.length;
+
 export const PROOF_STATS: ProofStat[] = [
   {
     value: '#5',
@@ -99,9 +106,9 @@ export const PROOF_STATS: ProofStat[] = [
     href: '#books',
   },
   {
-    value: '10',
+    value: String(CORE_HUB_DESTINATION_COUNT),
     label: 'Core Hub Destinations',
-    detail: 'Unified on ossama-hashim.cv',
+    detail: 'Nine websites, including two Portfolio entry points',
     href: '#web-tools',
   },
 ];
@@ -401,7 +408,7 @@ export const BOOKS: BookItem[] = [
         ariaLabel: 'View paperback edition of Extra Large Print Number Search Vol. 1 on Amazon',
       },
       {
-        label: 'Free sample — 2 printable puzzles',
+        label: 'Shared Volume 1 preview — 2 printable puzzles',
         action: 'Download PDF',
         href: 'https://drive.google.com/file/d/13u4BYn5EnnwkEg5sF5SrxCPDUbpNPyol/view?usp=drivesdk',
         external: true,
@@ -422,7 +429,7 @@ export const BOOKS: BookItem[] = [
     cover: '/covers/Number-Search-Volume-2.jpg',
     coverAlt: 'Cover of Extra Large Print Number Search Puzzle Book for Seniors Volume 2',
     summary:
-      '100 all-new extra-large print number search brain games to keep focus sharp with full solutions and clean high-contrast typography.',
+      '100 all-new extra-large print number search brain games with full solutions and clean high-contrast typography.',
     links: [
       {
         label: 'Volume 2 details & comparison',
@@ -438,11 +445,11 @@ export const BOOKS: BookItem[] = [
         ariaLabel: 'Buy paperback edition of Extra Large Print Number Search Vol. 2 on Amazon',
       },
       {
-        label: 'Free sample — 2 printable puzzles',
+        label: 'Shared Volume 1 preview — 2 printable puzzles',
         action: 'Download PDF',
         href: 'https://drive.google.com/file/d/13u4BYn5EnnwkEg5sF5SrxCPDUbpNPyol/view?usp=drivesdk',
         external: true,
-        ariaLabel: 'Download free 2-puzzle printable PDF sample for Extra Large Print Number Search Vol. 2',
+        ariaLabel: 'Download the shared two-puzzle printable PDF preview from Number Search Volume 1',
       },
     ],
   },
@@ -513,7 +520,7 @@ export const BOOKS: BookItem[] = [
       'An illustrated introduction to letters and numbers through pyramids, pharaohs, and playful Ancient Egyptian scenes for early learners.',
     links: [
       {
-        label: 'Book page & free coloring sample',
+        label: 'Book page & shared coloring pack',
         action: 'Open Book Page',
         href: '/books/my-first-ancient-egypt-abc/',
         ariaLabel: 'Open My First Ancient Egypt ABC book page',
@@ -526,11 +533,11 @@ export const BOOKS: BookItem[] = [
         ariaLabel: 'Buy paperback edition of My First Ancient Egypt ABC on Amazon',
       },
       {
-        label: 'Free sample — 12 kids’ coloring pages',
+        label: 'Shared coloring pack — 12 kids’ pages',
         action: 'Download PDF',
         href: 'https://drive.google.com/file/d/1d-QVzT2xoBsgjVqVCQlUW9LbgLuZVNVr/view?usp=drivesdk',
         external: true,
-        ariaLabel: 'Download free 12 kids coloring pages PDF sample',
+        ariaLabel: 'Download the shared 12-page kids coloring pack',
       },
     ],
   },
@@ -545,7 +552,7 @@ export const BOOKS: BookItem[] = [
       'Bold, friendly dinosaur scenes with clean outlines built for young hands learning to color with confidence.',
     links: [
       {
-        label: 'Book page & free coloring sample',
+        label: 'Book page & shared coloring pack',
         action: 'Open Book Page',
         href: '/books/little-dino-playtime/',
         ariaLabel: 'Open Little Dino Playtime book page',
@@ -558,11 +565,11 @@ export const BOOKS: BookItem[] = [
         ariaLabel: 'Buy paperback edition of Little Dino Playtime on Amazon',
       },
       {
-        label: 'Free sample — 12 kids’ coloring pages',
+        label: 'Shared coloring pack — 12 kids’ pages',
         action: 'Download PDF',
         href: 'https://drive.google.com/file/d/1d-QVzT2xoBsgjVqVCQlUW9LbgLuZVNVr/view?usp=drivesdk',
         external: true,
-        ariaLabel: 'Download free 12 kids coloring pages PDF sample for Little Dino Playtime',
+        ariaLabel: 'Download the shared 12-page kids coloring pack',
       },
     ],
   },
@@ -577,7 +584,7 @@ export const BOOKS: BookItem[] = [
       'An imaginative collection of prehistoric adventures designed for screen-free creativity and giftable family fun.',
     links: [
       {
-        label: 'Book page & free coloring sample',
+        label: 'Book page & shared coloring pack',
         action: 'Open Book Page',
         href: '/books/dinosaur-coloring-book-ages-4-8/',
         ariaLabel: 'Open Dinosaur Coloring Book for Kids Ages 4-8 book page',
@@ -590,11 +597,11 @@ export const BOOKS: BookItem[] = [
         ariaLabel: 'Buy paperback edition of Dinosaur Coloring Book for Kids Ages 4-8 on Amazon',
       },
       {
-        label: 'Free sample — 12 kids’ coloring pages',
+        label: 'Shared coloring pack — 12 kids’ pages',
         action: 'Download PDF',
         href: 'https://drive.google.com/file/d/1d-QVzT2xoBsgjVqVCQlUW9LbgLuZVNVr/view?usp=drivesdk',
         external: true,
-        ariaLabel: 'Download free 12 kids coloring pages PDF sample for Dinosaur Coloring Book',
+        ariaLabel: 'Download the shared 12-page kids coloring pack',
       },
     ],
   },
@@ -679,7 +686,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   },
   {
     q: 'What is unified under ossama-hashim.cv?',
-    a: 'ossama-hashim.cv brings together 10 core destinations under one domain: this executive portfolio, the book & reader links hub (/links/), the SamoTech Android studio compliance portal (/samotech/), Mandala Art (/apps/mandala-art/), Keep or Cancel (/apps/keep-or-cancel/), PriceHub Egypt (/apps/pricehub/), Radio Atlas (/tools/radio/), PolicyForge (/tools/policyforge/), RepoSource Registry (/tools/repo-registry/), and KDP Cover Fixer & Academy (/tools/kdp-cover-fixer/).',
+    a: `ossama-hashim.cv brings together ${CORE_HUB_DESTINATION_COUNT} core destinations across nine websites under one domain: this executive portfolio, the book & reader links hub (/links/), the SamoTech Android studio compliance portal (/samotech/), Mandala Art (/apps/mandala-art/), Keep or Cancel (/apps/keep-or-cancel/), PriceHub Egypt (/apps/pricehub/), Radio Atlas (/tools/radio/), PolicyForge (/tools/policyforge/), RepoSource Registry (/tools/repo-registry/), and KDP Cover Fixer & Academy (/tools/kdp-cover-fixer/).`,
   },
   {
     q: 'Are there free book samples and companion downloads?',

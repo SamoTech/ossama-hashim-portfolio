@@ -29,6 +29,17 @@ for (const url of urls) {
   assert.ok(meta.some(t=>attr(t,'name')==='description' && attr(t,'content')), url + ': description');
   assert.ok(!meta.some(t=>attr(t,'name')==='robots' && /noindex/i.test(attr(t,'content')||'')), url + ': no accidental noindex');
   assert.equal(tags(html,'h1').length,1,url+': one H1');
+  if (/\/books\/|\/privacy\/$|\/terms\/$/.test(new URL(url).pathname)) {
+    const card = (key) => meta.find(t => attr(t,'property')===key || attr(t,'name')===key);
+    const content = (key) => attr(card(key)||'', 'content');
+    assert.equal(content('og:url'), url, url+': OG URL');
+    for (const key of ['og:title','og:description','twitter:title','twitter:description','twitter:card']) assert.ok(content(key),url+': '+key);
+    for (const key of ['og:image','twitter:image']) {
+      const image = new URL(content(key));
+      assert.equal(image.origin,root.origin,url+': '+key+' origin');
+      assert.ok(fs.existsSync(path.join(dist,image.pathname.slice(1))),url+': '+key+' asset');
+    }
+  }
   for(const match of html.matchAll(/<script\b([^>]*?)>([\s\S]*?)<\/script>/gi)) {
     if(attr(match[1],'type')==='application/ld+json') { JSON.parse(match[2]); structured++; }
   }
@@ -51,5 +62,5 @@ for(const needle of ['https://play.google.com/store/apps/details?id=com.samotech
 assert.match(fs.readFileSync(path.join(dist,'404.html'),'utf8'),/<meta[^>]+name="robots"[^>]+content="noindex"/i,'404 noindex');
 const zip=fs.readFileSync(path.join(dist,'downloads/ALL-60-CLAUDE-SKILLS.zip'));
 assert.equal(zip.subarray(0,4).toString('hex'),'504b0304','companion ZIP header');
-assert.ok(structured>0,'JSON-LD present');
+assert.equal(structured,24,'JSON-LD baseline');
 console.log('PASS: '+urls.length+' canonical HTML routes, unique titles, H1, descriptions, indexability, '+structured+' JSON-LD blocks, book/store/beta CTAs, registry/redirects, 404, companion ZIP signature.');
