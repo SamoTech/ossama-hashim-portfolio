@@ -1,0 +1,3 @@
+# Deployment
+
+Manual owner-approved production release only. For portfolio, use lockfile-compatible Node, npm ci, npm run lint, npm run build, npm run preview; inspect prerendered routes, assets, metadata and 404 behavior. Verify exact hosting target against [Firebase config](../../firebase.json) and current authenticated records before any approved deployment. Record source SHA, artifact hash, target, approval, smoke tests and rollback artifact. Never deploy from a governance PR. No paid services or Actions credits; inspect triggers and use skip-actions commits where applicable. Other projects require their own runbooks.
