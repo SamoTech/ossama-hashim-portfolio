@@ -36,3 +36,7 @@ Owner-approved policy; initial version 2027-01-01. GitHub is the permanent sourc
 - [AI-AGENT-RULES](AI-AGENT-RULES.md)
 - [CHANGELOG](CHANGELOG.md)
 - [Registry](project-registry.json)
+
+## Android repository protection
+
+Android application source repositories are preservation-only by default. Only the owner or an AI assistant explicitly authorized by the owner for the specific task may develop or modify them. No other changes, including documentation, automation, dependency updates, branches or PRs, are authorized by general Hub integration permission. Read-only inventory is allowed; keep web portal work separate. Do not change existing repository protections.
