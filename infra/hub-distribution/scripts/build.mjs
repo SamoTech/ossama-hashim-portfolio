@@ -305,13 +305,29 @@ if (existsSync(mandalaSrc)) {
 }
 
 // Unify Mandala language count phrasing across assembled /samotech/ HTML pages
+// and optimize /samotech/index.html SEO title, description (10 books), and SamoTech-first H1
 const samotechDir = join(dist, "samotech");
 if (existsSync(samotechDir)) {
   for (const rel of walk(samotechDir)) {
     if (!rel.endsWith(".html")) continue;
     const f = join(samotechDir, rel);
     const raw = readFileSync(f, "utf8");
-    const rewritten = unifyMandalaLanguageCount(raw);
+    let rewritten = unifyMandalaLanguageCount(raw);
+    if (rel === "index.html") {
+      rewritten = rewritten
+        .replace(
+          "<title>SamoTech (سامو تك) — Android Apps &amp; Books by Ossama Hashim</title>",
+          "<title>SamoTech (سامو تك) — Mandala Art, Android Apps &amp; 10 Books</title>"
+        )
+        .replace(
+          /content="SamoTech Egypt by Ossama Hashim: Mandala Art coloring app, Keep or Cancel trial reminders, VitalDiary, PriceHub Egypt, and nine books for kids, puzzle lovers and thriller readers\."/,
+          'content="SamoTech (سامو تك) by Ossama Hashim: Mandala Art Android app, 10 books including Claude Skills, PriceHub Egypt, and free web tools."'
+        )
+        .replace(
+          "<h1>Mandala Art, Keep or Cancel &amp; VitalDiary — the main SamoTech apps</h1>",
+          "<h1>SamoTech (سامو تك) — Mandala Art, Android Apps &amp; 10 Books</h1>"
+        );
+    }
     if (rewritten !== raw) writeFileSync(f, rewritten);
   }
 }
