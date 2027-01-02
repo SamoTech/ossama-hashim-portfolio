@@ -134,6 +134,17 @@ if (existsSync(rootSitemap)) {
   totalFiles++;
 }
 
+// Prefix Portal 404.html links for sub-apps that live under /samotech/apps/*
+const samotech404 = join(dist, "samotech/404.html");
+if (existsSync(samotech404)) {
+  const raw404 = readFileSync(samotech404, "utf8");
+  const fixed404 = raw404.replace(
+    /href="\/apps\/(egypt-travel-guide|luca-download-manager|samotech-multi-model-chat)\/"/g,
+    'href="/samotech/apps/$1/"'
+  );
+  if (fixed404 !== raw404) writeFileSync(samotech404, fixed404);
+}
+
 // Mandala public mount: Portal artifact carries mandala-art/; public path is /apps/mandala-art/
 const mandalaSrc = join(dist, "samotech/mandala-art");
 const mandalaDest = join(dist, "apps/mandala-art");
