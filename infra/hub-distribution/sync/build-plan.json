@@ -44,7 +44,7 @@
       "note": "Next.js static export (output: export) -> out"
     },
     "kdp": {
-      "command": "CF_PAGES_BRANCH=main npm test && node scripts/build.mjs",
+      "command": "npm install --no-audit --no-fund --legacy-peer-deps && CF_PAGES_BRANCH=main npm test && node scripts/build.mjs",
       "output": "dist",
       "verified": true,
       "note": "Static KDP Academy + Cover Fixer -> dist (API /tools/kdp-cover-fixer/api/* stays on narrow Worker/KDP route)"
