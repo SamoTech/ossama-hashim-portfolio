@@ -26,7 +26,7 @@
       "note": "Static SEO prerender + tests -> dist"
     },
     "radio": {
-      "command": "python3 scripts/stage_production.py --output dist && python3 scripts/deployment_provenance.py stamp --root dist --commit \"$(git rev-parse HEAD)\"",
+      "command": "rm -rf /tmp/radio-public dist && python3 scripts/stage_production.py --output /tmp/radio-public && python3 scripts/deployment_provenance.py stamp --root /tmp/radio-public --commit \"$(git rev-parse HEAD)\" && cp -r /tmp/radio-public dist",
       "output": "dist",
       "verified": true,
       "note": "Staged Radio Atlas static bundle -> dist"
