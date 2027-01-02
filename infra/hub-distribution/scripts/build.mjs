@@ -135,8 +135,21 @@ if (existsSync(rootSitemap)) {
 // Mandala public mount: Portal artifact carries mandala-art/; public path is /apps/mandala-art/
 const mandalaSrc = join(dist, "samotech/mandala-art");
 if (existsSync(mandalaSrc)) {
-  cpSync(mandalaSrc, join(dist, "apps/mandala-art"), { recursive: true });
-  totalFiles += walk(mandalaSrc).length;
+  const mandalaDest = join(dist, "apps/mandala-art");
+  cpSync(mandalaSrc, mandalaDest, { recursive: true });
+  const mandalaFiles = walk(mandalaDest);
+  totalFiles += mandalaFiles.length;
+  for (const rel of mandalaFiles) {
+    if (!/\.(xml|html|txt|json)$/i.test(rel)) continue;
+    const f = join(mandalaDest, rel);
+    const raw = readFileSync(f, "utf8");
+    const rewritten = raw
+      .replaceAll("https://samotech-mandala-art.web.app", "https://ossama-hashim.cv/apps/mandala-art")
+      .replaceAll("https://samotech.web.app", "https://ossama-hashim.cv/samotech")
+      .replaceAll("https://ossama-hashim.web.app", "https://ossama-hashim.cv")
+      .replaceAll("G-GYV90QDVMB", "G-Q0JDCHJVJL");
+    if (rewritten !== raw) writeFileSync(f, rewritten);
+  }
 }
 
 // Root compliance & SEO files (static, zero Worker invocations)
