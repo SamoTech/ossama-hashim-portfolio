@@ -1,0 +1,344 @@
+<!doctype html><html lang="en" data-route="vitaldiary" data-color-theme="sky-mix"><head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VitalDiary: Wellness Journal — Closed Beta | SamoTech</title>
+    <meta name="description" content="VitalDiary by SamoTech is a manual-entry wellness journal for Android, now in closed beta on Google Play. No diagnosis or treatment advice — just your own daily records." />
+    <meta name="author" content="SamoTech · Ossama Hashim" />
+    <meta name="robots" content="index, follow" />
+    <meta name="google-site-verification" content="8qD7o_2GC28v7Jo6wfBWt1Iz6BFdL_D7xmoYpix_cec" />
+    <script>window.addEventListener('load',function(){var f=function(){['https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3703596518277340'].forEach(function(u){var s=document.createElement('script');s.async=true;s.src=u;s.crossOrigin='anonymous';document.head.appendChild(s)})};if(window.requestIdleCallback)requestIdleCallback(f,{timeout:2500});else setTimeout(f,1200)});</script>
+    <meta name="theme-color" content="#f4efe4" />
+    <meta property="og:site_name" content="SamoTech Android Apps Hub" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="VitalDiary: Wellness Journal — Closed Beta | SamoTech" />
+    <meta
+      property="og:description"
+      content="VitalDiary by SamoTech is a manual-entry wellness journal for Android, now in closed beta on Google Play. No diagnosis or treatment advice — just your own daily records."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://ossama-hashim.cv/samotech/apps/vitaldiary/" />
+    <meta property="og:image" content="https://ossama-hashim.cv/samotech/icons/icon-512.png" />
+    <meta property="og:image:secure_url" content="https://ossama-hashim.cv/samotech/icons/icon-512.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="512" />
+    <meta property="og:image:height" content="512" />
+    <meta
+      property="og:image:alt"
+      content="SamoTech software engineering studio emblem"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="VitalDiary: Wellness Journal — Closed Beta | SamoTech" />
+    <meta
+      name="twitter:description"
+      content="VitalDiary by SamoTech is a manual-entry wellness journal for Android, now in closed beta on Google Play. No diagnosis or treatment advice — just your own daily records."
+    />
+    <meta name="twitter:image" content="https://ossama-hashim.cv/samotech/icons/icon-512.png" />
+    <meta
+      name="twitter:image:alt"
+      content="SamoTech software engineering studio emblem"
+    />
+    <link rel="canonical" href="https://ossama-hashim.cv/samotech/apps/vitaldiary/" />
+    <link rel="manifest" href="/samotech/manifest.webmanifest" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/samotech/icons/icon-192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/samotech/icons/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"></noscript>
+    
+    
+    
+  <style>/* SamoTech — same design system as ossama-hashim.cv (Emerald & Brass) */
+:root{
+  --cream:#f4efe4; --parchment:#ece5d3; --ink:#1d2b23; --moss:#5a6b60;
+  --pine:#0e3d2c; --pine-deep:#0a2e21; --leaf:#0e7a4f; --brass:#a97a1f;
+  --line:#d9c9a6; --line-soft:#e7ddc4; --white:#fff;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);
+  font-family:"Outfit",system-ui,-apple-system,"Segoe UI",sans-serif;
+  -webkit-font-smoothing:antialiased;line-height:1.6}
+::selection{background:var(--brass);color:#fff}
+:focus-visible{outline:2px solid var(--brass);outline-offset:2px}
+a{color:var(--leaf);text-decoration:none}
+a:hover{color:var(--pine)}
+.wrap{max-width:72rem;margin:0 auto;padding:0 1rem}
+@media(min-width:640px){.wrap{padding:0 1.5rem}}
+@media(min-width:1024px){.wrap{padding:0 2rem}}
+
+/* Nav — sticky cream blur, like portfolio */
+.topbar{position:sticky;top:0;z-index:50;background:rgba(244,239,228,.88);
+  backdrop-filter:blur(10px);border-bottom:1px solid rgba(217,201,166,.8)}
+.topbar .wrap{height:4rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.brand{display:flex;align-items:center;gap:.5rem;font-weight:700;font-size:1.125rem;color:var(--ink);letter-spacing:-.01em}
+.brand:hover{color:var(--ink)}
+.brand .mark{width:2rem;height:2rem;border-radius:.5rem;background:var(--pine);color:#fff;
+  display:flex;align-items:center;justify-content:center;font-family:ui-monospace,monospace;font-size:.8rem}
+.topnav{display:flex;gap:1.25rem;font-size:.9rem;font-weight:500;flex-wrap:wrap;justify-content:flex-end}
+.topnav a{color:var(--moss);white-space:nowrap}
+.topnav a:hover{color:var(--leaf)}
+@media(max-width:640px){.topnav{gap:.7rem;font-size:.8rem;flex-wrap:nowrap}.topnav .hide-s{display:none}}
+
+main.wrap{padding-top:3rem;padding-bottom:3rem}
+main.wrap>*+*{margin-top:4.5rem}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;padding:.3rem .8rem;border-radius:999px;
+  background:var(--parchment);border:1px solid var(--line);color:var(--leaf);
+  font-size:.72rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+h1{font-family:"Playfair Display",Georgia,serif;font-size:clamp(2rem,5.5vw,3.2rem);
+  line-height:1.12;letter-spacing:-.01em;margin:1.1rem 0 1rem;max-width:46rem}
+h2{font-family:"Playfair Display",Georgia,serif;font-size:1.85rem;letter-spacing:-.01em;margin:.4rem 0 .6rem}
+h3{font-family:"Playfair Display",Georgia,serif;font-size:1.25rem;margin:0 0 .5rem}
+.lede{color:var(--moss);font-size:1.08rem;max-width:44rem;margin:0}
+.kicker{display:inline-flex;align-items:center;gap:.5rem;color:var(--leaf);font-weight:600;
+  font-size:.85rem;text-transform:uppercase;letter-spacing:.06em}
+.section-head{max-width:44rem;margin-bottom:1.6rem}
+.section-head p{color:var(--moss);margin:0}
+
+/* Cards — white, rounded-2xl, line border, soft shadow (portfolio) */
+.grid{display:grid;gap:1.25rem}
+@media(min-width:768px){.grid.main{grid-template-columns:repeat(3,1fr)}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--white);border:1px solid rgba(217,201,166,.8);border-radius:1rem;
+  padding:1.6rem;box-shadow:0 1px 2px rgba(29,43,35,.05);display:flex;flex-direction:column;gap:.9rem;
+  transition:box-shadow .2s}
+.card:hover{box-shadow:0 8px 24px rgba(29,43,35,.10)}
+.card .icon{width:4.5rem;height:4.5rem;border-radius:1rem;object-fit:cover}
+.card p{color:var(--moss);font-size:.95rem;margin:0;flex:1}
+.badge{display:inline-block;padding:.15rem .65rem;border-radius:999px;background:var(--parchment);
+  color:var(--pine);font-size:.75rem;font-weight:500}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:2.75rem;
+  padding:.7rem 1.4rem;border-radius:.75rem;background:var(--pine);color:#fff;font-weight:500;
+  box-shadow:0 1px 2px rgba(29,43,35,.15);transition:background .2s}
+.btn:hover{background:var(--pine-deep);color:#fff}
+.card .links{display:flex;gap:1rem;flex-wrap:wrap;font-size:.85rem;font-weight:600}
+.row-link{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 1rem;
+  border-radius:.75rem;background:var(--cream);border:1px solid var(--line-soft);color:var(--ink);font-weight:500}
+.row-link:hover{color:var(--leaf)}
+.row-link span{color:var(--moss);font-weight:400;font-size:.9rem}
+
+/* FAQ / prose card */
+.prose{background:var(--white);border:1px solid rgba(217,201,166,.8);border-radius:1rem;
+  padding:1.6rem 1.8rem;box-shadow:0 1px 2px rgba(29,43,35,.05)}
+@media(min-width:640px){.prose{padding:2rem}}
+.prose h3{font-size:1.05rem;margin-top:1.4rem}
+.prose h3:first-of-type{margin-top:.6rem}
+.prose p{color:var(--moss);margin:.3rem 0 0;font-size:.95rem}
+
+footer{border-top:1px solid rgba(217,201,166,.8);margin-top:4.5rem}
+footer .wrap{padding-top:1.6rem;padding-bottom:2rem;display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;
+  font-size:.88rem;color:var(--moss)}
+footer a{color:var(--moss);font-weight:500}
+footer a:hover{color:var(--leaf)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition-duration:.01ms!important}}
+
+/* Books — portfolio card pattern: cover left, title/badge/desc */
+.book{display:flex;flex-direction:row;gap:1.1rem;align-items:flex-start}
+.book img{width:6rem;height:auto;flex-shrink:0;align-self:flex-start;aspect-ratio:3/4;object-fit:cover;
+  border-radius:.75rem;box-shadow:0 1px 3px rgba(29,43,35,.18)}
+@media(min-width:640px){.book img{width:7rem}}
+.book .meta{min-width:0;display:flex;flex-direction:column;gap:.45rem}
+.book h3{font-size:1.08rem;line-height:1.3}
+.book p{flex:0}
+.book .links{margin-top:auto;padding-top:.4rem}
+/* Links list */
+.links-grid{display:grid;gap:.7rem}
+@media(min-width:768px){.links-grid{grid-template-columns:1fr 1fr}}
+
+/* Live portfolio metrics (ossama-hashim.cv, fetched 22 Dec 2026) */
+main.wrap{padding-top:3rem;padding-bottom:3rem}
+main.wrap>*+*{margin-top:6rem}
+.topnav{gap:2rem;font-size:.875rem}
+h1{font-size:2.25rem;font-weight:800;line-height:1.1}
+@media(min-width:640px){h1{font-size:3rem}}
+@media(min-width:1024px){h1{font-size:3.75rem}}
+h2{font-size:1.875rem;font-weight:700}
+.lede{font-size:1.125rem;line-height:1.625}
+@media(min-width:640px){.lede{font-size:1.25rem}}
+.grid{gap:1.5rem}
+.card{padding:1.5rem;gap:.75rem}
+.btn{padding:.75rem 1.5rem}
+.eyebrow{padding:.25rem .75rem;font-size:.75rem}
+.hero{display:flex;flex-direction:column;align-items:center;gap:2rem;padding-top:1.5rem;text-align:center}
+.hero-copy{max-width:42rem;display:flex;flex-direction:column;align-items:center;gap:1.25rem}
+.hero-copy h1{margin:0}
+.hero-cta{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;padding-top:.5rem}
+.btn-ghost{background:#fff;color:var(--ink);border:1px solid var(--line);box-shadow:0 1px 2px rgba(29,43,35,.05)}
+.btn-ghost:hover{background:var(--parchment);color:var(--ink)}
+.hero-art{display:flex;justify-content:center}
+.hero-frame{width:10rem;height:10rem;border-radius:1.5rem;background:linear-gradient(to bottom right,var(--pine),var(--leaf));padding:.375rem;box-shadow:0 20px 25px -5px rgba(29,43,35,.25)}
+.hero-frame img{width:100%;height:100%;object-fit:cover;border-radius:22px;background:#fff}
+@media(min-width:640px){
+  .hero{flex-direction:row;justify-content:space-between;text-align:left}
+  .hero-copy{align-items:flex-start}
+  .hero-cta{justify-content:flex-start}
+  .hero-frame{width:16rem;height:16rem}
+}
+@media(min-width:1024px){.hero-frame{width:18rem;height:18rem}}
+section[id]{scroll-margin-top:6rem}
+
+/* Mobile/tablet header fix 28 Dec 2026: nav links were cramped together.
+   Must stay after the .topnav{gap:2rem} override above. */
+@media(max-width:900px){
+  .topbar .wrap{height:auto;min-height:4rem;padding-top:.65rem;padding-bottom:.65rem;flex-wrap:wrap;row-gap:.4rem}
+  .topnav{gap:.5rem 1.1rem;font-size:.85rem;flex-wrap:wrap;justify-content:flex-end;flex:1 1 auto}
+  .topnav a{padding:.2rem 0}
+}
+@media(max-width:640px){
+  .brand{font-size:1rem}
+  .topnav{gap:.45rem .95rem;font-size:.82rem}
+  .topnav .hide-s{display:none}
+}
+</style>
+
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "url": "https://ossama-hashim.cv/samotech/apps/vitaldiary/",
+  "name": "VitalDiary: Wellness Journal — Closed Beta | SamoTech",
+  "description": "VitalDiary by SamoTech is a manual-entry wellness journal for Android, now in closed beta on Google Play. No diagnosis or treatment advice — just your own daily records.",
+  "inLanguage": "en",
+  "publisher": {
+    "@type": "Organization",
+    "name": "SamoTech",
+    "url": "https://ossama-hashim.cv/samotech/"
+  },
+  "about": {
+    "@type": "MobileApplication",
+    "name": "VitalDiary: Wellness Journal",
+    "operatingSystem": "Android",
+    "applicationCategory": "HealthApplication",
+    "description": "VitalDiary by SamoTech is a manual-entry wellness journal for Android, now in closed beta on Google Play. No diagnosis or treatment advice — just your own daily records.",
+    "url": "https://ossama-hashim.cv/samotech/apps/vitaldiary/"
+  }
+}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is VitalDiary?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "VitalDiary is a manual-entry wellness journal for Android. It helps you keep your own daily records of how you feel; it does not provide diagnosis or treatment advice."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I download VitalDiary today?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "VitalDiary is in closed beta on Google Play. Access is limited to eligible testers; it is not a public production download."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can I get help or ask about privacy and data deletion?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Contact SamoTech for support or privacy and data deletion questions using the support link above."
+      }
+    }
+  ]
+}</script>
+  <script type="module" crossorigin data-route="vitaldiary" src="/samotech/assets/main-D2ashy7k.js"></script>
+  <link rel="stylesheet" crossorigin href="/samotech/assets/main-l2GPoWJI.css">
+<script>(function hubChoice(id) {
+  if (window.__ohUnifiedGa) return;
+  window.__ohUnifiedGa = 1;
+  const key = 'oh.hub.analytics.v1';
+  const allowed = () => {
+    try { return localStorage.getItem(key) === 'yes'; } catch { return false; }
+  };
+  window.dataLayer = window.dataLayer || [];
+  if (!window.gtag) window.gtag = function(){ window.dataLayer.push(arguments); };
+  const tag = window.gtag;
+  if (!window.__ohConsentDefault) {
+    window.__ohConsentDefault = 1;
+    tag('consent', 'default', {ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',functionality_storage:'granted',security_storage:'granted',wait_for_update:500});
+    tag('set', 'ads_data_redaction', true);
+    tag('set', 'url_passthrough', true);
+    if (allowed()) tag('consent', 'update', { analytics_storage: 'granted' });
+  }
+  const keepParams = ['utm_source','utm_medium','utm_campaign','utm_term','utm_content','gclid','fbclid','msclkid'];
+  const cleanParams = new URLSearchParams();
+  const rawParams = new URLSearchParams(location.search);
+  for (const p of keepParams) {
+    const v = rawParams.get(p);
+    if (v) cleanParams.set(p, v);
+  }
+  const cleanSearch = cleanParams.toString();
+  const cleanLocation = location.origin + location.pathname + (cleanSearch ? '?' + cleanSearch : '');
+  let cleanReferrer = '';
+  try {
+    if (document.referrer) {
+      const ref = new URL(document.referrer);
+      if (ref.protocol === 'http:' || ref.protocol === 'https:') cleanReferrer = ref.origin + '/';
+    }
+  } catch {}
+  tag('js', new Date());
+  tag('config', id, { cookie_prefix:'oh', cookie_domain:'none', cookie_path:'/',
+    allow_google_signals:false, allow_ad_personalization_signals:false,
+    page_location:cleanLocation, page_referrer:cleanReferrer, send_page_view:true });
+  if (!document.querySelector('script[src*="googletagmanager.com/gtag/js"]')) {
+    const js = document.createElement('script');
+    js.async = true;
+    js.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+    document.head.append(js);
+  }
+  document.addEventListener('click', e => {
+    const a = e.target.closest?.('a[href]');
+    if (!a || a.hasAttribute('data-event') || a.hasAttribute('data-outbound-retailer')) return;
+    const target = new URL(a.href, location.href);
+    const host = target.hostname, path = target.pathname;
+    const local = target.origin === location.origin;
+    let event;
+    if (['www.amazon.com','amazon.com'].includes(host)) event = 'amazon_click';
+    else if (host === 'play.google.com' && path === '/store/apps/details') event = 'play_click';
+    else if (host === 'play.google.com' && path.startsWith('/apps/testing/')) event = 'tester_join_click';
+    else if (host === 'github.com') event = 'github_click';
+    else if (local && path.startsWith('/downloads/') && /\.zip$/i.test(path)) event = 'zip_download';
+    else if (local && /\.pdf$/i.test(path)) event = 'sample_download';
+    else if (local && path.startsWith('/books/claude-skills-for-small-business') &&
+      !location.pathname.startsWith('/books/claude-skills-for-small-business')) event = 'book_cta_click';
+    if (!event) return;
+    const attr = s => /^[a-z0-9._-]{1,72}$/i.test(s || '') ? s : undefined;
+    const asin = path.match(/\/dp\/([A-Z0-9]{10})(?:\/|$)/)?.[1];
+    tag('event', event, {link_domain:host, position:attr(a.dataset.position),
+      action_type:event, placement:attr(a.dataset.position) || 'page',
+      product_type:event === 'amazon_click' ? 'book' : event === 'play_click' ? 'app' : 'resource',
+      product_id:attr(a.dataset.product || asin || (host === 'play.google.com' && target.searchParams.get('id')))});
+  }, true);
+  let box;
+  function sync() {
+    const yes = allowed();
+    if (box) box.checked = yes;
+    tag('consent', 'update', { analytics_storage: yes ? 'granted' : 'denied' });
+    if (!yes) {
+      for (const name of ['_oh', '_oh_' + id.slice(2), 'oh_ga', 'oh_ga_' + id.slice(2)]) {
+        document.cookie = name + '=; Path=/; Max-Age=0; Secure; SameSite=Lax';
+      }
+    }
+  }
+  document.addEventListener('DOMContentLoaded', () => {
+    // Mandala and Keep render their own choice UI writing the same key.
+    if (/^\/apps\/(mandala-art|keep-or-cancel)(\/|$)/.test(location.pathname)) return;
+    const label = document.createElement('label');
+    label.id = 'hub-analytics-choice';
+    label.style.cssText = 'display:block;background:white;color:#18232f;padding:14px;font:16px/1.6 system-ui;text-align:center';
+    box = document.createElement('input');
+    box.type = 'checkbox';
+    box.checked = allowed();
+    label.append(box, document.documentElement.lang.startsWith('ar')
+      ? ' أوافق على ملفات ارتباط Google Analytics لقياس الزيارات والنقرات في صفحات المنصة المشتركة. من غير موافقة، بتتحسب زيارات مجمعة مجهولة من غير ملفات ارتباط. أقدر ألغي اختياري هنا.'
+      : ' Allow Google Analytics cookies to measure visits and clicks on shared Hub pages. Without consent, only anonymous aggregate visits are counted without cookies. Uncheck here to withdraw.');
+    document.body.append(label);
+    box.onchange = () => {
+      try { localStorage.setItem(key, box.checked ? 'yes' : 'no'); }
+      catch { box.checked = false; }
+      sync();
+      dispatchEvent(new CustomEvent('oh-consent'));
+    };
+  }, { once:true });
+  addEventListener('storage', e => { if (!e.key || e.key === key) sync(); });
+  addEventListener('oh-consent', sync);
+})("G-Q0JDCHJVJL");</script></head><body><div id="root"><link rel="preload" as="image" href="/samotech/assets/vitaldiary-icon-144.jpg"/><header class="topbar"><div class="wrap"><a class="brand" href="/samotech/"><span class="mark">ST</span><span>SamoTech</span></a><nav class="topnav" aria-label="Main"><a href="/samotech/#main-apps">Main apps</a><a href="/samotech/#books">Books</a><a class="hide-s" href="/samotech/#more-apps">More apps</a><a class="hide-s" href="/samotech/#links">Links</a><a href="/samotech/#faq">FAQ</a><a href="https://ossama-hashim.cv/">Portfolio</a></nav></div></header><main id="main"><section class="prose" style="max-width:760px;margin:24px auto"><h1 style="font-size:24px">VitalDiary — Wellness Journal</h1><p><img src="/samotech/assets/vitaldiary-icon-144.jpg" alt="VitalDiary app icon" width="72" height="72"/></p><p><span>VitalDiary is a manual-entry wellness journal for Android. Record how you feel day by day in your own words. It does not provide diagnosis or treatment advice.</span></p><p><span>Closed beta on Google Play. Access is limited to eligible testers; there is no public production download. </span><a href="https://play.google.com/apps/testing/com.samotech.vitaldiary">Join VitalDiary closed beta</a></p><p><span>For support, privacy or data deletion questions: </span><a href="mailto:support@ossama-hashim.cv?subject=VitalDiary%20closed%20beta%20support">Contact SamoTech</a><span> · </span><a href="/samotech/">SamoTech home</a></p><h2 style="font-size:19px">Frequently asked questions</h2><div class="prose"><div><h3>What is VitalDiary?</h3><p><span>VitalDiary is a manual-entry wellness journal for Android. It helps you keep your own daily records of how you feel; it does not provide diagnosis or treatment advice.</span></p></div><div><h3>Can I download VitalDiary today?</h3><p><span>VitalDiary is in closed beta on Google Play. Access is limited to eligible testers; it is not a public production download.</span></p></div><div><h3>How can I get help or ask about privacy and data deletion?</h3><p><span>Contact SamoTech for support or privacy and data deletion questions using the support link above.</span></p></div></div></section></main><footer><div class="wrap"><a href="https://ossama-hashim.cv/">Ossama Hashim — Portfolio</a><a href="/samotech/apps/mandala-art/">Mandala Art</a><a href="/samotech/apps/keep-or-cancel/">Keep or Cancel</a><a href="/samotech/apps/vitaldiary/">VitalDiary</a><a href="https://ossama-hashim.cv/links/">All links</a><a href="https://androidsamo.blogspot.com/">SamoTech Blog</a><span>© SamoTech · Ossama Hashim</span></div></footer></div></body></html>

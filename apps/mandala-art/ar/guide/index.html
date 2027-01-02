@@ -1,0 +1,115 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>دليل ماندالا آرت – إزاي تلون وتسترخي وتفتح تصميمات جديدة</title>
+<meta name="description" content="دليل بسيط لتطبيق ماندالا آرت: اختر تصميم، لوّن بالأرقام أو بحرية، وكمّل عملك وافتح ماندالات أكثر على أندرويد.">
+<link rel="canonical" href="https://ossama-hashim.cv/apps/mandala-art/ar/guide/">
+<link rel="alternate" hreflang="en" href="https://ossama-hashim.cv/apps/mandala-art/guide/">
+<link rel="alternate" hreflang="ar" href="https://ossama-hashim.cv/apps/mandala-art/ar/guide/">
+<style>body{font-family:system-ui,sans-serif;margin:0;background:#f4efe4;color:#1d2b23;line-height:1.8}main{max-width:760px;margin:auto;padding:32px 20px}h1{color:#0e3d2c}a{color:#0e7a4f}.btn{display:inline-block;background:#0e3d2c;color:#fff;padding:12px 22px;border-radius:12px;text-decoration:none}header{border-bottom:2px solid #d9c9a6}footer{border-top:2px solid #d9c9a6;margin-top:24px}.btn:hover{background:#0a2e21}a:hover{color:#0e3d2c}h1,h2{color:#0e3d2c}</style><script>(function hubChoice(id) {
+  if (window.__ohUnifiedGa) return;
+  window.__ohUnifiedGa = 1;
+  const key = 'oh.hub.analytics.v1';
+  const allowed = () => {
+    try { return localStorage.getItem(key) === 'yes'; } catch { return false; }
+  };
+  window.dataLayer = window.dataLayer || [];
+  if (!window.gtag) window.gtag = function(){ window.dataLayer.push(arguments); };
+  const tag = window.gtag;
+  if (!window.__ohConsentDefault) {
+    window.__ohConsentDefault = 1;
+    tag('consent', 'default', {ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',functionality_storage:'granted',security_storage:'granted',wait_for_update:500});
+    tag('set', 'ads_data_redaction', true);
+    tag('set', 'url_passthrough', true);
+    if (allowed()) tag('consent', 'update', { analytics_storage: 'granted' });
+  }
+  const keepParams = ['utm_source','utm_medium','utm_campaign','utm_term','utm_content','gclid','fbclid','msclkid'];
+  const cleanParams = new URLSearchParams();
+  const rawParams = new URLSearchParams(location.search);
+  for (const p of keepParams) {
+    const v = rawParams.get(p);
+    if (v) cleanParams.set(p, v);
+  }
+  const cleanSearch = cleanParams.toString();
+  const cleanLocation = location.origin + location.pathname + (cleanSearch ? '?' + cleanSearch : '');
+  let cleanReferrer = '';
+  try {
+    if (document.referrer) {
+      const ref = new URL(document.referrer);
+      if (ref.protocol === 'http:' || ref.protocol === 'https:') cleanReferrer = ref.origin + '/';
+    }
+  } catch {}
+  tag('js', new Date());
+  tag('config', id, { cookie_prefix:'oh', cookie_domain:'none', cookie_path:'/',
+    allow_google_signals:false, allow_ad_personalization_signals:false,
+    page_location:cleanLocation, page_referrer:cleanReferrer, send_page_view:true });
+  if (!document.querySelector('script[src*="googletagmanager.com/gtag/js"]')) {
+    const js = document.createElement('script');
+    js.async = true;
+    js.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+    document.head.append(js);
+  }
+  document.addEventListener('click', e => {
+    const a = e.target.closest?.('a[href]');
+    if (!a || a.hasAttribute('data-event') || a.hasAttribute('data-outbound-retailer')) return;
+    const target = new URL(a.href, location.href);
+    const host = target.hostname, path = target.pathname;
+    const local = target.origin === location.origin;
+    let event;
+    if (['www.amazon.com','amazon.com'].includes(host)) event = 'amazon_click';
+    else if (host === 'play.google.com' && path === '/store/apps/details') event = 'play_click';
+    else if (host === 'play.google.com' && path.startsWith('/apps/testing/')) event = 'tester_join_click';
+    else if (host === 'github.com') event = 'github_click';
+    else if (local && path.startsWith('/downloads/') && /\.zip$/i.test(path)) event = 'zip_download';
+    else if (local && /\.pdf$/i.test(path)) event = 'sample_download';
+    else if (local && path.startsWith('/books/claude-skills-for-small-business') &&
+      !location.pathname.startsWith('/books/claude-skills-for-small-business')) event = 'book_cta_click';
+    if (!event) return;
+    const attr = s => /^[a-z0-9._-]{1,72}$/i.test(s || '') ? s : undefined;
+    const asin = path.match(/\/dp\/([A-Z0-9]{10})(?:\/|$)/)?.[1];
+    tag('event', event, {link_domain:host, position:attr(a.dataset.position),
+      action_type:event, placement:attr(a.dataset.position) || 'page',
+      product_type:event === 'amazon_click' ? 'book' : event === 'play_click' ? 'app' : 'resource',
+      product_id:attr(a.dataset.product || asin || (host === 'play.google.com' && target.searchParams.get('id')))});
+  }, true);
+  let box;
+  function sync() {
+    const yes = allowed();
+    if (box) box.checked = yes;
+    tag('consent', 'update', { analytics_storage: yes ? 'granted' : 'denied' });
+    if (!yes) {
+      for (const name of ['_oh', '_oh_' + id.slice(2), 'oh_ga', 'oh_ga_' + id.slice(2)]) {
+        document.cookie = name + '=; Path=/; Max-Age=0; Secure; SameSite=Lax';
+      }
+    }
+  }
+  document.addEventListener('DOMContentLoaded', () => {
+    // Mandala and Keep render their own choice UI writing the same key.
+    if (/^\/apps\/(mandala-art|keep-or-cancel)(\/|$)/.test(location.pathname)) return;
+    const label = document.createElement('label');
+    label.id = 'hub-analytics-choice';
+    label.style.cssText = 'display:block;background:white;color:#18232f;padding:14px;font:16px/1.6 system-ui;text-align:center';
+    box = document.createElement('input');
+    box.type = 'checkbox';
+    box.checked = allowed();
+    label.append(box, document.documentElement.lang.startsWith('ar')
+      ? ' أوافق على ملفات ارتباط Google Analytics لقياس الزيارات والنقرات في صفحات المنصة المشتركة. من غير موافقة، بتتحسب زيارات مجمعة مجهولة من غير ملفات ارتباط. أقدر ألغي اختياري هنا.'
+      : ' Allow Google Analytics cookies to measure visits and clicks on shared Hub pages. Without consent, only anonymous aggregate visits are counted without cookies. Uncheck here to withdraw.');
+    document.body.append(label);
+    box.onchange = () => {
+      try { localStorage.setItem(key, box.checked ? 'yes' : 'no'); }
+      catch { box.checked = false; }
+      sync();
+      dispatchEvent(new CustomEvent('oh-consent'));
+    };
+  }, { once:true });
+  addEventListener('storage', e => { if (!e.key || e.key === key) sync(); });
+  addEventListener('oh-consent', sync);
+})("G-Q0JDCHJVJL");</script></head>
+<body><main><h1>دليل ماندالا آرت</h1>
+<p>ماندالا آرت استوديو تلوين هادئ على أندرويد. اختر ماندالا، اتبع الأرقام أو لوّن بحرية، وكمّل عملك في دقائق هادئة.</p>
+<h2>١. اختر تصميم</h2><p>تصفح المعرض وابدأ بماندالا بسيطة. الخطوط العريضة بتخلي أول الصفحات سهلة.</p>
+<h2>٢. لوّن على ذوقك</h2><p>استخدم التلوين بالأرقام للإرشاد، أو بدّل للتلوين الحر وابنِ لوحة ألوانك.</p>
+<h2>٣. كمّل واحفظ</h2><p>أعمالك المكتملة بتتحفظ في الاستوديو عشان ترجعلها وتشاركها.</p>
+<h2>٤. افتح المزيد</h2><p>بعض التصميمات والمستويات وأدوات الاستوديو بتتفتح بإكمال الأعمال، أو إعلان اختياري، أو الترقية لبريميوم.</p>
+<p><a class="btn" href="https://play.google.com/store/apps/details?id=com.samotech.mandalaart">حمّل ماندالا آرت من Google Play</a></p>
+<p><a href="/apps/mandala-art/ar/">الرئيسية</a> · <a href="/apps/mandala-art/ar/privacy/">الخصوصية</a> · <a href="/apps/mandala-art/ar/support/">الدعم</a></p>
+</main></body></html>

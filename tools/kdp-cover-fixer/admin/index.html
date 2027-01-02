@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Owner Dashboard · KDP Cover Fixer</title>
+  <style>
+    :root{font:16px/1.5 system-ui,sans-serif;color:#18213d;background:#f4f6fb;color-scheme:light}
+    *{box-sizing:border-box} body{margin:0} header{background:#172044;color:#fff;padding:1.2rem max(1.2rem,calc((100% - 68rem)/2));display:flex;justify-content:space-between;align-items:center;gap:1rem} header a{color:inherit;font-weight:700;text-decoration:none}
+    main{max-width:70rem;margin:auto;padding:2rem 1rem 3rem} h1,h2,p{margin-top:0} h1{margin-bottom:.35rem} h2{font-size:1.15rem} .muted{color:#525c75}
+    .panel,.card{background:#fff;border:1px solid #dce1ed;border-radius:1rem;padding:1.2rem;margin-bottom:1rem}.login{max-width:28rem;margin:1rem auto}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(10rem,1fr));gap:.8rem}.card strong{font-size:1.8rem;display:block;color:#34349d}
+    button{font:inherit;font-weight:650;background:#4143a8;color:#fff;border:0;border-radius:.55rem;padding:.55rem .85rem;cursor:pointer} button:disabled{opacity:.6;cursor:wait} input{width:100%;font:inherit;padding:.6rem;border:1px solid #9ca8c0;border-radius:.45rem;margin:.3rem 0 1rem}
+    .columns{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.table{overflow:auto}table{border-collapse:collapse;width:100%;text-align:left;font-size:.88rem}td,th{padding:.55rem;border-bottom:1px solid #e5e8f1;white-space:nowrap}th{background:#f7f8fd}td.num,th.num{text-align:right} .error{color:#a52139} [hidden]{display:none!important}
+    @media(max-width:42rem){.columns{grid-template-columns:1fr}}
+  </style>
+  <script defer src="./dashboard.js"></script>
+</head>
+<body>
+  <header><a href="../">KDP Cover Fixer</a><button id="logout" type="button" hidden>Sign out</button></header>
+  <main>
+    <h1>Owner Dashboard</h1>
+    <p id="notice" role="status" class="muted">Checking session…</p>
+    <form id="login" class="panel login" hidden>
+      <h2>Sign in</h2>
+      <label for="password">Owner password</label>
+      <input id="password" type="password" autocomplete="current-password" required maxlength="512">
+      <button type="submit">Sign in</button>
+    </form>
+    <div id="dashboard" hidden>
+      <p><a href="../">Open Cover Fixer for a free owner export</a></p>
+      <p class="muted">Last 30 calendar days in UTC. Purchase totals include completed Live PayPal captures.</p>
+      <div class="cards">
+        <div class="card">Page views<strong id="views">0</strong></div>
+        <div class="card">Customers<strong id="customers">0</strong></div>
+        <div class="card">Purchases<strong id="orders">0</strong></div>
+        <div class="card">Gross captured<strong id="gross">$0.00</strong></div>
+      </div>
+      <div class="columns">
+        <section class="panel"><h2>Page views by day</h2><div class="table"><table><thead><tr><th>Date</th><th class="num">Views</th></tr></thead><tbody id="daily"></tbody></table></div></section>
+        <section class="panel"><h2>Page views by page</h2><div class="table"><table><thead><tr><th>Page</th><th class="num">Views</th></tr></thead><tbody id="paths"></tbody></table></div></section>
+      </div>
+      <section class="panel">
+        <h2>Recent purchases</h2>
+        <p class="muted">Up to 50 completed payments. Gross totals exclude fees and refund adjustments. Customer counts use PayPal payer identifiers or email when available.</p>
+        <div class="table"><table><thead><tr><th>Date</th><th>Customer email</th><th>Order ID</th><th>Capture ID</th><th class="num">Amount</th></tr></thead><tbody id="purchases"></tbody></table></div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

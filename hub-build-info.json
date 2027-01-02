@@ -1,0 +1,30 @@
+{
+  "generatedAt": "2027-01-02T11:43:14.072Z",
+  "totalFiles": 10915,
+  "totalSitemapUrls": 2511,
+  "sitemapCounts": {
+    "/sitemap-main.xml": 18,
+    "/samotech/sitemap.xml": 7,
+    "/apps/mandala-art/sitemap.xml": 103,
+    "/apps/keep-or-cancel/sitemap.xml": 6,
+    "/apps/pricehub/sitemap-core.xml": 21,
+    "/apps/pricehub/sitemap-hubs.xml": 98,
+    "/apps/pricehub/sitemap-products.xml": 667,
+    "/apps/pricehub/sitemap-comparisons.xml": 40,
+    "/tools/radio/sitemap.xml": 168,
+    "/tools/policyforge/sitemap.xml": 267,
+    "/tools/repo-registry/sitemap.xml": 1006,
+    "/tools/kdp-cover-fixer/sitemap.xml": 110
+  },
+  "zipBytes": 208775,
+  "shas": {
+    "portfolio": "758f34c64208073510057317e6400e9e98c750c2",
+    "portal+mandala": "44122de1333012aedebf1da9232ab081c59dce47",
+    "keep": "eb49774661b3a712945ca051d46603ba8f486ea6",
+    "pricehub": "d6f6fe257130e1901a92f5286015eae90e08d1a9",
+    "radio": "9cd1f7ccf9ad19ffdf8a6ba199b760ebccfd00a8",
+    "policyforge": "6b662a6b2e8ef87984274e9fb83b5db9cb81569e",
+    "reposource": "5b68ebe10543c8aaf1c189bd89d76d97830073cc",
+    "kdp": "38f5ee94a6d782d8e5f7678b018982c3b579d606"
+  }
+}

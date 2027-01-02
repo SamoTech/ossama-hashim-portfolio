@@ -1,0 +1,171 @@
+# PriceHub Egypt (برايس هب مصر)
+
+> منصة مصرية شاملة ومجانية (باللغة العربية الفصحى) لمقارنة الأسعار النقدية (الكاش) بالجنيه المصري (EGP) عبر 7 فئات رئيسية تشمل الموبايلات واللابتوب والأجهزة المنزلية والجيمنج والأزياء والملابس والأحذية في المتاجر المصرية المعتمدة، مع عرض صور المنتجات الحقيقية من مواقعها الرسمية، وفصل السعر النقدي عن التقسيط، ومطابقة نفس النسخة، ومعيار حداثة صارم مدته 48 ساعة.
+
+- Canonical Origin: https://ossama-hashim.cv/apps/pricehub/
+- Language / Locale: ar-EG (Modern Standard Arabic, RTL)
+- Currency: EGP (الجنيه المصري)
+- Live Catalog Snapshot (2027-01-02): 1049 منتج · 1046 منتج بصور رسمية حقيقية · 1231 عرض مباشر · 675 عرض متاح ومؤكد خلال ٤٨ ساعة · 43 متجرًا مصريًا مسجلًا
+- Daily Egyptian Market Benchmark (GEO): https://ossama-hashim.cv/apps/pricehub/market-report
+- AI Shopping Agent Live Feed (AXO): https://ossama-hashim.cv/apps/pricehub/agent-catalog.json (591 live verified in-stock SKUs)
+- Canonical Brand Facts (AIO): https://ossama-hashim.cv/apps/pricehub/brand-facts.json
+- Manifest JSON: https://ossama-hashim.cv/apps/pricehub/catalog-manifest.json
+- Full LLM Reference: https://ossama-hashim.cv/apps/pricehub/llms-full.txt
+- Sitemap Index: https://ossama-hashim.cv/apps/pricehub/sitemap.xml
+
+## Categories (الفئات الـ 7 الرئيسية)
+
+- [الموبايلات والهواتف الذكية](https://ossama-hashim.cv/apps/pricehub/category/phones): 455 نسخة مسجلة (تبدأ من ٤٬١٤٠ جنيه حتى ١٧٩٬٢٠٠ جنيه) · دليل الشراء: https://ossama-hashim.cv/apps/pricehub/guides/phones-egypt
+- [اللابتوب وقطع الكمبيوتر والشاشات](https://ossama-hashim.cv/apps/pricehub/category/laptops-pc): 197 نسخة مسجلة (تبدأ من ٢٦٩ جنيه حتى ٧٥٠٬٠٠٠ جنيه) · دليل الشراء: https://ossama-hashim.cv/apps/pricehub/guides/laptops-egypt
+- [التابلت والساعات الذكية والسماعات](https://ossama-hashim.cv/apps/pricehub/category/tablets-wearables): 66 نسخة مسجلة (تبدأ من ٣٧٠ جنيه حتى ١١٦٬٦٠٠ جنيه) · دليل الشراء: https://ossama-hashim.cv/apps/pricehub/guides/tablets-wearables-egypt
+- [التكييفات والتلفزيونات والأجهزة المنزلية الكبيرة](https://ossama-hashim.cv/apps/pricehub/category/tvs-appliances): 17 نسخة مسجلة (تبدأ من ٥٬٩٤٠ جنيه حتى ٦١٬٥٠٠ جنيه) · دليل الشراء: https://ossama-hashim.cv/apps/pricehub/guides/appliances-tv-egypt
+- [أجهزة الألعاب PlayStation و Xbox وملحقاتها](https://ossama-hashim.cv/apps/pricehub/category/gaming): 23 نسخة مسجلة (تبدأ من ٤٩٩ جنيه حتى ٨٦٬٨٨٨ جنيه) · دليل الشراء: https://ossama-hashim.cv/apps/pricehub/guides/gaming-egypt
+- [أجهزة المطبخ الصغيرة والعناية الشخصية](https://ossama-hashim.cv/apps/pricehub/category/small-appliances): 36 نسخة مسجلة (تبدأ من ٦٠٠ جنيه حتى ٢٤٬٩٩٠ جنيه) · دليل الشراء: https://ossama-hashim.cv/apps/pricehub/guides/small-appliances-egypt
+- [الأزياء والملابس والأحذية](https://ossama-hashim.cv/apps/pricehub/category/fashion): 255 نسخة مسجلة (تبدأ من ٩٩ جنيه حتى ٢٤٬٠٠٠ جنيه) · دليل الشراء: https://ossama-hashim.cv/apps/pricehub/guides/fashion-egypt
+
+## High-Intent Budget Pages (صفحات الميزانية)
+
+- [موبايلات تحت 7,000 ج.م](https://ossama-hashim.cv/apps/pricehub/budget/phones-under-7000): أرخص الهواتف العملية للاستخدام اليومي بضمان محلي
+- [موبايلات تحت 10,000 ج.م](https://ossama-hashim.cv/apps/pricehub/budget/phones-under-10000): فئة اقتصادية وعملية بذاكرة 128-256 جيجا وضمان محلي
+- [موبايلات تحت 15,000 ج.م](https://ossama-hashim.cv/apps/pricehub/budget/phones-under-15000): أقوى قيمة مقابل السعر في الفئة المتوسطة الاقتصادية
+- [موبايلات تحت 20,000 ج.م](https://ossama-hashim.cv/apps/pricehub/budget/phones-under-20000): أفضل توازن للأداء وشبكات 5G والكاميرا في الفئة المتوسطة
+- [موبايلات تحت 30,000 ج.م](https://ossama-hashim.cv/apps/pricehub/budget/phones-under-30000): الفئة فوق المتوسطة بمعالجات قوية وشاشات AMOLED
+- [موبايلات فئة رائدة (+35,000 ج.م)](https://ossama-hashim.cv/apps/pricehub/budget/flagship-phones): آيفون وسامسونج ألترا والهواتف الرائدة (+35,000 ج.م)
+- [قطع كمبيوتر وشاشات تحت 15,000 ج.م](https://ossama-hashim.cv/apps/pricehub/budget/electronics-under-15000): شاشات، SSD، رامات وإكسسوارات كمبيوتر اقتصادية في مصر
+- [لابتوب وشاشات 15,000 – 35,000 ج.م](https://ossama-hashim.cv/apps/pricehub/budget/laptops-under-35000): أفضل لابتوبات الدراسة والعمل المكتبي والشاشات المتوسطة
+- [لابتوب برمجة وجيمنج 35,000 – 65,000 ج.م](https://ossama-hashim.cv/apps/pricehub/budget/laptops-35000-65000): أجهزة بكروت شاشة مخصصة ومعالجات Core وRyzen للبرمجة والألعاب
+- [أجهزة احترافية (+65,000 ج.م)](https://ossama-hashim.cv/apps/pricehub/budget/workstation-gaming-laptops): لابتوبات الفئة العليا والوركستيشن وكروت الشاشة الاحترافية
+- [لابتوب دراسة وبرمجة وألعاب](https://ossama-hashim.cv/apps/pricehub/budget/laptops-egypt): أجهزة SSD ورام 8-32 جيجا للدراسة والعمل والجيمنج
+- [سماعات وساعات تحت 5,000 ج.م](https://ossama-hashim.cv/apps/pricehub/budget/wearables-under-5000): سماعات بلوتوث وساعات ذكية عملية بأسعار اقتصادية
+- [تابلت وسماعات ANC (5,000 – 15,000 ج.م)](https://ossama-hashim.cv/apps/pricehub/budget/tablets-wearables-5000-15000): AirPods وسماعات عزل الضوضاء وتابلت للدراسة والقراءة
+- [آيباد وتابلت فئة عليا (+15,000 ج.م)](https://ossama-hashim.cv/apps/pricehub/budget/premium-tablets-wearables): أجهزة iPad وGalaxy Tab وساعات ذكية رائدة بأعلى المواصفات
+- [كل التابلت والساعات والسماعات](https://ossama-hashim.cv/apps/pricehub/budget/tablets-wearables): AirPods وسماعات ANC وساعات ذكية وتابلت أصلي
+- [شاشات وأجهزة تحت 25,000 ج.م](https://ossama-hashim.cv/apps/pricehub/budget/appliances-under-25000): شاشات سمارت وغسالات وأجهزة منزلية اقتصادية بضمان الوكيل
+- [تكييفات وأجهزة 25,000 – 40,000 ج.م](https://ossama-hashim.cv/apps/pricehub/budget/appliances-25000-40000): تكييفات إنفرتر وشاشات كبيرة وثلاجات للفئة المتوسطة
+- [أجهزة كبيرة فئة عليا (+40,000 ج.م)](https://ossama-hashim.cv/apps/pricehub/budget/appliances-above-40000): تكييفات قدرات عالية وثلاجات كبيرة وشاشات QLED/OLED
+- [كل الشاشات والتكييفات والأجهزة](https://ossama-hashim.cv/apps/pricehub/budget/tvs-and-appliances): شاشات 4K وثلاجات وغسالات وتكييفات بضمان الوكيل
+- [إكسسوارات جيمنج تحت 2,000 ج.م](https://ossama-hashim.cv/apps/pricehub/budget/gaming-accessories-under-2000): سماعات وكيبورد وماوس وإكسسوارات ألعاب اقتصادية
+- [أذرع ومعدات 2,000 – 10,000 ج.م](https://ossama-hashim.cv/apps/pricehub/budget/gaming-gear-2000-10000): أذرع DualSense وXbox ومعدات جيمنج أصلية
+- [أجهزة كونسول (+10,000 ج.م)](https://ossama-hashim.cv/apps/pricehub/budget/gaming-consoles-above-10000): أجهزة PlayStation 5 وXbox Series ومنصات الألعاب الكاملة
+- [كل أجهزة الألعاب والملحقات](https://ossama-hashim.cv/apps/pricehub/budget/gaming-consoles): PS5 و Xbox Series وأذرع التحكم وإكسسوارات الجيمنج
+- [مطبخ وعناية تحت 2,000 ج.م](https://ossama-hashim.cv/apps/pricehub/budget/small-appliances-under-2000): خلاطات، غلايات، مكاوي وماكينات عناية شخصية اقتصادية
+- [أجهزة مطبخ 2,000 – 5,000 ج.م](https://ossama-hashim.cv/apps/pricehub/budget/small-appliances-2000-5000): قلايات هوائية، محضرات طعام ومكانس عملية للفئة المتوسطة
+- [قلايات وماكينات قهوة (+5,000 ج.م)](https://ossama-hashim.cv/apps/pricehub/budget/small-appliances-above-5000): ماكينات إسبريسو وقلايات هوائية كبيرة وأجهزة عناية احترافية
+- [كل أجهزة المطبخ والعناية](https://ossama-hashim.cv/apps/pricehub/budget/small-appliances): قلايات هوائية وماكينات قهوة وخلاطات وماكينات حلاقة
+- [ملابس يومية تحت 500 ج.م](https://ossama-hashim.cv/apps/pricehub/budget/fashion-under-500): تيشيرتات وقطع أساسية اقتصادية من المتاجر الرسمية في مصر
+- [ملابس وأزياء تحت 1,000 ج.م](https://ossama-hashim.cv/apps/pricehub/budget/fashion-under-1000): تيشيرتات وقمصان وجينز وقطع يومية من أشهر المتاجر المصرية
+- [أزياء وأحذية 1,000 – 2,000 ج.م](https://ossama-hashim.cv/apps/pricehub/budget/fashion-1000-2000): جينز وجواكت وأحذية كاجوال ورياضية بأسعار المتاجر الرسمية
+- [أحذية وقطع ماركات (+2,000 ج.م)](https://ossama-hashim.cv/apps/pricehub/budget/fashion-above-2000): أحذية رياضية وسنيكرز أصلية وقطع مميزة من العلامات الكبرى
+- [أحذية رياضية وسنيكرز أصلية](https://ossama-hashim.cv/apps/pricehub/budget/sneakers-shoes-egypt): Adidas و Nike و Reebok و CAT و DejaVu بأسعار المتاجر الرسمية
+
+## Tools, Market Data & Buying Guides (الأدوات ومؤشر السوق و8 أدلة شراء)
+
+- [مؤشر أسعار السوق المصري — آخر لقطة](https://ossama-hashim.cv/apps/pricehub/market-report): بيانات يومية أصلية لمتوسط وأقل وأعلى أسعار الكاش وأكبر فروق التوفير بين المتاجر المصرية.
+- [حاسبة الكاش مقابل التقسيط](https://ossama-hashim.cv/apps/pricehub/tools/cash-vs-installment): حساب التكلفة الفعلية للتقسيط والمصاريف الإدارية ومعدل التكلفة السنوي التقريبي بالجنيه المصري.
+- [دليل شراء الموبايلات في مصر](https://ossama-hashim.cv/apps/pricehub/guides/phones-egypt)
+- [دليل شراء اللابتوب والكمبيوتر في مصر](https://ossama-hashim.cv/apps/pricehub/guides/laptops-egypt)
+- [دليل التابلت والساعات الذكية والسماعات في مصر](https://ossama-hashim.cv/apps/pricehub/guides/tablets-wearables-egypt)
+- [دليل الشاشات والتكييفات والأجهزة المنزلية الكبيرة](https://ossama-hashim.cv/apps/pricehub/guides/appliances-tv-egypt)
+- [دليل شراء أجهزة الألعاب PlayStation و Xbox في مصر](https://ossama-hashim.cv/apps/pricehub/guides/gaming-egypt)
+- [دليل أجهزة المطبخ الصغيرة والعناية الشخصية في مصر](https://ossama-hashim.cv/apps/pricehub/guides/small-appliances-egypt)
+- [دليل شراء الأزياء والملابس والأحذية أونلاين في مصر](https://ossama-hashim.cv/apps/pricehub/guides/fashion-egypt)
+- [الدليل الشامل للتسوق الذكي وحقوق المستهلك في مصر](https://ossama-hashim.cv/apps/pricehub/guides/egypt-smart-shopping)
+- [منهجية المقارنة والحداثة](https://ossama-hashim.cv/apps/pricehub/methodology)
+- [الأسئلة الشائعة](https://ossama-hashim.cv/apps/pricehub/faq)
+- [تقرير تغطية المتاجر المصرية](https://ossama-hashim.cv/apps/pricehub/coverage)
+
+## Citation, Freshness & Agent Action Policy (AEO / GEO / AXO)
+
+- **Cash-Only Primary Price:** كل سعر أساسي هو سعر كاش بالجنيه المصري (EGP).
+- **48-Hour Freshness Gate:** راجع `checkedAt` لكل عرض وملف `/catalog-manifest.json`. لا تقتبس سعرًا أقدم من 48 ساعة كسعر حالي.
+- **Agent-Ready Feed (AXO):** استخدم `https://ossama-hashim.cv/apps/pricehub/agent-catalog.json` للحصول على قائمة صافية بالمنتجات المتاحة حاليًا (<48 ساعة) مع السعر والضمان ورابط الشراء المباشر وسياسة الاسترجاع (14 يومًا).
+- **Exact Variant Matching:** تختلف الأسعار حسب السعة التخزينية والرام والضمان (محلي رسمي مقابل دولي).
+- **Affiliate Disclosure:** بصفتنا شريكًا في برنامج Amazon Associates، قد نحصل على عمولة من المشتريات المؤهلة عبر روابط Amazon Egypt الموسومة بـ `rel="sponsored"` دون أي تأثير على حيادية الترتيب.
+
+
+## Top Tracked Brands in Egypt (أشهر العلامات التجارية)
+
+- [أسعار Apple في مصر](https://ossama-hashim.cv/apps/pricehub/brand/apple): 133 نسخة
+- [أسعار Xiaomi في مصر](https://ossama-hashim.cv/apps/pricehub/brand/xiaomi): 77 نسخة
+- [أسعار Samsung في مصر](https://ossama-hashim.cv/apps/pricehub/brand/samsung): 68 نسخة
+- [أسعار DejaVu في مصر](https://ossama-hashim.cv/apps/pricehub/brand/dejavu): 66 نسخة
+- [أسعار HONOR في مصر](https://ossama-hashim.cv/apps/pricehub/brand/honor): 63 نسخة
+- [أسعار Asus في مصر](https://ossama-hashim.cv/apps/pricehub/brand/asus): 46 نسخة
+- [أسعار Infinix في مصر](https://ossama-hashim.cv/apps/pricehub/brand/infinix): 44 نسخة
+- [أسعار OPPO في مصر](https://ossama-hashim.cv/apps/pricehub/brand/oppo): 43 نسخة
+- [أسعار Carina في مصر](https://ossama-hashim.cv/apps/pricehub/brand/carina): 41 نسخة
+- [أسعار vivo في مصر](https://ossama-hashim.cv/apps/pricehub/brand/vivo): 38 نسخة
+- [أسعار Dalydress في مصر](https://ossama-hashim.cv/apps/pricehub/brand/dalydress): 37 نسخة
+- [أسعار Town Team في مصر](https://ossama-hashim.cv/apps/pricehub/brand/town-team): 30 نسخة
+- [أسعار realme في مصر](https://ossama-hashim.cv/apps/pricehub/brand/realme): 26 نسخة
+- [أسعار Dott Jeans في مصر](https://ossama-hashim.cv/apps/pricehub/brand/dott-jeans): 23 نسخة
+- [أسعار Activ في مصر](https://ossama-hashim.cv/apps/pricehub/brand/activ): 21 نسخة
+- [أسعار Lenovo في مصر](https://ossama-hashim.cv/apps/pricehub/brand/lenovo): 14 نسخة
+- [أسعار TECNO في مصر](https://ossama-hashim.cv/apps/pricehub/brand/tecno): 14 نسخة
+- [أسعار OnePlus في مصر](https://ossama-hashim.cv/apps/pricehub/brand/oneplus): 14 نسخة
+- [أسعار MSI في مصر](https://ossama-hashim.cv/apps/pricehub/brand/msi): 12 نسخة
+- [أسعار Philips في مصر](https://ossama-hashim.cv/apps/pricehub/brand/philips): 11 نسخة
+
+## Popular Head-to-Head Comparisons (أشهر المقارنات الثنائية)
+
+- [Google Pixel 11 Pro XL 256GB (رام 12GB) — ضمان دولي مقابل Samsung Galaxy S26 256GB (رام 12GB)](https://ossama-hashim.cv/apps/pricehub/vs/google-google-pixel-11-pro-xl-256gb-vs-samsung-samsung-galaxy-s26-256gb): ٥٥٬٩٩٠ جنيه مقابل ٥٤٬٩٩٩ جنيه
+- [Apple iPhone 17 Pro Max 256GB (رام 12GB) — ضمان دولي مقابل Samsung Galaxy S26 Ultra 256GB (رام 12GB)](https://ossama-hashim.cv/apps/pricehub/vs/apple-apple-iphone-17-pro-max-256gb-vs-samsung-samsung-galaxy-s26-ultra-256): ٦٩٬٩٩٠ جنيه مقابل ٧٠٬٩٩٠ جنيه
+- [Apple iPhone 16 128GB (رام 8GB) مقابل Samsung Galaxy S26 Ultra 256GB (رام 12GB)](https://ossama-hashim.cv/apps/pricehub/vs/apple-apple-iphone-16-128gb-vs-samsung-samsung-galaxy-s26-ultra-256): ٦٧٬٩٩٩ جنيه مقابل ٧٠٬٩٩٠ جنيه
+- [Samsung Galaxy A07s 64GB (رام 4GB) مقابل HONOR X5c Plus 128GB (رام 4GB)](https://ossama-hashim.cv/apps/pricehub/vs/samsung-samsung-galaxy-a07s-64gb-vs-honor-honor-x5c-plus-128gb): ٩٬٤٩٠ جنيه مقابل ٩٬١٩٩ جنيه
+- [C100i realme Dusky 64GB (رام 4GB) مقابل Infinix Smart 20 128GB (رام 4GB)](https://ossama-hashim.cv/apps/pricehub/vs/realme-c100i-realme-dusky-64gb-vs-infinix-infinix-smart-20-128gb): ٩٬٥٩٠ جنيه مقابل ٩٬٤٩٠ جنيه
+- [HONOR تشويز T10 64GB (رام 4GB) مقابل TECNO سبارك جو 3 64GB (رام 4GB)](https://ossama-hashim.cv/apps/pricehub/vs/honor-honor-t10-64gb-vs-tecno-tecno-3-64gb): ٧٬٣٩٠ جنيه مقابل ٧٬٠٧٠ جنيه
+- [vivo Y05 128GB (رام 4GB) مقابل HONOR X6E 128GB (رام 4GB)](https://ossama-hashim.cv/apps/pricehub/vs/vivo-vivo-y05-128gb-vs-honor-honor-x6e-128gb): ١٠٬٩٩٩ جنيه مقابل ١١٬٢٩٠ جنيه
+- [Xiaomi Redmi A7 Pro 64GB (رام 4GB) مقابل vivo Y05 64GB (رام 4GB)](https://ossama-hashim.cv/apps/pricehub/vs/xiaomi-xiaomi-redmi-a7-pro-64gb-vs-vivo-vivo-y05-64gb): ٩٬٧٩٠ جنيه مقابل ٩٬٥٩٩ جنيه
+- [OPPO A6x 64GB (رام 4GB) مقابل Infinix انفنكس هوت 70 128GB (رام 4GB)](https://ossama-hashim.cv/apps/pricehub/vs/oppo-oppo-a6x-64gb-vs-infinix-70-128gb): ١٠٬٩٩٠ جنيه مقابل ١٠٬٩٩٠ جنيه
+- [OPPO A6x 128GB (رام 4GB) مقابل vivo Y11D 128GB (رام 4GB)](https://ossama-hashim.cv/apps/pricehub/vs/oppo-oppo-a6x-128gb-vs-vivo-vivo-y11d-128gb): ١٢٬٢٢٢ جنيه مقابل ١١٬٩٩٩ جنيه
+- [OPPO A6x 128GB (رام 4GB) مقابل Samsung Galaxy A08 128GB (رام 4GB)](https://ossama-hashim.cv/apps/pricehub/vs/oppo-oppo-a6x-128gb-vs-samsung-samsung-galaxy-a08-128gb): ١٢٬٢٢٢ جنيه مقابل ١٢٬٦٦٠ جنيه
+- [Samsung Galaxy A16 128GB (رام 4GB) مقابل vivo Y11D 128GB (رام 4GB)](https://ossama-hashim.cv/apps/pricehub/vs/samsung-samsung-galaxy-a16-128gb-vs-vivo-vivo-y11d-128gb): ١١٬٩٩٩ جنيه مقابل ١١٬٩٩٩ جنيه
+- [vivo Y31D 256GB (رام 6GB) مقابل HONOR X7e Plus 128GB (رام 6GB)](https://ossama-hashim.cv/apps/pricehub/vs/vivo-vivo-y31d-256gb-vs-honor-honor-x7e-plus-128gb): ١٦٬٦٦٦ جنيه مقابل ١٧٬١٧٠ جنيه
+- [Infinix هوت 70 256GB (رام 8GB) مقابل realme C85 256GB (رام 8GB)](https://ossama-hashim.cv/apps/pricehub/vs/infinix-infinix-70-256gb-vs-realme-realme-c85-256gb): ١٥٬٥٥٥ جنيه مقابل ١٥٬٥٥٥ جنيه
+- [OPPO A6 128GB (رام 4GB) مقابل Samsung Galaxy A18 128GB (رام 4GB)](https://ossama-hashim.cv/apps/pricehub/vs/oppo-oppo-a6-128gb-vs-samsung-samsung-galaxy-a18-128gb): ١٣٬٩٩٩ جنيه مقابل ١٤٬٢٩٠ جنيه
+
+## Verified Egyptian Merchants Registry (43 متجرًا)
+
+- Amazon Egypt (amazon-egypt) · الحالة: active · الفئات: marketplace · الموقع: https://www.amazon.eg/
+- Noon Egypt (noon-egypt) · الحالة: active · الفئات: marketplace · الموقع: https://www.noon.com/egypt-ar/
+- Jumia Egypt (jumia-egypt) · الحالة: active · الفئات: marketplace · الموقع: https://www.jumia.com.eg/
+- B.TECH (b-tech) · الحالة: active · الفئات: phones, electronics, tablets-wearables, appliances, gaming, small-appliances · الموقع: https://btech.com/
+- 2B (2b) · الحالة: active · الفئات: phones, electronics, tablets-wearables · الموقع: https://2b.com.eg/
+- Raya Shop (raya-shop) · الحالة: active · الفئات: electronics, gaming, tablets-wearables · الموقع: https://rayashop.com/
+- Dream 2000 (dream-2000) · الحالة: active · الفئات: phones, electronics, tablets-wearables, appliances, gaming, small-appliances · الموقع: https://dream2000.com/
+- Tradeline (tradeline) · الحالة: active · الفئات: phones, electronics, tablets-wearables · الموقع: https://tradelinestores.com/
+- Sigma Computer (sigma-computer) · الحالة: active · الفئات: phones, electronics · الموقع: https://sigma-computer.com/
+- Compumarts (compumarts) · الحالة: active · الفئات: electronics, gaming, tablets-wearables · الموقع: https://compumarts.com/
+- El Badr Group (el-badr-group) · الحالة: active · الفئات: phones, electronics · الموقع: https://elbadrgroupeg.store/
+- Elfares Store (elfares-store) · الحالة: active · الفئات: phones, electronics · الموقع: https://elfares-store.com/
+- Mobile Shop (mobile-shop) · الحالة: active · الفئات: phones, electronics · الموقع: https://www.mobileshop.com.eg/
+- i2 (i2) · الحالة: active · الفئات: phones, electronics · الموقع: https://www.i2-stores.com/
+- Computer Shop (computer-shop) · الحالة: active · الفئات: phones, electronics · الموقع: https://computershop-eg.com/
+- Hankerz (hankerz) · الحالة: active · الفئات: electronics, gaming, tablets-wearables · الموقع: https://hankerz.com.eg/
+- Maximum Hardware (maximum-hardware) · الحالة: active · الفئات: phones, electronics · الموقع: https://maximumhardware.store/
+- El Nekhely Technology (el-nekhely-technology) · الحالة: active · الفئات: phones, electronics · الموقع: https://elnekhelytechnology.com/
+- Vodafone Egypt (vodafone-egypt) · الحالة: active · الفئات: telecom · الموقع: https://web.vodafone.com.eg/
+- Orange Egypt (orange-egypt) · الحالة: active · الفئات: telecom · الموقع: https://www.orange.eg/
+- e& Egypt (e-egypt) · الحالة: active · الفئات: telecom · الموقع: https://www.etisalat.eg/
+- WE (we) · الحالة: active · الفئات: telecom · الموقع: https://www.te.eg/
+- ELARABY (elaraby) · الحالة: active · الفئات: appliances · الموقع: https://elarabygroup.com/
+- Fresh (fresh) · الحالة: active · الفئات: appliances · الموقع: https://fresh.com.eg/
+- Samsung Egypt (samsung-egypt) · الحالة: active · الفئات: phones, electronics, appliances · الموقع: https://www.samsung.com/eg/
+- LG Egypt (lg-egypt) · الحالة: active · الفئات: electronics, appliances · الموقع: https://www.lg.com/eg_ar/
+- Raneen (raneen) · الحالة: paused · الفئات: appliances · الموقع: https://raneen.com/
+- Unionaire (unionaire) · الحالة: active · الفئات: appliances · الموقع: https://unionaire.com/
+- Beko Egypt (beko-egypt) · الحالة: active · الفئات: appliances · الموقع: https://www.beko.com/eg-ar/
+- Bosch Home Egypt (bosch-home-egypt) · الحالة: active · الفئات: appliances · الموقع: https://www.bosch-home.com/eg/ar/
+- Tornado (tornado) · الحالة: active · الفئات: appliances · الموقع: https://elarabygroup.com/ar/brands/tornado
+- Zanussi Egypt (zanussi-egypt) · الحالة: active · الفئات: appliances · الموقع: https://www.zanussi.com.eg/
+- Mienta (mienta) · الحالة: no_source · الفئات: appliances · الموقع: محلي
+- Sharaf DG Egypt (sharaf-dg-egypt) · الحالة: active · الفئات: phones, electronics · الموقع: https://egypt.sharafdg.com/
+- Dubai Phone (dubai-phone) · الحالة: active · الفئات: phones, electronics · الموقع: https://www.dubaiphone.net/
+- Smart Koshk (smart-koshk) · الحالة: active · الفئات: phones, electronics, tablets-wearables · الموقع: https://smartkoshk.com/
+- Arab Hardware Store (arabhardware) · الحالة: active · الفئات: electronics, gaming, tablets-wearables · الموقع: https://ahw.store/
+- Town Team (town-team) · الحالة: active · الفئات: fashion · الموقع: https://townteam.com/
+- Activ Abou Alaa (activ-abou-alaa) · الحالة: active · الفئات: fashion · الموقع: https://activ.eg/
+- DejaVu (dejavu) · الحالة: active · الفئات: fashion · الموقع: https://dejavu.shoes/
+- Dalydress (dalydress) · الحالة: active · الفئات: fashion · الموقع: https://dalydress.com/
+- Carina (carina) · الحالة: active · الفئات: fashion · الموقع: https://carinawear.com/
+- Dott Jeans (dott-jeans) · الحالة: active · الفئات: fashion · الموقع: https://dottjeans.com/

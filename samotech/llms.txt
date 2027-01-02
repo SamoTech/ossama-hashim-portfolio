@@ -1,0 +1,24 @@
+# SamoTech
+
+> SamoTech is the Android studio of Ossama Hashim, author and developer from Cairo. Its two main apps are Mandala Art (free coloring app) and Keep or Cancel (trial and bill reminders, closed testing). This site is also the official support and Google Play compliance portal.
+
+## Main apps
+
+- [Mandala Art](https://ossama-hashim.cv/samotech/apps/mandala-art/): Color by number, Zen Mode, Maker Studio, drawing-to-video. Free on Google Play with ads and optional purchases, works offline, listing in 87 languages, interface in 11. Official site: https://ossama-hashim.cv/apps/mandala-art/ Play: https://play.google.com/store/apps/details?id=com.samotech.mandalaart
+- [Keep or Cancel](https://ossama-hashim.cv/samotech/apps/keep-or-cancel/): Reminders 7/3/1 days before trials and bills renew. No account or bank login. Closed testing, free tester code, $4.99 once. Official site: https://ossama-hashim.cv/apps/keep-or-cancel/ Testers: https://ossama-hashim.cv/apps/keep-or-cancel/testers
+
+## More apps
+
+- [Egypt Travel Guide](https://ossama-hashim.cv/samotech/apps/egypt-travel-guide/): Museum and travel guide for Egypt.
+- [Luca Download Manager](https://ossama-hashim.cv/samotech/apps/luca-download-manager/): Android download manager.
+- [SamoTech Multi Model Chat](https://ossama-hashim.cv/samotech/apps/samotech-multi-model-chat/): Multi-model AI chat app.
+
+## Books and links
+
+- [Ossama Hashim portfolio](https://ossama-hashim.cv/): Nine books and all apps.
+- [All links](https://ossama-hashim.cv/links/): Books, apps and social links.
+
+## Contact
+
+- Support email: support@ossama-hashim.cv
+- Home: https://ossama-hashim.cv/samotech/

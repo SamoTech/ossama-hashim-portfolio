@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>حاسبة الكاش مقابل التقسيط في مصر | PriceHub Egypt</title>
+  <meta name="description" content="احسب التكلفة الحقيقية للتقسيط مقابل السعر النقدي (الكاش) بالجنيه المصري مع كشف المصاريف الإدارية وفخ عروض «0% فائدة» وحساب معدل التكلفة السنوي التقريبي فورًا.">
+  <meta name="google-adsense-account" content="ca-pub-3703596518277340">
+  <link rel="canonical" href="https://ossama-hashim.cv/apps/pricehub/tools/cash-vs-installment">
+  <meta property="og:title" content="حاسبة الكاش مقابل التقسيط في مصر | PriceHub Egypt">
+  <meta property="og:description" content="أداة مجانية لحساب الفرق الحقيقي بين الكاش والتقسيط بالجنيه المصري وكشف المصاريف الإدارية ومعدل التكلفة السنوي التقريبي.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ossama-hashim.cv/apps/pricehub/tools/cash-vs-installment">
+  <meta property="og:image" content="https://ossama-hashim.cv/apps/pricehub/icons/og-pricehub.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="PriceHub Egypt">
+  <meta property="og:locale" content="ar_EG">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="حاسبة الكاش مقابل التقسيط في مصر | PriceHub Egypt">
+  <meta name="twitter:description" content="احسب إجمالي تكلفة التقسيط والفرق الفعلي بالجنيه والمصاريف الإدارية مقارنة بالدفع النقدي (الكاش) في مصر.">
+  <meta name="twitter:image" content="https://ossama-hashim.cv/apps/pricehub/icons/og-pricehub.png">
+  <link rel="icon" type="image/svg+xml" href="/apps/pricehub/favicon.svg">
+  <link rel="apple-touch-icon" href="/apps/pricehub/icons/icon-192.png">
+  <link rel="manifest" href="/apps/pricehub/manifest.json">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="alternate" type="text/plain" title="LLMs.txt" href="/apps/pricehub/llms.txt">
+  <link rel="alternate" type="text/plain" title="LLMs Full Reference" href="/apps/pricehub/llms-full.txt">
+  <link rel="stylesheet" href="/apps/pricehub/styles.css?v=20261226-2">
+  <script type="application/ld+json" id="webapp-json-ld">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "حاسبة الكاش مقابل التقسيط الحقيقية في مصر",
+    "url": "https://ossama-hashim.cv/apps/pricehub/tools/cash-vs-installment",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Web",
+    "inLanguage": "ar-EG",
+    "isAccessibleForFree": true,
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "EGP"
+    },
+    "description": "أداة مجانية للمتسوق المصري لمقارنة السعر النقدي (الكاش) مع خطط التقسيط الشهرية والمصاريف الإدارية وحساب الفرق الفعلي بالجنيه ومعدل التكلفة السنوي التقريبي.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "PriceHub Egypt",
+      "url": "https://ossama-hashim.cv/apps/pricehub/"
+    }
+  }
+  </script>
+  <script type="application/ld+json" id="faq-json-ld">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "name": "أسئلة شائعة حول حاسبة الكاش والتقسيط في مصر",
+    "url": "https://ossama-hashim.cv/apps/pricehub/tools/cash-vs-installment",
+    "inLanguage": "ar-EG",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "لماذا قد يكون التقسيط «0% فائدة» أغلى فعليًا من الدفع النقدي (الكاش) في مصر؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "تفرض كثير من خطط التقسيط المسوّقة بـ«0% فائدة» مصاريف إدارية تتراوح بين 5% و15% أو تشترط الشراء بالسعر الرسمي الأعلى بدل السعر النقدي المخفض، ما يرفع التكلفة الفعلية والزيادة السنوية بشكل ملحوظ."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ما الفرق بين الزيادة النسبية الإجمالية ومعدل التكلفة السنوي التقريبي؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "الزيادة النسبية الإجمالية تقيس الفرق الإجمالي مقارنة بالسعر النقدي، أما معدل التكلفة السنوي التقريبي (Effective Annual Cost) فيأخذ في الحسبان أنك تسدد جزءًا من أصل المبلغ كل شهر، وبالتالي تكون التكلفة السنوية الفعلية أعلى تقريبًا بنحو ضعف النسبة المسطّحة في خطة 12 شهرًا."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "كيف أحسب التكلفة الحقيقية للتقسيط عبر فاليو (ValU) أو سهولة (Souhoola) أو بي تك (B.TECH) أو البطاقات البنكية بدون فوائد؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "عند المقارنة بين عروض ValU وSouhoola وB.TECH ميني كاش أو خطط 0% فائدة عبر البطاقات الائتمانية للبنوك المصرية (مثل CIB والأهلي المصري وQNB)، أدخل السعر النقدي الأقل في السوق، ثم أضف نسبة المصاريف الإدارية المسبقة (غالبًا بين 5% و15% في عروض 0% البنكية أو رسوم الشراء في تطبيقات التمويل الاستهلاكي) وأي خصم كاش مفقود لتظهر لك التكلفة الفعلية ومعدل التكلفة السنوي الحقيقي بالجنيه المصري."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "هل تحفظ الحاسبة بياناتي على خادم خارجي؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "لا، تُجرى جميع الحسابات داخل متصفحك مباشرة، ويُحفظ آخر مثال محليًا على جهازك فقط عبر localStorage لتسهيل الرجوع إليه دون تسجيل دخول أو إرسال أي بيانات مالية."
+        }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json" id="breadcrumb-json-ld">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "الرئيسية",
+        "item": "https://ossama-hashim.cv/apps/pricehub/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "حاسبة الكاش والتقسيط",
+        "item": "https://ossama-hashim.cv/apps/pricehub/tools/cash-vs-installment"
+      }
+    ]
+  }
+  </script>
+<script>(function hubChoice(id) {
+  if (window.__ohUnifiedGa) return;
+  window.__ohUnifiedGa = 1;
+  const key = 'oh.hub.analytics.v1';
+  const allowed = () => {
+    try { return localStorage.getItem(key) === 'yes'; } catch { return false; }
+  };
+  window.dataLayer = window.dataLayer || [];
+  if (!window.gtag) window.gtag = function(){ window.dataLayer.push(arguments); };
+  const tag = window.gtag;
+  if (!window.__ohConsentDefault) {
+    window.__ohConsentDefault = 1;
+    tag('consent', 'default', {ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',functionality_storage:'granted',security_storage:'granted',wait_for_update:500});
+    tag('set', 'ads_data_redaction', true);
+    tag('set', 'url_passthrough', true);
+    if (allowed()) tag('consent', 'update', { analytics_storage: 'granted' });
+  }
+  const keepParams = ['utm_source','utm_medium','utm_campaign','utm_term','utm_content','gclid','fbclid','msclkid'];
+  const cleanParams = new URLSearchParams();
+  const rawParams = new URLSearchParams(location.search);
+  for (const p of keepParams) {
+    const v = rawParams.get(p);
+    if (v) cleanParams.set(p, v);
+  }
+  const cleanSearch = cleanParams.toString();
+  const cleanLocation = location.origin + location.pathname + (cleanSearch ? '?' + cleanSearch : '');
+  let cleanReferrer = '';
+  try {
+    if (document.referrer) {
+      const ref = new URL(document.referrer);
+      if (ref.protocol === 'http:' || ref.protocol === 'https:') cleanReferrer = ref.origin + '/';
+    }
+  } catch {}
+  tag('js', new Date());
+  tag('config', id, { cookie_prefix:'oh', cookie_domain:'none', cookie_path:'/',
+    allow_google_signals:false, allow_ad_personalization_signals:false,
+    page_location:cleanLocation, page_referrer:cleanReferrer, send_page_view:true });
+  if (!document.querySelector('script[src*="googletagmanager.com/gtag/js"]')) {
+    const js = document.createElement('script');
+    js.async = true;
+    js.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+    document.head.append(js);
+  }
+  document.addEventListener('click', e => {
+    const a = e.target.closest?.('a[href]');
+    if (!a || a.hasAttribute('data-event') || a.hasAttribute('data-outbound-retailer')) return;
+    const target = new URL(a.href, location.href);
+    const host = target.hostname, path = target.pathname;
+    const local = target.origin === location.origin;
+    let event;
+    if (['www.amazon.com','amazon.com'].includes(host)) event = 'amazon_click';
+    else if (host === 'play.google.com' && path === '/store/apps/details') event = 'play_click';
+    else if (host === 'play.google.com' && path.startsWith('/apps/testing/')) event = 'tester_join_click';
+    else if (host === 'github.com') event = 'github_click';
+    else if (local && path.startsWith('/downloads/') && /\.zip$/i.test(path)) event = 'zip_download';
+    else if (local && /\.pdf$/i.test(path)) event = 'sample_download';
+    else if (local && path.startsWith('/books/claude-skills-for-small-business') &&
+      !location.pathname.startsWith('/books/claude-skills-for-small-business')) event = 'book_cta_click';
+    if (!event) return;
+    const attr = s => /^[a-z0-9._-]{1,72}$/i.test(s || '') ? s : undefined;
+    const asin = path.match(/\/dp\/([A-Z0-9]{10})(?:\/|$)/)?.[1];
+    tag('event', event, {link_domain:host, position:attr(a.dataset.position),
+      action_type:event, placement:attr(a.dataset.position) || 'page',
+      product_type:event === 'amazon_click' ? 'book' : event === 'play_click' ? 'app' : 'resource',
+      product_id:attr(a.dataset.product || asin || (host === 'play.google.com' && target.searchParams.get('id')))});
+  }, true);
+  let box;
+  function sync() {
+    const yes = allowed();
+    if (box) box.checked = yes;
+    tag('consent', 'update', { analytics_storage: yes ? 'granted' : 'denied' });
+    if (!yes) {
+      for (const name of ['_oh', '_oh_' + id.slice(2), 'oh_ga', 'oh_ga_' + id.slice(2)]) {
+        document.cookie = name + '=; Path=/; Max-Age=0; Secure; SameSite=Lax';
+      }
+    }
+  }
+  document.addEventListener('DOMContentLoaded', () => {
+    // Mandala and Keep render their own choice UI writing the same key.
+    if (/^\/apps\/(mandala-art|keep-or-cancel)(\/|$)/.test(location.pathname)) return;
+    const label = document.createElement('label');
+    label.id = 'hub-analytics-choice';
+    label.style.cssText = 'display:block;background:white;color:#18232f;padding:14px;font:16px/1.6 system-ui;text-align:center';
+    box = document.createElement('input');
+    box.type = 'checkbox';
+    box.checked = allowed();
+    label.append(box, document.documentElement.lang.startsWith('ar')
+      ? ' أوافق على ملفات ارتباط Google Analytics لقياس الزيارات والنقرات في صفحات المنصة المشتركة. من غير موافقة، بتتحسب زيارات مجمعة مجهولة من غير ملفات ارتباط. أقدر ألغي اختياري هنا.'
+      : ' Allow Google Analytics cookies to measure visits and clicks on shared Hub pages. Without consent, only anonymous aggregate visits are counted without cookies. Uncheck here to withdraw.');
+    document.body.append(label);
+    box.onchange = () => {
+      try { localStorage.setItem(key, box.checked ? 'yes' : 'no'); }
+      catch { box.checked = false; }
+      sync();
+      dispatchEvent(new CustomEvent('oh-consent'));
+    };
+  }, { once:true });
+  addEventListener('storage', e => { if (!e.key || e.key === key) sync(); });
+  addEventListener('oh-consent', sync);
+})("G-Q0JDCHJVJL");</script></head>
+<body>
+  <a href="#main-content" class="skip-link">تخطَّ إلى المحتوى الرئيسي</a>
+
+  <header class="top-header">
+    <div class="header-container">
+      <a href="/apps/pricehub/" class="brand-wordmark" aria-label="PriceHub مصر — الصفحة الرئيسية">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>PriceHub <small class="brand-country">مصر</small></span>
+      </a>
+      <nav class="primary-nav" aria-label="التنقل الرئيسي">
+        <a href="/apps/pricehub/" class="nav-link" data-nav="home">الرئيسية</a>
+        <a href="/apps/pricehub/tools/cash-vs-installment" class="nav-link active" data-nav="calculator">حاسبة الكاش والتقسيط</a>
+        <a href="/apps/pricehub/guides/phones-egypt" class="nav-link" data-nav="guides">أدلة الشراء</a>
+        <a href="/apps/pricehub/compare" class="nav-link" data-nav="compare">المقارنة</a>
+        <a href="/apps/pricehub/watchlist" class="nav-link" data-nav="watchlist">قائمة المتابعة</a>
+        <a href="/apps/pricehub/coverage" class="nav-link" data-nav="coverage">التغطية</a>
+        <a href="/apps/pricehub/methodology" class="nav-link" data-nav="methodology">المنهجية</a>
+        <a href="/apps/pricehub/faq" class="nav-link" data-nav="faq">الأسئلة الشائعة</a>
+      </nav>
+      <div class="header-action">
+        <button type="button" id="mobile-menu-toggle-btn" class="header-icon-btn mobile-menu-btn" aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="فتح قائمة التنقل">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+        <a href="/apps/pricehub/add-store" class="btn-primary-sm">أضف متجرك</a>
+      </div>
+    </div>
+    <nav id="mobile-nav-drawer" class="mobile-nav-drawer hidden" aria-label="قائمة التنقل الكاملة">
+      <div class="mobile-nav-drawer-inner">
+        <a href="/apps/pricehub/" class="mobile-drawer-link">الرئيسية</a>
+        <a href="/apps/pricehub/tools/cash-vs-installment" class="mobile-drawer-link active">حاسبة الكاش والتقسيط</a>
+        <a href="/apps/pricehub/guides/phones-egypt" class="mobile-drawer-link">دليل شراء الموبايلات</a>
+        <a href="/apps/pricehub/guides/laptops-egypt" class="mobile-drawer-link">دليل شراء اللابتوب</a>
+        <a href="/apps/pricehub/guides/appliances-tv-egypt" class="mobile-drawer-link">دليل الشاشات والأجهزة</a>
+        <a href="/apps/pricehub/compare" class="mobile-drawer-link">المقارنة</a>
+        <a href="/apps/pricehub/watchlist" class="mobile-drawer-link">قائمة المتابعة</a>
+        <a href="/apps/pricehub/coverage" class="mobile-drawer-link">التغطية</a>
+        <a href="/apps/pricehub/methodology" class="mobile-drawer-link">المنهجية</a>
+        <a href="/apps/pricehub/faq" class="mobile-drawer-link">الأسئلة الشائعة</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content" class="main-container">
+    <div style="margin-bottom:0.85rem">
+      <a href="/apps/pricehub/" style="color:var(--accent-primary);text-decoration:none;font-weight:700;font-size:0.88rem">→ العودة إلى الكتالوج ومقارنة الأسعار</a>
+    </div>
+
+    <section class="hero-section">
+      <div class="hero-kicker">أداة مجانية محايدة للمتسوق المصري · حساب فوري بالجنيه المصري (EGP)</div>
+      <h1 class="hero-title">حاسبة الكاش مقابل التقسيط الحقيقية في مصر</h1>
+      <p class="hero-subtitle">
+        قارن بين السعر النقدي (الكاش) وبين عروض التقسيط البنكي أو شركات التمويل الاستهلاكي بعد احتساب المصاريف الإدارية والمقدم والخصم النقدي الإضافي، لتعرف الفرق الفعلي بالجنيه ومعدل التكلفة السنوي التقريبي قبل اتخاذ قرار الشراء.
+      </p>
+      <div class="calc-examples-row" aria-label="أمثلة سريعة للتجربة">
+        <button type="button" class="btn-outline calc-example-btn" data-cash="20000" data-mode="monthly" data-monthly="1667" data-months="12" data-admin="10" data-down="0" data-discount="0">مثال: 0% فائدة + 10% مصاريف إدارية</button>
+        <button type="button" class="btn-outline calc-example-btn" data-cash="35000" data-mode="monthly" data-monthly="2050" data-months="24" data-admin="5" data-down="0" data-discount="1000">مثال: تقسيط 24 شهرًا مع خصم كاش</button>
+        <button type="button" class="btn-outline calc-example-btn" data-cash="15000" data-mode="total" data-total="15000" data-months="6" data-admin="0" data-down="0" data-discount="0">مثال: تقسيط 6 شهور بلا مصاريف</button>
+      </div>
+    </section>
+
+    <div class="calc-layout-grid">
+      <section class="form-card" aria-labelledby="calc-form-heading">
+        <h2 id="calc-form-heading" style="margin-top:0;font-size:1.15rem;color:var(--accent-primary)">أدخل بيانات السعر النقدي وخطة التقسيط</h2>
+        <form id="cash-installment-form" class="calc-form-grid">
+          <div class="filter-group calc-full-col">
+            <label for="calc-cash-price" class="filter-label">السعر النقدي (كاش) بالجنيه المصري</label>
+            <input id="calc-cash-price" type="number" inputmode="decimal" min="1" step="0.01" value="20000" required class="filter-select tabular-nums">
+          </div>
+
+          <div class="filter-group calc-full-col">
+            <span class="filter-label">طريقة إدخال عرض التقسيط</span>
+            <div class="calc-mode-switch">
+              <label class="calc-radio-pill">
+                <input id="calc-mode-monthly" type="radio" name="calcMode" value="monthly" checked>
+                <span>أعرف مبلغ القسط الشهري</span>
+              </label>
+              <label class="calc-radio-pill">
+                <input id="calc-mode-total" type="radio" name="calcMode" value="total">
+                <span>أعرف إجمالي سعر التقسيط</span>
+              </label>
+            </div>
+          </div>
+
+          <div id="calc-monthly-group" class="filter-group">
+            <label for="calc-monthly-amount" class="filter-label">مبلغ القسط الشهري (ج.م)</label>
+            <input id="calc-monthly-amount" type="number" inputmode="decimal" min="1" step="0.01" value="1667" class="filter-select tabular-nums">
+          </div>
+
+          <div id="calc-total-group" class="filter-group hidden">
+            <label for="calc-total-amount" class="filter-label">إجمالي سعر التقسيط قبل المصاريف (ج.م)</label>
+            <input id="calc-total-amount" type="number" inputmode="decimal" min="1" step="0.01" value="20000" class="filter-select tabular-nums">
+          </div>
+
+          <div class="filter-group">
+            <label for="calc-months" class="filter-label">مدة التقسيط (عدد الشهور)</label>
+            <select id="calc-months" class="filter-select tabular-nums">
+              <option value="6">6 شهور</option>
+              <option value="12" selected>12 شهرًا</option>
+              <option value="18">18 شهرًا</option>
+              <option value="24">24 شهرًا</option>
+              <option value="36">36 شهرًا</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="calc-admin-fee" class="filter-label">المصاريف الإدارية (% من مبلغ التقسيط)</label>
+            <input id="calc-admin-fee" type="number" inputmode="decimal" min="0" max="100" step="0.5" value="10" class="filter-select tabular-nums">
+          </div>
+
+          <div class="filter-group">
+            <label for="calc-down-payment" class="filter-label">المقدم النقدي إن وجد (ج.م)</label>
+            <input id="calc-down-payment" type="number" inputmode="decimal" min="0" step="100" value="0" class="filter-select tabular-nums">
+          </div>
+
+          <div class="filter-group calc-full-col">
+            <label for="calc-cash-discount" class="filter-label">الخصم النقدي الإضافي عند الدفع كاش (ج.م — اختياري)</label>
+            <input id="calc-cash-discount" type="number" inputmode="decimal" min="0" step="50" value="0" class="filter-select tabular-nums">
+          </div>
+
+          <div class="filter-group calc-full-col">
+            <label for="calc-product-query" class="filter-label">اسم المنتج للتحقق من سعره النقدي الآن على أمازون مصر (اختياري)</label>
+            <input id="calc-product-query" type="text" maxlength="100" placeholder="مثال: Samsung Galaxy A55 أو لابتوب 16GB SSD" class="filter-select">
+          </div>
+
+          <div class="calc-full-col" style="display:flex;flex-wrap:wrap;gap:0.6rem;margin-top:0.25rem">
+            <button type="submit" class="btn-primary" style="flex:1">احسب التكلفة الفعلية الآن</button>
+            <button type="button" id="calc-reset-btn" class="btn-secondary">إعادة الضبط</button>
+          </div>
+        </form>
+      </section>
+
+      <section id="calc-result-box" class="form-card" aria-labelledby="calc-results-heading" aria-live="polite">
+        <h2 id="calc-results-heading" style="margin-top:0;font-size:1.15rem;color:var(--accent-primary)">النتيجة الفورية والحكم المحايد</h2>
+        <div id="calc-verdict-banner" class="calc-verdict calc-verdict-cash">جاري الحساب...</div>
+
+        <div class="calc-metrics-grid">
+          <div class="calc-metric-card">
+            <div class="calc-metric-label">إجمالي التكلفة الفعلية للتقسيط</div>
+            <div id="out-total-installment" class="calc-metric-value tabular-nums">—</div>
+          </div>
+          <div class="calc-metric-card">
+            <div class="calc-metric-label">السعر النقدي الصافي (كاش)</div>
+            <div id="out-effective-cash" class="calc-metric-value tabular-nums">—</div>
+          </div>
+          <div class="calc-metric-card">
+            <div class="calc-metric-label">الفرق الحقيقي بالجنيه</div>
+            <div id="out-diff-egp" class="calc-metric-value tabular-nums">—</div>
+          </div>
+          <div class="calc-metric-card">
+            <div class="calc-metric-label">الزيادة النسبية الإجمالية</div>
+            <div id="out-markup-pct" class="calc-metric-value tabular-nums">—</div>
+          </div>
+          <div class="calc-metric-card">
+            <div class="calc-metric-label">معدل التكلفة السنوي التقريبي (Effective Annual Cost)</div>
+            <div id="out-effective-apr" class="calc-metric-value tabular-nums">—</div>
+          </div>
+          <div class="calc-metric-card">
+            <div class="calc-metric-label">قيمة المصاريف الإدارية</div>
+            <div id="out-admin-fee" class="calc-metric-value tabular-nums">—</div>
+          </div>
+          <div class="calc-metric-card calc-full-col">
+            <div class="calc-metric-label">القسط الشهري الفعلي بعد توزيع المصاريف</div>
+            <div id="out-effective-monthly" class="calc-metric-value tabular-nums">—</div>
+          </div>
+        </div>
+
+        <p id="calc-saved-note" style="font-size:0.82rem;color:var(--text-muted);margin:0 0 0.9rem"></p>
+
+        <div style="display:flex;flex-direction:column;gap:0.55rem">
+          <a id="calc-amazon-live-btn" href="https://www.amazon.eg/s?k=%D9%85%D9%88%D8%A8%D8%A7%D9%8A%D9%84+%D9%84%D8%A7%D8%A8%D8%AA%D9%88%D8%A8+%D8%B4%D8%A7%D8%B4%D8%A9+4K&tag=samotech-21" target="_blank" rel="noopener noreferrer sponsored" data-outbound-retailer="Amazon Egypt" data-offer-type="calculator_amazon_live" data-guide-category="calculator" class="btn-amazon-live" style="width:100%">
+            ابحث عن موبايلات على أمازون مصر ↗
+          </a>
+          <a href="/apps/pricehub/" class="btn-outline" style="width:100%">قارن أسعار المنتجات في كتالوج PriceHub Egypt</a>
+        </div>
+      </section>
+    </div>
+
+    <article class="form-card guide-prose">
+      <h2 style="margin-top:0">فخ عروض «0% فائدة» والمصاريف الإدارية في السوق المصري</h2>
+      <p>
+        عند شراء هاتف ذكي أو لابتوب أو جهاز منزلي في مصر، يواجه كثير من المتسوقين عروضًا تُروّج تحت شعار «تقسيط بدون فوائد 0%». ورغم أن القسط الشهري الظاهري يساوي قسمة السعر على عدد الشهور، فإن التكلفة الحقيقية غالبًا ما تتأثر بثلاثة عوامل خفية ينبغي احتسابها قبل التوقيع:
+      </p>
+      <ul class="guide-checklist">
+        <li><strong>المصاريف الإدارية النسبية:</strong> فرض مصاريف إدارية بنسبة 10% على خطة 12 شهرًا يعني دفع 2,000 ج.م إضافية على منتج سعره 20,000 ج.م، وهو ما يعادل معدل تكلفة سنوي فعلي يقارب <strong>18.5% سنويًا</strong> لأنك تسدد جزءًا من أصل المبلغ شهريًا.</li>
+        <li><strong>فرق سعر الكاش المخفض عن السعر الرسمي للتقسيط:</strong> بعض المتاجر تقدم خصمًا نقديًا (كاش) عند الدفع الفوري، وتلغي هذا الخصم عند اختيار التقسيط. إدخال هذا الخصم في خانة «الخصم النقدي الإضافي» يكشف التكلفة الحقيقية لخيار التقسيط.</li>
+        <li><strong>الرسوم الإضافية عند الشراء:</strong> تحقق دائمًا من عدم وجود رسوم إصدار ملف، أو تأمين إجباري، أو زيادة في تكلفة الشحن عند اختيار التقسيط عبر البطاقة الائتمانية أو تطبيقات التمويل الاستهلاكي.</li>
+      </ul>
+
+      <h2>أمثلة عملية من السوق المصري (ValU · Souhoola · B.TECH · تقسيط البنوك 0%)</h2>
+      <ul class="guide-checklist">
+        <li><strong>فاليو (ValU) وسهولة (Souhoola):</strong> راجع دائمًا «رسوم الشراء» أو المصاريف الإدارية المضافة على إجمالي الفاتورة وقارن إجمالي الأقساط بسعر الكاش الأقل في السوق وليس السعر الرسمي فقط؛ فخطة «بدون فوائد» مع رسوم شراء 8%–12% على 6 أو 12 شهرًا تعادل فائدة سنوية فعلية أعلى بكثير من الظاهر.</li>
+        <li><strong>بي تك (B.TECH / ميني كاش) ومتاجر الأجهزة:</strong> تختلف أسعار الكاش أحيانًا عن سعر التقسيط المباشر لدى المتجر؛ أدخل السعر النقدي المتاح في الكتالوج في خانة «سعر الكاش» وأدخل القسط الشهري الفعلي وعدد الشهور والمقدم لمعرفة الزيادة الحقيقية بالجنيه المصري.</li>
+        <li><strong>فخ «تقسيط البنوك 0% فائدة» (CIB · الأهلي المصري · QNB · بنك مصر):</strong> كثير من حملات التقسيط البنكي بدون فوائد تفرض مصاريف إدارية مسبقة تتراوح بين 5% و15% تُخصم مرة واحدة في أول كشف حساب، ومع سداد الأصل شهريًا يصبح معدل التكلفة السنوي الفعلي (Effective Annual Cost) قريبًا من ضعف النسبة المعلنة.</li>
+      </ul>
+
+      <h2>متى يكون التقسيط خيارًا منطقيًا للمتسوق؟</h2>
+      <p>
+        يكون التقسيط خيارًا مقبولًا فقط عندما تكون التكلفة الإجمالية الفعلية مساوية للسعر النقدي المتاح في السوق (أي 0% فائدة و0% مصاريف إدارية حقيقية دون فقدان خصم كاش كبير)، ومع التأكد من أن القسط الشهري يتناسب مع ميزانيتك دون ضغط على التزاماتك الأساسية.
+      </p>
+
+      <h2>الأسئلة الشائعة حول الحاسبة</h2>
+      <h3>لماذا قد يكون التقسيط «0% فائدة» أغلى فعليًا من الدفع النقدي (الكاش) في مصر؟</h3>
+      <p>تفرض كثير من خطط التقسيط المسوّقة بـ«0% فائدة» مصاريف إدارية تتراوح بين 5% و15% أو تشترط الشراء بالسعر الرسمي الأعلى بدل السعر النقدي المخفض، ما يرفع التكلفة الفعلية والزيادة السنوية بشكل ملحوظ.</p>
+
+      <h3>ما الفرق بين الزيادة النسبية الإجمالية ومعدل التكلفة السنوي التقريبي؟</h3>
+      <p>الزيادة النسبية الإجمالية تقيس الفرق الإجمالي مقارنة بالسعر النقدي، أما معدل التكلفة السنوي التقريبي (Effective Annual Cost) فيأخذ في الحسبان أنك تسدد جزءًا من أصل المبلغ كل شهر، وبالتالي تكون التكلفة السنوية الفعلية أعلى تقريبًا بنحو ضعف النسبة المسطّحة في خطة 12 شهرًا.</p>
+
+      <h3>كيف أحسب التكلفة الحقيقية للتقسيط عبر فاليو (ValU) أو سهولة (Souhoola) أو بي تك (B.TECH) أو البطاقات البنكية بدون فوائد؟</h3>
+      <p>أدخل أقل سعر نقدي (كاش) متاح للمنتج، ثم أضف نسبة المصاريف الإدارية أو رسوم الشراء التي يفرضها التطبيق أو البنك (مثل عروض 0% البنكية ذات المصاريف المسبقة) وأي خصم كاش مفقود، لتكشف الحاسبة فورًا الفرق الحقيقي بالجنيه ومعدل التكلفة السنوي الفعلي.</p>
+
+      <h3>هل تحفظ الحاسبة بياناتي على خادم خارجي؟</h3>
+      <p>لا، تُجرى جميع الحسابات داخل متصفحك مباشرة، ويُحفظ آخر مثال محليًا على جهازك فقط عبر <code>localStorage</code> لتسهيل الرجوع إليه دون تسجيل دخول أو إرسال أي بيانات مالية.</p>
+
+      <div class="disclosure-callout" style="margin-bottom:0.85rem">
+        <strong>نصيحة لتنظيم التزاماتك الشهرية:</strong> إذا قررت الشراء بالتقسيط وتريد تجنّب نسيان مواعيد السداد أو تراكم الاشتراكات، يمكنك استخدام أداة <a href="https://ossama-hashim.cv/apps/keep-or-cancel/" style="color:var(--accent-primary);font-weight:700">Keep or Cancel — تابع مواعيد أقساطك وفواتيرك أوفلاين</a> مجانًا داخل متصفحك بدون تسجيل حساب.
+      </div>
+
+      <div class="disclosure-callout">
+        <strong>إفصاح الشراكة والشفافية:</strong> إفصاح الشراكة: بصفتنا شريكاً في برنامج Amazon Associates، قد نحصل على عمولة من المشتريات المؤهلة عبر روابط Amazon Egypt دون أي تكلفة إضافية عليك، ولا يؤثر ذلك على حيادية المقارنة أو ترتيب الأسعار. <span lang="en" dir="ltr">As an Amazon Associate I earn from qualifying purchases.</span>
+      </div>
+
+      <p>
+        <strong>أدلة مفيدة قبل الشراء:</strong>
+        <a href="/apps/pricehub/guides/phones-egypt" style="color:var(--accent-primary);font-weight:700">دليل شراء الموبايلات في مصر</a> ·
+        <a href="/apps/pricehub/guides/laptops-egypt" style="color:var(--accent-primary);font-weight:700">دليل شراء اللابتوب</a> ·
+        <a href="/apps/pricehub/guides/appliances-tv-egypt" style="color:var(--accent-primary);font-weight:700">دليل الشاشات والأجهزة المنزلية</a>
+      </p>
+    </article>
+  </main>
+
+  <nav class="mobile-bottom-nav" aria-label="التنقل السفلي السريع">
+    <a href="/apps/pricehub/" class="bottom-nav-item">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+      <span>الرئيسية</span>
+    </a>
+    <a href="/apps/pricehub/tools/cash-vs-installment" class="bottom-nav-item active">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"></rect><line x1="8" y1="6" x2="16" y2="6"></line><line x1="8" y1="12" x2="10" y2="12"></line><line x1="14" y1="12" x2="16" y2="12"></line><line x1="8" y1="16" x2="10" y2="16"></line><line x1="14" y1="16" x2="16" y2="16"></line></svg>
+      <span>الحاسبة</span>
+    </a>
+    <a href="/apps/pricehub/guides/phones-egypt" class="bottom-nav-item">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+      <span>الأدلة</span>
+    </a>
+    <a href="/apps/pricehub/compare" class="bottom-nav-item">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+      <span>المقارنة</span>
+    </a>
+    <a href="/apps/pricehub/watchlist" class="bottom-nav-item">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+      <span>المتابعة</span>
+    </a>
+  </nav>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <strong>PriceHub Egypt</strong>
+        <p class="footer-desc">يعرض PriceHub Egypt الأسعار النقدية (الكاش) بالجنيه المصري. قارن عروض الموديل والسعة والضمان نفسه، وراجع تاريخ رصد السعر وحالة التوفر وتكلفة الشحن لدى المتجر قبل الشراء.</p>
+        <p class="footer-desc footer-affiliate-disclosure">إفصاح الشراكة: بصفتنا شريكاً في برنامج Amazon Associates، قد نحصل على عمولة من المشتريات المؤهلة عبر روابط Amazon Egypt دون أي تكلفة إضافية عليك، ولا يؤثر ذلك على حيادية المقارنة أو ترتيب الأسعار. <span lang="en" dir="ltr">As an Amazon Associate I earn from qualifying purchases.</span></p>
+      </div>
+      <nav class="footer-links" aria-label="روابط تعريفية">
+        <a href="/apps/pricehub/">البحث العام والكتالوج</a>
+        <a href="/apps/pricehub/tools/cash-vs-installment">حاسبة الكاش والتقسيط</a>
+        <a href="/apps/pricehub/guides/phones-egypt">دليل الموبايلات</a>
+        <a href="/apps/pricehub/guides/laptops-egypt">دليل اللابتوب</a>
+        <a href="/apps/pricehub/guides/appliances-tv-egypt">دليل الشاشات والأجهزة</a>
+        <a href="/apps/pricehub/compare">مقارنة المنتجات</a>
+        <a href="/apps/pricehub/watchlist">قائمة المتابعة</a>
+        <a href="/apps/pricehub/coverage">تغطية المتاجر</a>
+        <a href="/apps/pricehub/methodology">طريقة المقارنة</a>
+        <a href="/apps/pricehub/faq">الأسئلة الشائعة</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script defer src="/apps/pricehub/lib/site-nav.js?v=20261226-2"></script>
+  <script type="module" src="/apps/pricehub/tools/calculator.js?v=20261226-2"></script>
+</body>
+</html>

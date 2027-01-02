@@ -1,0 +1,98 @@
+# KDP Academy
+
+> Free, independent lessons, calculators and file checks for publishing books on Amazon KDP, in English and Arabic. Rules and prices are checked against official Amazon pages, which each lesson lists. Not affiliated with Amazon. No income claims.
+
+Last reviewed: 2026-12-16. Full English lesson text: https://ossama-hashim.cv/tools/kdp-cover-fixer/llms-full.txt. Please cite the page URL, and treat the official KDP page as the final authority.
+
+## Key facts
+- KDP paperback cover width = 0.125 + trim width + spine + trim width + 0.125 inches. Height = trim height + 0.25 inches.
+- Spine width = pages × 0.002252 (white paper), × 0.0025 (cream) or × 0.002347 (premium color), in inches.
+- Royalty = list price × 60% (50% below the store threshold, $9.99 on Amazon.com) − printing cost.
+- Ready-made tables: https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/kdp-numbers/ and CSV: https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/downloads/kdp-cover-sizes.csv
+
+## Lessons
+- [Amazon KDP for beginners: from idea to published book](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/beginner-guide/): What KDP is, what it costs, what to prepare and how a first book goes from idea to the Amazon store.
+- [Create a coloring book](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/coloring/): Plan a KDP coloring book that prints cleanly: age group, line weight, margins, single-sided pages, scans at 300 DPI and rights to check.
+- [Create a puzzle book](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/puzzles/): Make a puzzle book readers can trust: set the difficulty, test every grid with a script, number the solutions and print a real page.
+- [KDP keyword and niche research](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/keywords/): Research a KDP niche with real evidence: read a results page, study reader complaints and fill the seven keyword fields correctly.
+- [KDP payments and taxes](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/payments/): Set up KDP payments and tax details, choose a bank account that works, understand the 60-day wait and match each deposit to a report.
+- [Free book marketing](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/marketing/): Promote a book without spam: fix the product page, choose one or two channels, follow a four-week plan and keep reviews honest.
+- [Book rejections and account safety](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/rejections/): Match a KDP rejection message to its cause, correct the right file, and write a short reply that support can act on.
+- [AI-assisted publishing responsibly](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/ai/): What KDP counts as AI-generated or AI-assisted, when you must disclose it, what records to keep and how to review the result.
+- [Free publishing worksheets and templates](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/templates/): Download free CSV sheets for book research and production, get the official cover template and name files so you never mix them up.
+- [Choose trim size, ink and paper](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/print-options/): Choose trim size, ink and paper for a KDP book, with page limits, US printing costs and the same book priced three ways.
+- [Write accurate title, description and keywords](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/metadata/): Write a KDP title, subtitle and description that follow the rules, with character limits and a before-and-after example.
+- [Open a KDP account step by step](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/account-setup/): Set up a KDP account without the usual problems: legal name, identity check, bank, tax profile and what to do when something is refused.
+- [Format a Kindle eBook that reads well](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/ebook-formatting/): Which file to upload for a Kindle eBook, how to prepare headings, images and the table of contents, and what to test before you publish.
+- [Price a Kindle eBook: 35% or 70%?](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/ebook-pricing/): How Kindle royalties work, the price range for each option, the delivery charge people forget, and worked examples you can repeat.
+- [KDP Select: what you gain and what you give up](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/kdp-select/): KDP Select in plain words: the 90-day exclusivity rule, Kindle+ reading, free days, countdown deals and how to leave on time.
+- [Do you need an ISBN? Free or your own](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/isbn/): When a KDP book needs an ISBN, what the free one means, why each format needs its own number, and mistakes that cannot be undone.
+- [Order a proof copy and know what to look for](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/proof-copies/): How to order a KDP proof copy, what it costs, how it differs from an author copy, and a ten-minute inspection that catches real faults.
+- [Amazon Ads for books: start small, stop early](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/amazon-ads/): How Amazon Ads work for KDP books, what you need before the first campaign, how to set a bid from your royalty, and when to stop.
+- [Cover Studio, Cover Creator or your own file?](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/cover-tools/): Compare KDP’s free cover tools with a cover made in your own design app, and see which one fits your book, language and budget.
+- [KDP numbers: cover sizes, spine widths and limits](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/kdp-numbers/): Ready-made tables for KDP paperbacks: spine width, full cover size, page limits, margins, US printing cost and royalty thresholds.
+- [Publish on KDP from Egypt: bank, tax and language](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/kdp-egypt/): How KDP works for an author in Egypt: payment in pounds by store, US tax withholding and the treaty, and what Arabic books can use.
+- [KDP cover size error: find the right width and height](https://ossama-hashim.cv/tools/kdp-cover-fixer/guides/cover-size/): Why KDP says your paperback cover is the wrong size, how the width is worked out, and how to correct it in your design app.
+- [KDP bleed error: add 0.125 inches the right way](https://ossama-hashim.cv/tools/kdp-cover-fixer/guides/insufficient-bleed/): What bleed is, how much a KDP paperback cover needs, and how to extend a background without moving your text.
+- [KDP spine text error: page count, width and safe space](https://ossama-hashim.cv/tools/kdp-cover-fixer/guides/spine-text/): When KDP allows spine text, how much room you have, and how to place it so it survives folding.
+- [KDP image below 300 DPI: what it means and how to fix it](https://ossama-hashim.cv/tools/kdp-cover-fixer/guides/low-resolution/): How print resolution is calculated, why changing the DPI number does nothing, and how to get a sharp cover.
+- [KDP barcode area: keep the back cover corner clear](https://ossama-hashim.cv/tools/kdp-cover-fixer/guides/barcode-clearance/): Where KDP places the barcode on a paperback, what it can cover, and how to lay out the back cover around it.
+- [Canva to KDP cover & bleed rejection fix guide](https://ossama-hashim.cv/tools/kdp-cover-fixer/guides/canva-kdp-cover-fix/): Fix Canva paperback cover rejections on Amazon KDP: exact custom dimensions in inches, 0.125-inch bleed, PDF Print export, and browser preflight check.
+
+## Tools
+- [KDP cover check: paperback, hardcover and Kindle](https://ossama-hashim.cv/tools/kdp-cover-fixer/cover-fix/): Check a KDP paperback, hardcover or Kindle cover in your browser. See the current size, the required size and how to correct it in your design app. Free, no upload.
+- [Royalty withholding estimator](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/tax-estimator/): Estimate what is left of your KDP royalties after tax withholding and expenses, using the rate from your own account.
+- [Printing cost estimator](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/printing-cost/): Estimate KDP paperback printing costs. Enter the fixed and per-page charges for your marketplace, ink, trim size and page count.
+- [Paperback cover dimensions calculator](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/cover-calculator/): Get the full cover width, height and spine for a KDP paperback in inches and pixels, from trim size, paper and page count.
+- [PDF interior preflight checker](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/interior-checker/): Check a book interior PDF for page size, margins, fonts, image resolution and blank pages. Free, and the file stays on your device.
+- [Book metadata checker](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/metadata-checker/): Check your KDP title, description and keywords for length, repeats and wording that is not allowed before you submit the book.
+- [KDP publishing glossary](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/glossary/): Plain definitions of the words you meet on KDP, from bleed and gutter to ASIN and BSR, and the pairs people often mix up.
+- [KDP frequently asked questions](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/faq/): Short answers about publishing on Amazon KDP: cost, Arabic books, payments, ISBN, AI, changes after publishing and rights.
+- [Paperback margin calculator](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/margin-calculator/): Find the minimum inside, outside, top and bottom margins for a KDP paperback from its page count, with or without bleed.
+- [Print image resolution calculator](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/image-resolution/): Find the real print resolution of an image from its pixels and printed size, and see whether it reaches 300 DPI.
+- [Book idea and niche evaluator](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/niche-evaluator/): Score a book idea or niche on demand, competition, difference, production and margin, using your own evidence.
+- [Competitor price analyzer](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/competitor-analyzer/): Paste prices of similar books and get the range, the mean and the median, so your price starts from evidence.
+- [Keyword organizer](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/keyword-organizer/): Clean a list of keyword phrases, remove repeats and prepare a shortlist for the seven KDP keyword fields.
+- [Break-even and sales scenarios](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/break-even/): See how many copies would cover your book’s costs and compare three sales scenarios, including one that loses money.
+- [Book description and post outlines](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/description-builder/): Turn your own facts into an outline for a book description, an A+ Content plan or a short post you can rewrite.
+- [UTM link builder](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/utm-builder/): Add tracking labels to links that point to your own site, so you can see which post or email brought each visitor.
+- [Launch and marketing planner](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/marketing-calendar/): Build a launch or marketing plan from 1 to 30 days with one small task a day and regular pauses to review results.
+- [Campaign performance calculator](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/campaign-tracker/): Work out click rate, conversion, cost per click and return on ad spend from your own numbers, and learn what each one tells you.
+- [Paperback royalty calculator](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/calculator/): Work out the royalty on one KDP paperback in eight currencies, see when the rate changes and test a price before you set it.
+- [KDP payment methods by country](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/payment-methods/): Find how KDP pays into a bank account in your country for each Amazon marketplace, across 250 countries and territories.
+
+## Arabic lessons
+- [دليل Amazon KDP للمبتدئين: من الفكرة إلى الكتاب المنشور](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/ar/beginner-guide/): ما هو KDP، وكم يكلف، وماذا تجهز، وكيف ينتقل أول كتاب من الفكرة إلى متجر أمازون.
+- [إنشاء كتاب تلوين](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/ar/coloring/): خطط لكتاب تلوين يُطبع بوضوح: الفئة العمرية وسُمك الخط والهوامش والطباعة على وجه واحد ودقة 300 DPI وحقوق الرسوم.
+- [إنشاء كتاب ألغاز](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/ar/puzzles/): اصنع كتاب ألغاز يثق به القارئ: حدد الصعوبة وافحص كل شبكة ببرنامج ورقّم الحلول واطبع صفحة حقيقية.
+- [بحث الكلمات المفتاحية والمنافسة](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/ar/keywords/): ادرس مجالك بأدلة حقيقية: اقرأ صفحة النتائج وشكاوى القراء، واملأ خانات الكلمات المفتاحية السبع بشكل صحيح.
+- [استلام أرباح KDP والضرائب](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/ar/payments/): جهّز الدفع والضرائب في KDP واختر حسابًا بنكيًا مناسبًا، وافهم مدة 60 يومًا وطابق كل إيداع بتقريره.
+- [تسويق الكتب مجانًا](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/ar/marketing/): روّج لكتابك دون إزعاج: أصلح صفحة المنتج واختر قناة أو اثنتين واتبع خطة أربعة أسابيع بتقييمات صادقة.
+- [رفض الكتب وحماية الحساب](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/ar/rejections/): اربط رسالة الرفض من KDP بسببها، وصحح الملف المناسب، واكتب ردًا قصيرًا يستطيع الدعم التصرف بناء عليه.
+- [استخدام الذكاء الاصطناعي في النشر](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/ar/ai/): ما الذي يعدّه KDP مولدًا أو بمساعدة الذكاء الاصطناعي، ومتى يجب الإفصاح، وكيف توثق عملك وتراجعه.
+- [قوالب وأوراق عمل مجانية للنشر](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/ar/templates/): حمّل جداول CSV مجانية للبحث والإنتاج، واحصل على قالب الغلاف الرسمي، وسمِّ ملفاتك دون خلط.
+- [اختيار المقاس والحبر والورق](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/ar/print-options/): اختر المقاس والحبر والورق لكتاب KDP مع حدود الصفحات وتكاليف الطباعة الأمريكية ومقارنة لثلاث طرق.
+- [كتابة عنوان ووصف وكلمات مفتاحية دقيقة](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/ar/metadata/): اكتب العنوان والعنوان الفرعي والوصف وفق قواعد KDP، مع حدود الأحرف ومثال قبل التعديل وبعده.
+- [فتح حساب KDP خطوة بخطوة](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/ar/account-setup/): افتح حساب KDP دون المشكلات المعتادة: الاسم القانوني والتحقق من الهوية والبنك والملف الضريبي، وماذا تفعل عند الرفض.
+- [تنسيق كتاب Kindle يُقرأ بسهولة](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/ar/ebook-formatting/): أي ملف ترفعه لكتاب Kindle، وكيف تجهز العناوين والصور والفهرس، وماذا تختبر قبل النشر.
+- [تسعير كتاب Kindle: 35% أم 70%؟](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/ar/ebook-pricing/): كيف يعمل عائد Kindle، ونطاق السعر لكل خيار، ورسوم التسليم التي ينساها كثيرون، مع أمثلة محسوبة.
+- [KDP Select: ماذا تكسب وماذا تتنازل عنه](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/ar/kdp-select/): شرح KDP Select ببساطة: شرط الحصرية 90 يومًا، والقراءة ضمن Kindle+، والأيام المجانية، وعروض العد التنازلي، وكيف تخرج في الوقت المناسب.
+- [هل تحتاج إلى ISBN؟ المجاني أم الخاص بك](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/ar/isbn/): متى يحتاج كتاب KDP إلى ISBN، وماذا يعني المجاني، ولماذا تحتاج كل صيغة رقمًا خاصًا، والأخطاء التي لا يمكن التراجع عنها.
+- [اطلب نسخة إثبات واعرف ماذا تفحص](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/ar/proof-copies/): كيف تطلب نسخة إثبات من KDP، وكم تكلف، والفرق بينها وبين نسخة المؤلف، وفحص مدته عشر دقائق يكشف الأخطاء الحقيقية.
+- [إعلانات أمازون للكتب: ابدأ صغيرًا وتوقف مبكرًا](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/ar/amazon-ads/): كيف تعمل إعلانات أمازون لكتب KDP، وماذا تحتاج قبل أول حملة، وكيف تحدد سعر النقرة من عائدك، ومتى تتوقف.
+- [Cover Studio أم Cover Creator أم ملفك الخاص؟](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/ar/cover-tools/): قارن أدوات الغلاف المجانية في KDP بغلاف تصممه في برنامجك، واعرف ما يناسب كتابك ولغتك وميزانيتك.
+- [أرقام KDP: مقاسات الأغلفة والكعب والحدود](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/ar/kdp-numbers/): جداول جاهزة لكتب KDP الورقية: عرض الكعب ومقاس الغلاف الكامل وحدود الصفحات والهوامش وتكلفة الطباعة وحدود العائد.
+- [النشر على KDP من مصر: البنك والضرائب واللغة](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/ar/kdp-egypt/): كيف يعمل KDP لمؤلف في مصر: الدفع بالجنيه حسب المتجر، والاستقطاع الأمريكي والاتفاقية الضريبية، وما المتاح للكتب العربية.
+- [خطأ مقاس الغلاف في KDP: العرض والارتفاع الصحيحان](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/ar/guides/cover-size/): لماذا يرفض KDP مقاس غلافك الورقي، وكيف يُحسب العرض، وكيف تصححه في برنامج التصميم.
+- [خطأ النزف في KDP: أضف 0.125 بوصة بالطريقة الصحيحة](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/ar/guides/insufficient-bleed/): ما هو النزف، وكم يحتاج غلاف KDP الورقي، وكيف تمد الخلفية دون تحريك النص.
+- [خطأ نص الكعب في KDP: الصفحات والعرض والمساحة الآمنة](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/ar/guides/spine-text/): متى يسمح KDP بنص على الكعب، وكم مساحة لديك، وكيف تضعه حتى لا يتأثر بالطي.
+- [صورة أقل من 300 DPI في KDP: المعنى وطريقة الحل](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/ar/guides/low-resolution/): كيف تُحسب دقة الطباعة، ولماذا لا يفيد تغيير رقم DPI، وكيف تحصل على غلاف واضح.
+- [مساحة الباركود في KDP: اترك زاوية الغلاف الخلفي فارغة](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/ar/guides/barcode-clearance/): أين يضع KDP الباركود على الغلاف الخلفي، وماذا قد يغطي، وكيف ترتب النص والشعار حوله.
+- [حل رفض غلاف Canva والنزف في Amazon KDP](https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/ar/guides/canva-kdp-cover-fix/): دليل عملي لحل أخطاء رفض غلاف Canva على أمازون KDP: المقاس الدقيق بالبوصة، نزف 0.125 بوصة، تصدير PDF Print، وفحص الملف داخل المتصفح مجانًا.
+
+## About
+- [About this site](https://ossama-hashim.cv/tools/kdp-cover-fixer/about/): Who runs KDP Academy, the books he publishes, how lessons are checked and how the site pays for itself.
+- [Contact](https://ossama-hashim.cv/tools/kdp-cover-fixer/contact/): Report a mistake, ask about a lesson or tool, or send a request about your personal data. English and Arabic are both fine.
+- [Privacy policy](https://ossama-hashim.cv/tools/kdp-cover-fixer/privacy/): What this site collects, what it never sees, and how cookies and ads work.
+- [Terms of use](https://ossama-hashim.cv/tools/kdp-cover-fixer/terms/): The rules for using the lessons and tools on KDP Academy, what we do not guarantee, and how you may quote the lessons.
+- [Disclaimer: no income promises](https://ossama-hashim.cv/tools/kdp-cover-fixer/disclaimer/): No income promises: what the numbers on KDP Academy mean, what they leave out, and our relationship with Amazon.

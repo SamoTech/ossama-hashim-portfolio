@@ -1,0 +1,30 @@
+{
+  "showSpotlight": true,
+  "showCategoriesGrid": true,
+  "showLatestGrid": true,
+  "spotlightTitle": "مقارنات مختارة من المتاجر المصرية",
+  "announcementBanner": "تأكد من السعة والرام والضمان ومصاريف الشحن في المتجر قبل الدفع.",
+  "featuredVariantKeys": [
+    "spec:phones:samsung-galaxy-a57-5g:256gb:new:local_official:12gb",
+    "spec:tablets-wearables:apple-airpods-pro-3:std:new:local_official",
+    "spec:phones:samsung-galaxy-s25-ultra:1tb:new:local_official:12gb",
+    "spec:tablets-wearables:apple-ipad-a16-wi-fi:128gb:new:local_official",
+    "spec:electronics:hp-victus-15-fa2787nr:512gb:new:local_official",
+    "spec:phones:apple-iphone-15:128gb:new:local_official:6gb"
+  ],
+  "socialChannels": {
+    "whatsappChannelUrl": "",
+    "telegramChannelUrl": "",
+    "facebookPageUrl": ""
+  },
+  "affiliatePrograms": {
+    "amazonEgypt": {
+      "enabled": true,
+      "domain": "amazon.eg",
+      "trackingId": "samotech-21",
+      "disclosureAr": "إفصاح الشراكة: بصفتنا شريكاً في برنامج Amazon Associates وبرامج الشراكة المعتمدة، قد نحصل على عمولة من المشتريات المؤهلة عبر الروابط الموسومة دون أي تكلفة إضافية عليك، ولا يؤثر ذلك على حيادية المقارنة أو ترتيب الأسعار.",
+      "disclosureEn": "As an Amazon Associate and approved affiliate partner, we may earn from qualifying purchases."
+    },
+    "merchantTemplates": {}
+  }
+}

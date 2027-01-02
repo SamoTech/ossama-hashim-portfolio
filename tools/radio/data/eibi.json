@@ -1,0 +1,6349 @@
+{
+ "updated": "2027-01-01T19:44:52+00:00",
+ "source": "EiBi (eibispace.de)",
+ "count": 1057,
+ "rows": [
+  {
+   "f": 2054,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | VAJ Prince Rupert Radio | E | WNA"
+  },
+  {
+   "f": 2056,
+   "s": "1000",
+   "e": "2300",
+   "n": "AUS | VMW Wiluna WA | E | AUS"
+  },
+  {
+   "f": 2063,
+   "s": "1800",
+   "e": "0600",
+   "n": "F | FUG French Navy FSK | F | Eu"
+  },
+  {
+   "f": 2069,
+   "s": "0000",
+   "e": "2400",
+   "n": "CNR | Arrecife Radio | S | NAO"
+  },
+  {
+   "f": 2118,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | VCS Halifax Radio | E,F | ENA"
+  },
+  {
+   "f": 2201,
+   "s": "0800",
+   "e": "2100",
+   "n": "AUS | VMC Charleville QL | E | AUS"
+  },
+  {
+   "f": 2206,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | VCS Halifax Radio | E,F | ENA"
+  },
+  {
+   "f": 2226,
+   "s": "1930",
+   "e": "1945",
+   "n": "G | Aberdeen Coastguard Wx | E | WEu"
+  },
+  {
+   "f": 2310,
+   "s": "0000",
+   "e": "2400",
+   "n": "AUS | Shortwave Australia | E | AUS"
+  },
+  {
+   "f": 2500,
+   "s": "0730",
+   "e": "0100",
+   "n": "CHN | BPM Xian | -TS | CHN"
+  },
+  {
+   "f": 2500,
+   "s": "0000",
+   "e": "2400",
+   "n": "HWA | WWVH Hawaii (f.ann.) | -TS | USA"
+  },
+  {
+   "f": 2500,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | WWV Colorado (m.ann.) | -TS | USA"
+  },
+  {
+   "f": 2514,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | VCF Les Escoumins QC | E,F | ENA"
+  },
+  {
+   "f": 2514,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | VCP Placentia NL | E | ENA"
+  },
+  {
+   "f": 2514,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | VCS Halifax Radio | E,F | ENA"
+  },
+  {
+   "f": 2514,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | VFF Iqaluit Radio | E | NAm"
+  },
+  {
+   "f": 2514,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | VOJ Port aux Basques NL | E,F | ENA"
+  },
+  {
+   "f": 2530,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | VCO Sydney Radio NS | E,F | ENA"
+  },
+  {
+   "f": 2538,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | VCP Placentia NL | E | ENA"
+  },
+  {
+   "f": 2538,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | VCS Halifax Radio | E,F | ENA"
+  },
+  {
+   "f": 2558,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | VFF Iqaluit Radio | E | NAm"
+  },
+  {
+   "f": 2579,
+   "s": "0000",
+   "e": "2400",
+   "n": "I | Romaradio IAR | I | SEu"
+  },
+  {
+   "f": 2582,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | VCF Les Escoumins QC | E,F | ENA"
+  },
+  {
+   "f": 2582,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | VCO Sydney Radio NS | E,F | ENA"
+  },
+  {
+   "f": 2582,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | VCP Placentia NL | E | ENA"
+  },
+  {
+   "f": 2582,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | VCS Halifax Radio | E,F | ENA"
+  },
+  {
+   "f": 2582,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | VFF Iqaluit Radio | E | NAm"
+  },
+  {
+   "f": 2582,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | VOJ Port aux Basques NL | E,F | ENA"
+  },
+  {
+   "f": 2598,
+   "s": "1937",
+   "e": "2000",
+   "n": "CAN | VOK Labrador Coastguard | E | ENA"
+  },
+  {
+   "f": 2600,
+   "s": "0000",
+   "e": "2400",
+   "n": "I | Romaradio IAR | I | SEu"
+  },
+  {
+   "f": 2624,
+   "s": "1930",
+   "e": "1945",
+   "n": "GRC | Olimpia Radio | E | SEE"
+  },
+  {
+   "f": 2624,
+   "s": "0000",
+   "e": "2400",
+   "n": "I | Romaradio IAR | I | SEu"
+  },
+  {
+   "f": 2628,
+   "s": "0000",
+   "e": "2400",
+   "n": "I | Romaradio IAR | I | SEu"
+  },
+  {
+   "f": 2632,
+   "s": "0000",
+   "e": "2400",
+   "n": "I | Romaradio IAR | I | SEu"
+  },
+  {
+   "f": 2642,
+   "s": "0000",
+   "e": "2400",
+   "n": "I | Romaradio IAR | I | SEu"
+  },
+  {
+   "f": 2656,
+   "s": "0000",
+   "e": "2400",
+   "n": "I | Romaradio IAR | I | SEu"
+  },
+  {
+   "f": 2663,
+   "s": "0000",
+   "e": "2400",
+   "n": "I | Romaradio IAR | I | SEu"
+  },
+  {
+   "f": 2680,
+   "s": "0000",
+   "e": "2400",
+   "n": "I | Romaradio IAR | I | SEu"
+  },
+  {
+   "f": 2719,
+   "s": "0000",
+   "e": "2400",
+   "n": "I | Romaradio IAR | I | SEu"
+  },
+  {
+   "f": 2730,
+   "s": "0000",
+   "e": "2400",
+   "n": "GRC | Olimpia Radio | -TY | SEE"
+  },
+  {
+   "f": 2750,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSV Tianjin Radio | M | FE"
+  },
+  {
+   "f": 2753,
+   "s": "0000",
+   "e": "2400",
+   "n": "HOL | PFC Navy Den Helder | E | Eu"
+  },
+  {
+   "f": 2789,
+   "s": "0000",
+   "e": "2400",
+   "n": "I | Romaradio IAR | I | SEu"
+  },
+  {
+   "f": 2799,
+   "s": "1930",
+   "e": "1945",
+   "n": "GRC | Olimpia Radio | E | SEE"
+  },
+  {
+   "f": 2860,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio I | E | NAO"
+  },
+  {
+   "f": 2863,
+   "s": "0000",
+   "e": "2400",
+   "n": "HKG | Hongkong Volmet x15,x45 | E | FE"
+  },
+  {
+   "f": 2863,
+   "s": "0000",
+   "e": "2400",
+   "n": "J | Tokyo Volmet x10,x40 | E | FE"
+  },
+  {
+   "f": 2869,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio J | E | NAO"
+  },
+  {
+   "f": 2869,
+   "s": "1100",
+   "e": "2300",
+   "n": "RUS | Novosibir Volmet x07,37 | R | CIS"
+  },
+  {
+   "f": 2869,
+   "s": "1400",
+   "e": "0200",
+   "n": "RUS | Samara Volmet x15,45 | R | CIS"
+  },
+  {
+   "f": 2869,
+   "s": "1500",
+   "e": "0300",
+   "n": "RUS | Syktyvkar Volmet x00,30 | R | CIS"
+  },
+  {
+   "f": 2869,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco Radio CEP | E | EOc"
+  },
+  {
+   "f": 2872,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | Gander Radio C | E | NAO"
+  },
+  {
+   "f": 2872,
+   "s": "1800",
+   "e": "0900",
+   "n": "IRL | Shannon Aeradio C | E | NAO"
+  },
+  {
+   "f": 2872,
+   "s": "0000",
+   "e": "2400",
+   "n": "ISL | Iceland Radio C | E | NAO"
+  },
+  {
+   "f": 2881,
+   "s": "0000",
+   "e": "2400",
+   "n": "ARG | Ezeiza Volmet x01 | S | SAm"
+  },
+  {
+   "f": 2881,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio I | E | NAO"
+  },
+  {
+   "f": 2887,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | New York Radio | E | Car"
+  },
+  {
+   "f": 2890,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio I | E | NAO"
+  },
+  {
+   "f": 2899,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | Gander Radio B | E | NAO"
+  },
+  {
+   "f": 2899,
+   "s": "1800",
+   "e": "0900",
+   "n": "IRL | Shannon Aeradio B | E | NAO"
+  },
+  {
+   "f": 2899,
+   "s": "0000",
+   "e": "2400",
+   "n": "ISL | Iceland Radio B | E | NAO"
+  },
+  {
+   "f": 2941,
+   "s": "0000",
+   "e": "2400",
+   "n": "KOR | Seoul Muan HFDL (ID10) | -HF | FE"
+  },
+  {
+   "f": 2941,
+   "s": "1500",
+   "e": "0300",
+   "n": "RUS | Rostov Volmet x25,55 | R | CIS"
+  },
+  {
+   "f": 2944,
+   "s": "0000",
+   "e": "2400",
+   "n": "ALS | Barrow HFDL (ID9) | -HF | NOc"
+  },
+  {
+   "f": 2944,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio J | E | NAO"
+  },
+  {
+   "f": 2962,
+   "s": "0000",
+   "e": "2400",
+   "n": "AZR | Santa Maria Radio E | E | NAO"
+  },
+  {
+   "f": 2962,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | New York Radio | E | NAO"
+  },
+  {
+   "f": 2965,
+   "s": "1305",
+   "e": "0240",
+   "n": "IND | Kolkata Volmet x05,x35 | E | SAs"
+  },
+  {
+   "f": 2965,
+   "s": "1325",
+   "e": "0300",
+   "n": "IND | Mumbai Volmet x25,x55 | E | SAs"
+  },
+  {
+   "f": 2965,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio H | E | NAO"
+  },
+  {
+   "f": 2965,
+   "s": "1210",
+   "e": "2245",
+   "n": "THA | Bangkok Volmet x10,x40 | E | SAs"
+  },
+  {
+   "f": 2971,
+   "s": "0000",
+   "e": "2400",
+   "n": "ARG | ResistenciaVolmetx20x50 | S | ARG"
+  },
+  {
+   "f": 2986,
+   "s": "0000",
+   "e": "2400",
+   "n": "BHR | Al Muharraq HFDL (ID15) | -HF | ME"
+  },
+  {
+   "f": 2992,
+   "s": "0000",
+   "e": "2400",
+   "n": "ALS | Barrow HFDL (ID9) | -HF | NOc"
+  },
+  {
+   "f": 2992,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio J | E | NAO"
+  },
+  {
+   "f": 2998,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon HFDL (ID7) | -HF | NAO"
+  },
+  {
+   "f": 2998,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco Radio CWP | E | WOc"
+  },
+  {
+   "f": 3007,
+   "s": "0000",
+   "e": "2400",
+   "n": "ALS | Barrow HFDL (ID9) | -HF | NOc"
+  },
+  {
+   "f": 3016,
+   "s": "0000",
+   "e": "2400",
+   "n": "AFS | Johannesburg HFDL (ID8) | -HF | SAf"
+  },
+  {
+   "f": 3016,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | Gander Radio A | E | NAO"
+  },
+  {
+   "f": 3016,
+   "s": "1800",
+   "e": "2200",
+   "n": "IRL | Shannon Aeradio A | E | NAO"
+  },
+  {
+   "f": 3016,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | New York Radio | E | NAO"
+  },
+  {
+   "f": 3023,
+   "s": "0000",
+   "e": "2400",
+   "n": "XUU | Search and Rescue Coord | E"
+  },
+  {
+   "f": 3044,
+   "s": "0000",
+   "e": "2400",
+   "n": "F | FUE French Navy USB/FSK | F | NAO"
+  },
+  {
+   "f": 3107,
+   "s": "0000",
+   "e": "2400",
+   "n": "F | Armor French Ny USB/FSK | F | NAO"
+  },
+  {
+   "f": 3168,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker L | -CW | RUS"
+  },
+  {
+   "f": 3265,
+   "s": "1700",
+   "e": "0600",
+   "n": "HOL | SunDance Radio | NL | Eu"
+  },
+  {
+   "f": 3325,
+   "s": "1900",
+   "e": "2000",
+   "n": "INS | Voice of Indonesia | NL | INS"
+  },
+  {
+   "f": 3363,
+   "s": "1410",
+   "e": "0600",
+   "n": "RUS | The Squeaky Wheel | RUS"
+  },
+  {
+   "f": 3363,
+   "s": "1500",
+   "e": "0500",
+   "n": "RUS | The Squeaky Wheel | RUS"
+  },
+  {
+   "f": 3363,
+   "s": "1545",
+   "e": "0500",
+   "n": "RUS | The Squeaky Wheel | RUS"
+  },
+  {
+   "f": 3363,
+   "s": "1830",
+   "e": "0430",
+   "n": "RUS | The Squeaky Wheel | RUS"
+  },
+  {
+   "f": 3407,
+   "s": "0000",
+   "e": "2400",
+   "n": "UZB | Tashkent Volmet x20,x50 | R | CAs"
+  },
+  {
+   "f": 3413,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Volmet | E | Eu"
+  },
+  {
+   "f": 3413,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco Radio CEP | E | EOc"
+  },
+  {
+   "f": 3434,
+   "s": "0000",
+   "e": "2400",
+   "n": "ARG | Córdoba Volmet x25, x45 | S | SAm"
+  },
+  {
+   "f": 3446,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio J | E | NAO"
+  },
+  {
+   "f": 3450,
+   "s": "1430",
+   "e": "0400",
+   "n": "RUS | Khanty-Mansiysk Volmet | E,R | RUS"
+  },
+  {
+   "f": 3452,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco Radio CEP | E | EOc"
+  },
+  {
+   "f": 3455,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon HFDL (ID7) | -HF | NAO"
+  },
+  {
+   "f": 3455,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | New York Radio | E | NAO"
+  },
+  {
+   "f": 3455,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco Radio CWP | E | WOc"
+  },
+  {
+   "f": 3458,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio I | E | NAO"
+  },
+  {
+   "f": 3467,
+   "s": "0000",
+   "e": "2400",
+   "n": "AUS | Brisbane Radio | E | Oc"
+  },
+  {
+   "f": 3467,
+   "s": "0000",
+   "e": "2400",
+   "n": "FJI | Nadi Radio | E | Oc"
+  },
+  {
+   "f": 3467,
+   "s": "0000",
+   "e": "2400",
+   "n": "NZL | Auckland Radio | E | Oc"
+  },
+  {
+   "f": 3467,
+   "s": "0000",
+   "e": "2400",
+   "n": "OCE | Tahiti Radio | E | Oc"
+  },
+  {
+   "f": 3467,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco Radio SP | E | Oc"
+  },
+  {
+   "f": 3470,
+   "s": "0000",
+   "e": "2400",
+   "n": "CLN | Colombo Radio | E | SAs"
+  },
+  {
+   "f": 3473,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio I | E | NAO"
+  },
+  {
+   "f": 3473,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio J | E | NAO"
+  },
+  {
+   "f": 3476,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | Gander Radio F | E | NAO"
+  },
+  {
+   "f": 3488,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio I | E | NAO"
+  },
+  {
+   "f": 3491,
+   "s": "0000",
+   "e": "2400",
+   "n": "AZR | Santa Maria Radio H | E | NAO"
+  },
+  {
+   "f": 3491,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio H | E | NAO"
+  },
+  {
+   "f": 3494,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | New York Radio | E | NAO"
+  },
+  {
+   "f": 3494,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco R. LDOC | E | Oc"
+  },
+  {
+   "f": 3497,
+   "s": "0000",
+   "e": "2400",
+   "n": "ALS | Barrow HFDL (ID9) | -HF | NOc"
+  },
+  {
+   "f": 3560,
+   "s": "1900",
+   "e": "2000",
+   "n": "KRE | Voice of Korea | S | FE"
+  },
+  {
+   "f": 3585,
+   "s": "1200",
+   "e": "2400",
+   "n": "KOR | HLL Seoul Meteo Fax | FE"
+  },
+  {
+   "f": 3593,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker D | -CW | EEu"
+  },
+  {
+   "f": 3593,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker P | -CW | RUS"
+  },
+  {
+   "f": 3593,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker S | -CW | RUS"
+  },
+  {
+   "f": 3594,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker C | -CW | RUS"
+  },
+  {
+   "f": 3594,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker A | -CW | RUS"
+  },
+  {
+   "f": 3594,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker F | -CW | FE"
+  },
+  {
+   "f": 3594,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker K | -CW | FE"
+  },
+  {
+   "f": 3594,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker M | -CW | FE"
+  },
+  {
+   "f": 3622,
+   "s": "0000",
+   "e": "2400",
+   "n": "J | JMH Japan Meteo Fax | FE"
+  },
+  {
+   "f": 3756,
+   "s": "1400",
+   "e": "0530",
+   "n": "RUS | The Pip (Kaplya) Rostov | -TS | EEu"
+  },
+  {
+   "f": 3756,
+   "s": "1600",
+   "e": "0430",
+   "n": "RUS | The Pip (Kaplya) Rostov | -TS | EEu"
+  },
+  {
+   "f": 3756,
+   "s": "1630",
+   "e": "0430",
+   "n": "RUS | The Pip (Kaplya) Rostov | -TS | EEu"
+  },
+  {
+   "f": 3756,
+   "s": "1730",
+   "e": "0300",
+   "n": "RUS | The Pip (Kaplya) Rostov | -TS | EEu"
+  },
+  {
+   "f": 3855,
+   "s": "1800",
+   "e": "1947",
+   "n": "D | DWD Pinneberg Met Fax | Eu"
+  },
+  {
+   "f": 3900,
+   "s": "0000",
+   "e": "2400",
+   "n": "ISL | Reykjavik HFDL (ID3) | -HF | NAO"
+  },
+  {
+   "f": 3909,
+   "s": "0000",
+   "e": "2400",
+   "n": "F | FUE French Navy USB/FSK | F | NAO"
+  },
+  {
+   "f": 3942,
+   "s": "0000",
+   "e": "2400",
+   "n": "F | FUO French Navy USB/FSK | F | Eu"
+  },
+  {
+   "f": 3955,
+   "s": "0700",
+   "e": "2000",
+   "n": "D | Channel 292 | D,E | Eu"
+  },
+  {
+   "f": 3965,
+   "s": "0000",
+   "e": "2400",
+   "n": "DNK | World Music Radio | E | Eu"
+  },
+  {
+   "f": 3975,
+   "s": "1500",
+   "e": "2200",
+   "n": "D | Shortwave Radio Gold | D,E | WEu"
+  },
+  {
+   "f": 3975,
+   "s": "1600",
+   "e": "0100",
+   "n": "D | Shortwave Radio Gold | D,E | WEu"
+  },
+  {
+   "f": 3975,
+   "s": "1800",
+   "e": "2000",
+   "n": "D | Shortwave Radio Gold | D,E | WEu"
+  },
+  {
+   "f": 3985,
+   "s": "0600",
+   "e": "2400",
+   "n": "HOL | Radio Delta Int. | NL | Eu"
+  },
+  {
+   "f": 3995,
+   "s": "0700",
+   "e": "2200",
+   "n": "EQA | HCJB Voice of Andes | D | CEu"
+  },
+  {
+   "f": 4005,
+   "s": "0000",
+   "e": "2400",
+   "n": "B | Rádio Casa AM | P | B"
+  },
+  {
+   "f": 4005,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | NSS US Navy | -TY | NAm"
+  },
+  {
+   "f": 4108,
+   "s": "1410",
+   "e": "0600",
+   "n": "RUS | The Squeaky Wheel | RUS"
+  },
+  {
+   "f": 4108,
+   "s": "1500",
+   "e": "0500",
+   "n": "RUS | The Squeaky Wheel | RUS"
+  },
+  {
+   "f": 4108,
+   "s": "1545",
+   "e": "0500",
+   "n": "RUS | The Squeaky Wheel | RUS"
+  },
+  {
+   "f": 4108,
+   "s": "1830",
+   "e": "0430",
+   "n": "RUS | The Squeaky Wheel | RUS"
+  },
+  {
+   "f": 4125,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | VAJ Prince Rupert Radio | E | WNA"
+  },
+  {
+   "f": 4125,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | VFF Iqaluit Radio | E | NAm"
+  },
+  {
+   "f": 4177,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | VFF Iqaluit Radio | -TY | NAm"
+  },
+  {
+   "f": 4207,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | VFF Iqaluit Radio | -TY | NAm"
+  },
+  {
+   "f": 4209,
+   "s": "0000",
+   "e": "2400",
+   "n": "TUR | TAH Turk Radio Istanbul | -CW | ME"
+  },
+  {
+   "f": 4212,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSQ Guangzhou Radio | -TY | FE"
+  },
+  {
+   "f": 4212,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSV Tianjin Radio | -TY | FE"
+  },
+  {
+   "f": 4215,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSG Shanghai Radio | -TY | FE"
+  },
+  {
+   "f": 4216,
+   "s": "0000",
+   "e": "2400",
+   "n": "TUR | TAH Turk Radio Istanbul | -CW | ME"
+  },
+  {
+   "f": 4219,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSQ Guangzhou Radio | -TY | FE"
+  },
+  {
+   "f": 4228,
+   "s": "1915",
+   "e": "2100",
+   "n": "CHL | CBV Valparaiso Met Fax | SAm"
+  },
+  {
+   "f": 4259,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSG Shanghai Radio | M | FE"
+  },
+  {
+   "f": 4317,
+   "s": "1800",
+   "e": "2105",
+   "n": "USA | NMG Fax New Orleans | Car"
+  },
+  {
+   "f": 4363,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | VFF Iqaluit Radio | E | NAm"
+  },
+  {
+   "f": 4384,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSQ Guangzhou Radio | M | FE"
+  },
+  {
+   "f": 4387,
+   "s": "0000",
+   "e": "2400",
+   "n": "TUR | TAH Turk Radio Istanbul | E | ME"
+  },
+  {
+   "f": 4399,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSV Tianjin Radio | M | FE"
+  },
+  {
+   "f": 4414,
+   "s": "0000",
+   "e": "2400",
+   "n": "TUR | TAH Turk Radio Istanbul | E | ME"
+  },
+  {
+   "f": 4417,
+   "s": "0000",
+   "e": "2400",
+   "n": "I | Romaradio IAR | I | SEu"
+  },
+  {
+   "f": 4557,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker D | -CW | EEu"
+  },
+  {
+   "f": 4557,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker P | -CW | RUS"
+  },
+  {
+   "f": 4557,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker S | -CW | RUS"
+  },
+  {
+   "f": 4558,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker C | -CW | RUS"
+  },
+  {
+   "f": 4558,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker A | -CW | RUS"
+  },
+  {
+   "f": 4558,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker F | -CW | FE"
+  },
+  {
+   "f": 4558,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker K | -CW | FE"
+  },
+  {
+   "f": 4558,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker M | -CW | FE"
+  },
+  {
+   "f": 4560,
+   "s": "0000",
+   "e": "2400",
+   "n": "TUR | TAH Turk Radio Istanbul | -TY | ME"
+  },
+  {
+   "f": 4583,
+   "s": "0000",
+   "e": "2400",
+   "n": "D | DWD 1 Pinneberg RTTY | E | Eu"
+  },
+  {
+   "f": 4603,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker D | -CW | RUS"
+  },
+  {
+   "f": 4610,
+   "s": "0600",
+   "e": "2000",
+   "n": "G | GYA Northwood Meteo Fax | WEu"
+  },
+  {
+   "f": 4625,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | The Buzzer | RUS"
+  },
+  {
+   "f": 4651,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio J | E | NAO"
+  },
+  {
+   "f": 4654,
+   "s": "0000",
+   "e": "2400",
+   "n": "ALS | Barrow HFDL (ID9) | -HF | NOc"
+  },
+  {
+   "f": 4660,
+   "s": "0000",
+   "e": "2400",
+   "n": "BOL | Santa Cruz HFDL (ID13) | -HF | SAm"
+  },
+  {
+   "f": 4666,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio J | E | NAO"
+  },
+  {
+   "f": 4666,
+   "s": "0000",
+   "e": "2400",
+   "n": "J | Tokyo Radio | E | FE"
+  },
+  {
+   "f": 4666,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco Radio CWP | E | WOc"
+  },
+  {
+   "f": 4675,
+   "s": "0000",
+   "e": "2400",
+   "n": "ARG | ResistenciaVolmetx20x50 | S | ARG"
+  },
+  {
+   "f": 4675,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | Gander Radio | E | NAO"
+  },
+  {
+   "f": 4675,
+   "s": "0000",
+   "e": "2400",
+   "n": "ISL | Iceland Radio | E | NAO"
+  },
+  {
+   "f": 4681,
+   "s": "0000",
+   "e": "2400",
+   "n": "AFS | Johannesburg HFDL (ID8) | -HF | SAf"
+  },
+  {
+   "f": 4684,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio J | E | NAO"
+  },
+  {
+   "f": 4687,
+   "s": "0000",
+   "e": "2400",
+   "n": "ALS | Barrow HFDL (ID9) | -HF | NOc"
+  },
+  {
+   "f": 4724,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | US Air Force Messages | E | NAm"
+  },
+  {
+   "f": 4755,
+   "s": "1900",
+   "e": "2000",
+   "n": "INS | Voice of Indonesia | NL | INS"
+  },
+  {
+   "f": 4835,
+   "s": "0000",
+   "e": "2400",
+   "n": "AUS | Shortwave Australia | E | AUS"
+  },
+  {
+   "f": 4880,
+   "s": "0000",
+   "e": "2400",
+   "n": "HOL | Radio Europa | NL | WEu"
+  },
+  {
+   "f": 4985,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | NSS US Navy | -TY | NAm"
+  },
+  {
+   "f": 4996,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | RWM Moscow | -TS | RUS"
+  },
+  {
+   "f": 5000,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | BPM Xian | -TS | CHN"
+  },
+  {
+   "f": 5000,
+   "s": "0000",
+   "e": "2400",
+   "n": "HWA | WWVH Hawaii (f.ann.) | -TS | USA"
+  },
+  {
+   "f": 5000,
+   "s": "0000",
+   "e": "2400",
+   "n": "KOR | HLA Taedok | -TS | KOR"
+  },
+  {
+   "f": 5000,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | WWV Colorado (m.ann.) | -TS | USA"
+  },
+  {
+   "f": 5006,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | RJD59 Russian Navy | -TY | EEu"
+  },
+  {
+   "f": 5020,
+   "s": "1900",
+   "e": "2200",
+   "n": "SLM | Solomon Islands B.C. | E | SLM"
+  },
+  {
+   "f": 5035,
+   "s": "1000",
+   "e": "2345",
+   "n": "B | R.Educacao Rural, Coari | P | B"
+  },
+  {
+   "f": 5040,
+   "s": "1900",
+   "e": "2000",
+   "n": "VUT | Radio Vanuatu | BSL | VUT"
+  },
+  {
+   "f": 5045,
+   "s": "0400",
+   "e": "2400",
+   "n": "AUS | Bay Islands Radio | E | AUS"
+  },
+  {
+   "f": 5055,
+   "s": "0000",
+   "e": "2400",
+   "n": "AUS | 4DX Radio | E | AUS"
+  },
+  {
+   "f": 5100,
+   "s": "1915",
+   "e": "2045",
+   "n": "AUS | VMC Charleville Met Fax | Oc"
+  },
+  {
+   "f": 5153,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker D | -CW | EEu"
+  },
+  {
+   "f": 5153,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker P | -CW | RUS"
+  },
+  {
+   "f": 5153,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker S | -CW | RUS"
+  },
+  {
+   "f": 5154,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker C | -CW | RUS"
+  },
+  {
+   "f": 5154,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker A | -CW | RUS"
+  },
+  {
+   "f": 5154,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker F | -CW | FE"
+  },
+  {
+   "f": 5154,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker K | -CW | FE"
+  },
+  {
+   "f": 5154,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker M | -CW | FE"
+  },
+  {
+   "f": 5156,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker L | -CW | RUS"
+  },
+  {
+   "f": 5170,
+   "s": "0000",
+   "e": "2400",
+   "n": "TWN | Central Weather Bureau | M | FE"
+  },
+  {
+   "f": 5340,
+   "s": "0000",
+   "e": "2400",
+   "n": "PTR | NAU US Navy | -TY | NAm"
+  },
+  {
+   "f": 5450,
+   "s": "0000",
+   "e": "2400",
+   "n": "G | RAF Volmet Military 1 | E | Eu"
+  },
+  {
+   "f": 5451,
+   "s": "0000",
+   "e": "2400",
+   "n": "GUM | Agana Guam HFDL (ID16) | -HF | WOc"
+  },
+  {
+   "f": 5460,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio J | E | NAO"
+  },
+  {
+   "f": 5475,
+   "s": "0000",
+   "e": "2400",
+   "n": "ARG | Córdoba Volmet x25, x45 | S | SAm"
+  },
+  {
+   "f": 5481,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio J | E | NAO"
+  },
+  {
+   "f": 5484,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio I | E | NAO"
+  },
+  {
+   "f": 5499,
+   "s": "0000",
+   "e": "2400",
+   "n": "MDG | Antanan.Volmet x25,x50 | E | EAf"
+  },
+  {
+   "f": 5502,
+   "s": "0000",
+   "e": "2400",
+   "n": "KOR | Seoul Muan HFDL (ID10) | -HF | FE"
+  },
+  {
+   "f": 5505,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Volmet | E | Eu"
+  },
+  {
+   "f": 5508,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco HFDL(ID1) | -HF | WNA"
+  },
+  {
+   "f": 5514,
+   "s": "0000",
+   "e": "2400",
+   "n": "HWA | Moloka'i HFDL (ID2) | -HF | Oc"
+  },
+  {
+   "f": 5517,
+   "s": "0000",
+   "e": "2400",
+   "n": "SOM | Mogadishu Radio | E | EAf"
+  },
+  {
+   "f": 5520,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | New York Radio | E | Car"
+  },
+  {
+   "f": 5525,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | BAF Beijing Meteo Fax | FE"
+  },
+  {
+   "f": 5529,
+   "s": "0000",
+   "e": "2400",
+   "n": "AFS | Johannesburg HFDL (ID8) | -HF | SAf"
+  },
+  {
+   "f": 5529,
+   "s": "0000",
+   "e": "2400",
+   "n": "ALS | Barrow HFDL (ID9) | -HF | NOc"
+  },
+  {
+   "f": 5538,
+   "s": "0000",
+   "e": "2400",
+   "n": "ALS | Barrow HFDL (ID9) | -HF | NOc"
+  },
+  {
+   "f": 5544,
+   "s": "0000",
+   "e": "2400",
+   "n": "ALS | Barrow HFDL (ID9) | -HF | NOc"
+  },
+  {
+   "f": 5544,
+   "s": "0000",
+   "e": "2400",
+   "n": "BHR | Al Muharraq HFDL (ID15) | -HF | ME"
+  },
+  {
+   "f": 5547,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon HFDL (ID7) | -HF | NAO"
+  },
+  {
+   "f": 5547,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco Radio CEP | E | EOc"
+  },
+  {
+   "f": 5550,
+   "s": "0000",
+   "e": "2400",
+   "n": "TRD | Piarco Radio CAR-B | E | Car"
+  },
+  {
+   "f": 5550,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | New York Radio | E | Car"
+  },
+  {
+   "f": 5559,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio J | E | NAO"
+  },
+  {
+   "f": 5565,
+   "s": "0000",
+   "e": "2400",
+   "n": "SEN | Dakar Radio | E | WAf"
+  },
+  {
+   "f": 5568,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio I | E | NAO"
+  },
+  {
+   "f": 5574,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco Radio CEP | E | EOc"
+  },
+  {
+   "f": 5577,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio J | E | NAO"
+  },
+  {
+   "f": 5583,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio H | E | NAO"
+  },
+  {
+   "f": 5583,
+   "s": "0000",
+   "e": "2400",
+   "n": "NZL | Auckland HFDL (ID5) | -HF | SOc"
+  },
+  {
+   "f": 5589,
+   "s": "0000",
+   "e": "2400",
+   "n": "PNR | Albrook HFDL (ID11) | -HF | CAm"
+  },
+  {
+   "f": 5598,
+   "s": "0000",
+   "e": "2400",
+   "n": "AZR | Santa Maria Radio A | E | NAO"
+  },
+  {
+   "f": 5598,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | Gander Radio A | E | NAO"
+  },
+  {
+   "f": 5598,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio A | E | NAO"
+  },
+  {
+   "f": 5598,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | New York Radio | E | NAO"
+  },
+  {
+   "f": 5601,
+   "s": "0000",
+   "e": "2400",
+   "n": "ARG | Ezeiza Volmet x01 | S | SAm"
+  },
+  {
+   "f": 5616,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | Gander Radio B | E | NAO"
+  },
+  {
+   "f": 5616,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio B | E | NAO"
+  },
+  {
+   "f": 5616,
+   "s": "0000",
+   "e": "2400",
+   "n": "ISL | Iceland Radio B | E | NAO"
+  },
+  {
+   "f": 5620,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker G | -CW | FE"
+  },
+  {
+   "f": 5620,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker W | -CW | EEu"
+  },
+  {
+   "f": 5628,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco Radio NP | E | NOc"
+  },
+  {
+   "f": 5643,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco Radio CWP | E | WOc"
+  },
+  {
+   "f": 5643,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco Radio SP | E | Oc"
+  },
+  {
+   "f": 5649,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | Gander Radio C | E | NAO"
+  },
+  {
+   "f": 5649,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio C | E | NAO"
+  },
+  {
+   "f": 5649,
+   "s": "0000",
+   "e": "2400",
+   "n": "ISL | Iceland Radio C | E | NAO"
+  },
+  {
+   "f": 5652,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | Riverhead HFDL (ID4) | -HF | ENA"
+  },
+  {
+   "f": 5652,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco Radio CWP | E | WOc"
+  },
+  {
+   "f": 5655,
+   "s": "0000",
+   "e": "2400",
+   "n": "THA | Hat Yai HFDL (ID6) | -HF | SEA"
+  },
+  {
+   "f": 5680,
+   "s": "0000",
+   "e": "2400",
+   "n": "XUU | Search and Rescue Coord | E"
+  },
+  {
+   "f": 5702,
+   "s": "0000",
+   "e": "2400",
+   "n": "F | FUO French Navy USB/FSK | F | Eu"
+  },
+  {
+   "f": 5714,
+   "s": "0000",
+   "e": "2400",
+   "n": "F | FUE French Navy USB/FSK | F | NAO"
+  },
+  {
+   "f": 5716,
+   "s": "0000",
+   "e": "2400",
+   "n": "PTR | NAU US Navy | -TY | NAm"
+  },
+  {
+   "f": 5720,
+   "s": "0000",
+   "e": "2400",
+   "n": "ISL | Reykjavik HFDL (ID3) | -HF | NAO"
+  },
+  {
+   "f": 5755,
+   "s": "1915",
+   "e": "2045",
+   "n": "AUS | VMW Wiluna Met Fax | Oc"
+  },
+  {
+   "f": 5803,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | VFF Iqaluit Radio | E | NAm"
+  },
+  {
+   "f": 5830,
+   "s": "1300",
+   "e": "0500",
+   "n": "USA | Radio Farda | FS | IRN"
+  },
+  {
+   "f": 5835,
+   "s": "0000",
+   "e": "2400",
+   "n": "UKR | Radio Europa | -MX | Eu"
+  },
+  {
+   "f": 5857,
+   "s": "0000",
+   "e": "2400",
+   "n": "KOR | HLL Seoul Meteo | K,E | FE"
+  },
+  {
+   "f": 5860,
+   "s": "1200",
+   "e": "0600",
+   "n": "USA | Radio Farda | FS | IRN"
+  },
+  {
+   "f": 5880,
+   "s": "1500",
+   "e": "0400",
+   "n": "CLA | Iran International TV | FS | IRN"
+  },
+  {
+   "f": 5890,
+   "s": "1500",
+   "e": "0400",
+   "n": "CLA | Iran International TV | FS | IRN"
+  },
+  {
+   "f": 5895,
+   "s": "0559",
+   "e": "2305",
+   "n": "NOR | Radio Northern Star | NO | NEu"
+  },
+  {
+   "f": 5900,
+   "s": "0000",
+   "e": "2400",
+   "n": "B | Rádio Casa AM | P | B"
+  },
+  {
+   "f": 5900,
+   "s": "1930",
+   "e": "2000",
+   "n": "CAN | Bible Voice | A | ME"
+  },
+  {
+   "f": 5910,
+   "s": "0000",
+   "e": "2400",
+   "n": "CLM | Alcaravan Radio | E | SAm"
+  },
+  {
+   "f": 5920,
+   "s": "0700",
+   "e": "2200",
+   "n": "EQA | HCJB Voice of Andes | D | CEu"
+  },
+  {
+   "f": 5925,
+   "s": "1700",
+   "e": "2100",
+   "n": "USA | Radio Farda | FS | IRN"
+  },
+  {
+   "f": 5930,
+   "s": "0000",
+   "e": "2400",
+   "n": "DNK | World Music Radio | E | Eu"
+  },
+  {
+   "f": 5940,
+   "s": "0000",
+   "e": "2400",
+   "n": "B | Rádio Voz Missionária | P | B"
+  },
+  {
+   "f": 5940,
+   "s": "0000",
+   "e": "2400",
+   "n": "HOL | Radio Piepzender | NL | Eu"
+  },
+  {
+   "f": 5955,
+   "s": "1930",
+   "e": "2000",
+   "n": "ROU | Radio Romania Int. | ARO | SEE"
+  },
+  {
+   "f": 5980,
+   "s": "0000",
+   "e": "2400",
+   "n": "PRU | RRI Cusco | S | PRU"
+  },
+  {
+   "f": 5980,
+   "s": "1700",
+   "e": "2200",
+   "n": "TUR | Voice of Turkey | TU | Eu"
+  },
+  {
+   "f": 5985,
+   "s": "1900",
+   "e": "2000",
+   "n": "CHN | China Radio Int. | P | SAf"
+  },
+  {
+   "f": 5985,
+   "s": "1900",
+   "e": "2000",
+   "n": "CHN | Unknown station | -MX | CHN"
+  },
+  {
+   "f": 5995,
+   "s": "1800",
+   "e": "0001",
+   "n": "MLI | Radio Mali | BM | WAf"
+  },
+  {
+   "f": 6010,
+   "s": "0000",
+   "e": "2400",
+   "n": "B | Rádio Inconfidência | P | B"
+  },
+  {
+   "f": 6010,
+   "s": "1930",
+   "e": "2030",
+   "n": "HOL | Radio Zamaneh | FS | IRN"
+  },
+  {
+   "f": 6015,
+   "s": "1400",
+   "e": "2400",
+   "n": "KOR | KBS Hanminjok | K | FE"
+  },
+  {
+   "f": 6015,
+   "s": "0350",
+   "e": "2400",
+   "n": "KRE | Noise Jammer | KRE"
+  },
+  {
+   "f": 6020,
+   "s": "1900",
+   "e": "2000",
+   "n": "CHN | China Radio Int. | AL | SEE"
+  },
+  {
+   "f": 6030,
+   "s": "0253",
+   "e": "2015",
+   "n": "ETH | Radio Oromiya | OO | EAf"
+  },
+  {
+   "f": 6050,
+   "s": "1700",
+   "e": "2232",
+   "n": "LBR | ELWA Radio | E | WAf"
+  },
+  {
+   "f": 6050,
+   "s": "1930",
+   "e": "2030",
+   "n": "TUR | Voice of Turkey | E | WEu"
+  },
+  {
+   "f": 6055,
+   "s": "1800",
+   "e": "2000",
+   "n": "CHN | China Radio Int. | F | WAf"
+  },
+  {
+   "f": 6060,
+   "s": "1500",
+   "e": "2100",
+   "n": "HOL | Radio Casanova | NL | Eu"
+  },
+  {
+   "f": 6070,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | CFRX Toronto, CFRB 1010 | E | NAm"
+  },
+  {
+   "f": 6070,
+   "s": "0000",
+   "e": "2400",
+   "n": "D | Channel 292 | D,E | Eu"
+  },
+  {
+   "f": 6090,
+   "s": "1930",
+   "e": "2000",
+   "n": "CHN | China Radio Int. | RO | EEu"
+  },
+  {
+   "f": 6090,
+   "s": "0252",
+   "e": "2100",
+   "n": "ETH | Amhara State Radio | AH | EAf"
+  },
+  {
+   "f": 6095,
+   "s": "0000",
+   "e": "2400",
+   "n": "FIN | Radio Ambience | FI | NEu"
+  },
+  {
+   "f": 6100,
+   "s": "1900",
+   "e": "2000",
+   "n": "CHN | China Radio Int. | R | EEu"
+  },
+  {
+   "f": 6110,
+   "s": "1900",
+   "e": "2000",
+   "n": "CHN | China Radio Int. | R | CAs"
+  },
+  {
+   "f": 6110,
+   "s": "0310",
+   "e": "2101",
+   "n": "ETH | Fana Broadcasting Corp. | AH | EAf"
+  },
+  {
+   "f": 6110,
+   "s": "1900",
+   "e": "2000",
+   "n": "ROU | Radio Romania DIGITAL | D | WEu"
+  },
+  {
+   "f": 6120,
+   "s": "1830",
+   "e": "2200",
+   "n": "TUR | Voice of Turkey | TU | ME"
+  },
+  {
+   "f": 6130,
+   "s": "0000",
+   "e": "2400",
+   "n": "HOL | Radio Europa | NL | WEu"
+  },
+  {
+   "f": 6140,
+   "s": "1500",
+   "e": "2200",
+   "n": "BEL | Radio Onda | F | Eu"
+  },
+  {
+   "f": 6140,
+   "s": "1900",
+   "e": "2100",
+   "n": "CTI | Radio Augusta Int. | E | WEu"
+  },
+  {
+   "f": 6145,
+   "s": "1900",
+   "e": "2100",
+   "n": "CLA | Radio Payam | FS | IRN"
+  },
+  {
+   "f": 6150,
+   "s": "0000",
+   "e": "2400",
+   "n": "B | Rádio Saturno | P | B"
+  },
+  {
+   "f": 6160,
+   "s": "1800",
+   "e": "2000",
+   "n": "CHN | China Radio Int. | D | WEu"
+  },
+  {
+   "f": 6160,
+   "s": "1500",
+   "e": "2200",
+   "n": "D | Shortwave Radio Gold | D,E | WEu"
+  },
+  {
+   "f": 6160,
+   "s": "1800",
+   "e": "2100",
+   "n": "ROU | Radio Romania Int. | RO | SEu"
+  },
+  {
+   "f": 6160,
+   "s": "1600",
+   "e": "2400",
+   "n": "USA | WBCQ The Planet | E | NAm"
+  },
+  {
+   "f": 6170,
+   "s": "1900",
+   "e": "2000",
+   "n": "KRE | Voice of Korea | D | Eu"
+  },
+  {
+   "f": 6170,
+   "s": "1700",
+   "e": "0300",
+   "n": "USA | Radio Farda | FS | IRN"
+  },
+  {
+   "f": 6180,
+   "s": "1900",
+   "e": "2000",
+   "n": "ROU | Radio Romania Int. | D | WEu"
+  },
+  {
+   "f": 6185,
+   "s": "0000",
+   "e": "2400",
+   "n": "HOL | Radio Piepzender | NL | Eu"
+  },
+  {
+   "f": 6190,
+   "s": "1700",
+   "e": "2100",
+   "n": "HOL | Radio Delta Int. | NL | Eu"
+  },
+  {
+   "f": 6195,
+   "s": "1900",
+   "e": "2000",
+   "n": "NOR | R.Northern Europe Int. | E | Eu"
+  },
+  {
+   "f": 6200,
+   "s": "0000",
+   "e": "2400",
+   "n": "HOL | Radio Piepzender | NL | Eu"
+  },
+  {
+   "f": 6215,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | VFF Iqaluit Radio | E | NAm"
+  },
+  {
+   "f": 6218,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | VFF Iqaluit Radio | E | NAm"
+  },
+  {
+   "f": 6230,
+   "s": "1000",
+   "e": "2300",
+   "n": "AUS | VMW Wiluna WA | E | AUS"
+  },
+  {
+   "f": 6230,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | CNR1 Jammer/Firedrake | M | CHN"
+  },
+  {
+   "f": 6230,
+   "s": "1700",
+   "e": "2000",
+   "n": "TWN | Sound of Hope | M | FE"
+  },
+  {
+   "f": 6268,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | VFF Iqaluit Radio | -TY | NAm"
+  },
+  {
+   "f": 6280,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | CNR1 Jammer/Firedrake | M | CHN"
+  },
+  {
+   "f": 6280,
+   "s": "1700",
+   "e": "2000",
+   "n": "TWN | Sound of Hope | M | FE"
+  },
+  {
+   "f": 6312,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | VFF Iqaluit Radio | -TY | NAm"
+  },
+  {
+   "f": 6315,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSV Tianjin Radio | -TY | FE"
+  },
+  {
+   "f": 6316,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSV Tianjin Radio | -TY | FE"
+  },
+  {
+   "f": 6321,
+   "s": "0000",
+   "e": "2400",
+   "n": "GRC | SVO Olimpia Radio | -CW | SEu"
+  },
+  {
+   "f": 6326,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSG Shanghai Radio | -TY | FE"
+  },
+  {
+   "f": 6340,
+   "s": "1720",
+   "e": "2251",
+   "n": "USA | NMF Fax Boston MA | ENA"
+  },
+  {
+   "f": 6370,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | CNR1 Jammer/Firedrake | M | CHN"
+  },
+  {
+   "f": 6370,
+   "s": "1700",
+   "e": "2000",
+   "n": "TWN | Sound of Hope | M | FE"
+  },
+  {
+   "f": 6484,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSV Tianjin Radio | -TY | FE"
+  },
+  {
+   "f": 6487,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | NSS US Navy | -TY | NAm"
+  },
+  {
+   "f": 6496,
+   "s": "1000",
+   "e": "2200",
+   "n": "CAN | CFH Halifax Radio | -TY | NAm"
+  },
+  {
+   "f": 6501,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | VFF Iqaluit Radio | E | NAm"
+  },
+  {
+   "f": 6507,
+   "s": "0800",
+   "e": "2100",
+   "n": "AUS | VMC Charleville QL | E | AUS"
+  },
+  {
+   "f": 6507,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | VFF Iqaluit Radio | E | NAm"
+  },
+  {
+   "f": 6510,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSQ Guangzhou Radio | M | FE"
+  },
+  {
+   "f": 6510,
+   "s": "0000",
+   "e": "2400",
+   "n": "TUR | TAH Turk Radio Istanbul | E | ME"
+  },
+  {
+   "f": 6516,
+   "s": "0000",
+   "e": "2400",
+   "n": "I | Romaradio IAR | I | SEu"
+  },
+  {
+   "f": 6529,
+   "s": "0000",
+   "e": "2400",
+   "n": "CNR | Canarias HFDL (ID17) | -HF | WAf"
+  },
+  {
+   "f": 6532,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon HFDL (ID7) | -HF | NAO"
+  },
+  {
+   "f": 6532,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco Radio CWP | E | WOc"
+  },
+  {
+   "f": 6535,
+   "s": "0000",
+   "e": "2400",
+   "n": "AZR | Santa Maria Radio | E | NAO"
+  },
+  {
+   "f": 6535,
+   "s": "0000",
+   "e": "2400",
+   "n": "NZL | Auckland HFDL (ID5) | -HF | SOc"
+  },
+  {
+   "f": 6535,
+   "s": "0000",
+   "e": "2400",
+   "n": "SEN | Dakar Radio | E | WAf"
+  },
+  {
+   "f": 6535,
+   "s": "0000",
+   "e": "2400",
+   "n": "THA | Hat Yai HFDL (ID6) | -HF | SEA"
+  },
+  {
+   "f": 6547,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio J | E | NAO"
+  },
+  {
+   "f": 6550,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio I | E | NAO"
+  },
+  {
+   "f": 6556,
+   "s": "0000",
+   "e": "2400",
+   "n": "IND | Kolkata Radio | E | SAs"
+  },
+  {
+   "f": 6556,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio H | E | NAO"
+  },
+  {
+   "f": 6559,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco HFDL(ID1) | -HF | WNA"
+  },
+  {
+   "f": 6565,
+   "s": "0000",
+   "e": "2400",
+   "n": "HWA | Moloka'i HFDL (ID2) | -HF | Oc"
+  },
+  {
+   "f": 6577,
+   "s": "0000",
+   "e": "2400",
+   "n": "TRD | Piarco Radio CAR-B | E | Car"
+  },
+  {
+   "f": 6577,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | New York Radio | E | Car"
+  },
+  {
+   "f": 6586,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | New York Radio | E | Car"
+  },
+  {
+   "f": 6589,
+   "s": "0000",
+   "e": "2400",
+   "n": "PNR | Albrook HFDL (ID11) | -HF | CAm"
+  },
+  {
+   "f": 6595,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio I | E | NAO"
+  },
+  {
+   "f": 6617,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Rostov Volmet x25,55 | R | CIS"
+  },
+  {
+   "f": 6617,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | StPeterbg Volmet x05,35 | R | CIS"
+  },
+  {
+   "f": 6619,
+   "s": "0000",
+   "e": "2400",
+   "n": "KOR | Seoul Muan HFDL (ID10) | -HF | FE"
+  },
+  {
+   "f": 6622,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | Gander Radio F | E | NAO"
+  },
+  {
+   "f": 6628,
+   "s": "0000",
+   "e": "2400",
+   "n": "AZR | Santa Maria Radio E | E | NAO"
+  },
+  {
+   "f": 6628,
+   "s": "0000",
+   "e": "2400",
+   "n": "BOL | Santa Cruz HFDL (ID13) | -HF | SAm"
+  },
+  {
+   "f": 6628,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | New York Radio | E | NAO"
+  },
+  {
+   "f": 6640,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | New York Radio | E | NAO"
+  },
+  {
+   "f": 6640,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco R. LDOC | E | Oc"
+  },
+  {
+   "f": 6646,
+   "s": "0000",
+   "e": "2400",
+   "n": "ALS | Barrow HFDL (ID9) | -HF | NOc"
+  },
+  {
+   "f": 6646,
+   "s": "0000",
+   "e": "2400",
+   "n": "BHR | Al Muharraq HFDL (ID15) | -HF | ME"
+  },
+  {
+   "f": 6652,
+   "s": "0000",
+   "e": "2400",
+   "n": "GUM | Agana Guam HFDL (ID16) | -HF | WOc"
+  },
+  {
+   "f": 6655,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco Radio NP | E | NOc"
+  },
+  {
+   "f": 6661,
+   "s": "0000",
+   "e": "2400",
+   "n": "IND | Mumbai Radio | E | SAs"
+  },
+  {
+   "f": 6661,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | Riverhead HFDL (ID4) | -HF | ENA"
+  },
+  {
+   "f": 6667,
+   "s": "0000",
+   "e": "2400",
+   "n": "AZR | Santa Maria Radio H | E | NAO"
+  },
+  {
+   "f": 6667,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio H | E | NAO"
+  },
+  {
+   "f": 6673,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco Radio CEP | E | EOc"
+  },
+  {
+   "f": 6676,
+   "s": "0000",
+   "e": "2400",
+   "n": "AUS | Australia Volmet x00,30 | E | Oc"
+  },
+  {
+   "f": 6676,
+   "s": "0000",
+   "e": "2400",
+   "n": "IND | Mumbai Volmet x25,x55 | E | SAs"
+  },
+  {
+   "f": 6676,
+   "s": "0000",
+   "e": "2400",
+   "n": "PAK | Karachi Volmet x15,x45 | E | SAs"
+  },
+  {
+   "f": 6676,
+   "s": "1250",
+   "e": "2225",
+   "n": "SNG | SingaporeVolmet x20,x50 | E | SAs"
+  },
+  {
+   "f": 6676,
+   "s": "0000",
+   "e": "2400",
+   "n": "THA | Bangkok Volmet x10,x40 | E | SAs"
+  },
+  {
+   "f": 6679,
+   "s": "0000",
+   "e": "2400",
+   "n": "HKG | Hongkong Volmet x15,x45 | E | FE"
+  },
+  {
+   "f": 6679,
+   "s": "0000",
+   "e": "2400",
+   "n": "J | Tokyo Volmet x10,x40 | E | FE"
+  },
+  {
+   "f": 6679,
+   "s": "0000",
+   "e": "2400",
+   "n": "NZL | Auckland Volmet x20,x50 | E | FE"
+  },
+  {
+   "f": 6693,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Novosibir Volmet x07,37 | R | CIS"
+  },
+  {
+   "f": 6693,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Samara Volmet x15,45 | R | CIS"
+  },
+  {
+   "f": 6712,
+   "s": "0000",
+   "e": "2400",
+   "n": "ISL | Reykjavik HFDL (ID3) | -HF | NAO"
+  },
+  {
+   "f": 6730,
+   "s": "1700",
+   "e": "2000",
+   "n": "TWN | Sound of Hope | M | FE"
+  },
+  {
+   "f": 6765,
+   "s": "1800",
+   "e": "2000",
+   "n": "THA | Bangkok Meterolog.Radio | E,T | SEA"
+  },
+  {
+   "f": 6831,
+   "s": "0000",
+   "e": "2400",
+   "n": "PTR | NAU US Navy | -TY | NAm"
+  },
+  {
+   "f": 6850,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | CNR1 Jammer/Firedrake | M | FE"
+  },
+  {
+   "f": 6850,
+   "s": "1700",
+   "e": "2000",
+   "n": "TWN | Sound of Hope | M | FE"
+  },
+  {
+   "f": 6865,
+   "s": "1700",
+   "e": "2000",
+   "n": "TWN | Sound of Hope | M | FE"
+  },
+  {
+   "f": 6900,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | CNR1 Jammer/Firedrake | M | FE"
+  },
+  {
+   "f": 6900,
+   "s": "1700",
+   "e": "2000",
+   "n": "TWN | Sound of Hope | M | FE"
+  },
+  {
+   "f": 6911,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Stalingrad clock | -TS | EEu"
+  },
+  {
+   "f": 6938,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | WO2XPY HF Trading | NAm"
+  },
+  {
+   "f": 6970,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | FGKT Music and Numbers | R | EEu"
+  },
+  {
+   "f": 6970,
+   "s": "1700",
+   "e": "2000",
+   "n": "TWN | Sound of Hope | M | FE"
+  },
+  {
+   "f": 7038,
+   "s": "0000",
+   "e": "2400",
+   "n": "CZE | OK0EU Beacon D | -CW | Eu"
+  },
+  {
+   "f": 7038,
+   "s": "0000",
+   "e": "2400",
+   "n": "CZE | OK0EU Beacon M | -CW | Eu"
+  },
+  {
+   "f": 7038,
+   "s": "0000",
+   "e": "2400",
+   "n": "CZE | OK0EU Beacon U | -CW | Eu"
+  },
+  {
+   "f": 7038,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker D | -CW | EEu"
+  },
+  {
+   "f": 7038,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker P | -CW | RUS"
+  },
+  {
+   "f": 7038,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker S | -CW | RUS"
+  },
+  {
+   "f": 7039,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker C | -CW | RUS"
+  },
+  {
+   "f": 7039,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker A | -CW | RUS"
+  },
+  {
+   "f": 7039,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker F | -CW | FE"
+  },
+  {
+   "f": 7039,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker K | -CW | FE"
+  },
+  {
+   "f": 7039,
+   "s": "0000",
+   "e": "2400",
+   "n": "CZE | OK0EPB Pendulum | -TS | Eu"
+  },
+  {
+   "f": 7039,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker M | -CW | FE"
+  },
+  {
+   "f": 7205,
+   "s": "1900",
+   "e": "2000",
+   "n": "CHN | China Radio Int. | P | SAf"
+  },
+  {
+   "f": 7205,
+   "s": "1900",
+   "e": "2000",
+   "n": "CHN | Unknown station | -MX | CHN"
+  },
+  {
+   "f": 7205,
+   "s": "1900",
+   "e": "2100",
+   "n": "ROU | Radio Romania Int. | RO | SEu"
+  },
+  {
+   "f": 7210,
+   "s": "1900",
+   "e": "2000",
+   "n": "KRE | Voice of Korea | E | SAf"
+  },
+  {
+   "f": 7210,
+   "s": "1700",
+   "e": "2000",
+   "n": "TWN | Sound of Hope | M | FE"
+  },
+  {
+   "f": 7215,
+   "s": "1900",
+   "e": "2000",
+   "n": "CHN | China Radio Int. | CA | Eu"
+  },
+  {
+   "f": 7215,
+   "s": "0000",
+   "e": "2400",
+   "n": "HOL | SunDance Radio | NL | Eu"
+  },
+  {
+   "f": 7225,
+   "s": "0000",
+   "e": "2400",
+   "n": "HOL | SunDance Radio | NL | Eu"
+  },
+  {
+   "f": 7245,
+   "s": "1900",
+   "e": "2000",
+   "n": "CHN | China Radio Int. | R | EEu"
+  },
+  {
+   "f": 7255,
+   "s": "1900",
+   "e": "2000",
+   "n": "CHN | China Radio Int. | TU | ME"
+  },
+  {
+   "f": 7265,
+   "s": "1930",
+   "e": "2030",
+   "n": "CHN | China Radio Int. | EO | Eu"
+  },
+  {
+   "f": 7265,
+   "s": "0000",
+   "e": "2400",
+   "n": "HOL | Radio Europa | NL | Eu"
+  },
+  {
+   "f": 7275,
+   "s": "1900",
+   "e": "2000",
+   "n": "I | IRRS Milano | E | Eu"
+  },
+  {
+   "f": 7280,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | CNR1 Jammer/Firedrake | M | CHN"
+  },
+  {
+   "f": 7280,
+   "s": "1700",
+   "e": "2000",
+   "n": "TWN | Sound of Hope | M | FE"
+  },
+  {
+   "f": 7290,
+   "s": "1900",
+   "e": "2000",
+   "n": "I | IRRS Milano | E | Eu"
+  },
+  {
+   "f": 7295,
+   "s": "1900",
+   "e": "2000",
+   "n": "CHN | China Radio Int. | E | ME"
+  },
+  {
+   "f": 7305,
+   "s": "1800",
+   "e": "2000",
+   "n": "CHN | China Radio Int. | D | WEu"
+  },
+  {
+   "f": 7310,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | CNR1 Jammer/Firedrake | M | CHN"
+  },
+  {
+   "f": 7310,
+   "s": "1700",
+   "e": "2000",
+   "n": "TWN | Sound of Hope | M | FE"
+  },
+  {
+   "f": 7335,
+   "s": "1900",
+   "e": "2000",
+   "n": "CHN | China Radio Int. | P | SEu"
+  },
+  {
+   "f": 7350,
+   "s": "1830",
+   "e": "2030",
+   "n": "CHN | China Radio Int. | F | WAf"
+  },
+  {
+   "f": 7355,
+   "s": "0000",
+   "e": "2400",
+   "n": "HOL | SunDance Radio | NL | Eu"
+  },
+  {
+   "f": 7360,
+   "s": "1800",
+   "e": "2000",
+   "n": "CHN | China Radio Int. | F | SEu"
+  },
+  {
+   "f": 7375,
+   "s": "1900",
+   "e": "2000",
+   "n": "USA | Adventist World Radio | K | FE"
+  },
+  {
+   "f": 7385,
+   "s": "1900",
+   "e": "2000",
+   "n": "CHN | China Radio Int. | AL | SEE"
+  },
+  {
+   "f": 7400,
+   "s": "0000",
+   "e": "2400",
+   "n": "FIN | Roll FM | FI | NEu"
+  },
+  {
+   "f": 7400,
+   "s": "0000",
+   "e": "2400",
+   "n": "HOL | Radio Europa | NL | Eu"
+  },
+  {
+   "f": 7400,
+   "s": "0000",
+   "e": "2400",
+   "n": "HOL | Radio Piepzender | NL | Eu"
+  },
+  {
+   "f": 7405,
+   "s": "0000",
+   "e": "2400",
+   "n": "HOL | Radio Piepzender | NL | Eu"
+  },
+  {
+   "f": 7415,
+   "s": "1930",
+   "e": "2000",
+   "n": "CHN | China Radio Int. | CZ | Eu"
+  },
+  {
+   "f": 7415,
+   "s": "0000",
+   "e": "2400",
+   "n": "HOL | SunDance Radio | NL | Eu"
+  },
+  {
+   "f": 7433,
+   "s": "1200",
+   "e": "2400",
+   "n": "KOR | HLL Seoul Meteo Fax | FE"
+  },
+  {
+   "f": 7435,
+   "s": "1930",
+   "e": "2000",
+   "n": "CHN | China Radio Int. | RO | EEu"
+  },
+  {
+   "f": 7445,
+   "s": "0000",
+   "e": "2400",
+   "n": "HOL | SunDance Radio | NL | Eu"
+  },
+  {
+   "f": 7455,
+   "s": "0000",
+   "e": "2400",
+   "n": "PTR | NAU US Navy | -TY | NAm"
+  },
+  {
+   "f": 7460,
+   "s": "1700",
+   "e": "2000",
+   "n": "TWN | Sound of Hope | M | FE"
+  },
+  {
+   "f": 7460,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | Radio Farda | FS | IRN"
+  },
+  {
+   "f": 7490,
+   "s": "1700",
+   "e": "0500",
+   "n": "USA | WBCQ The Planet | E | NAm"
+  },
+  {
+   "f": 7500,
+   "s": "1500",
+   "e": "2300",
+   "n": "USA | Voice of America | K | FE"
+  },
+  {
+   "f": 7508,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker D | -CW | EEu"
+  },
+  {
+   "f": 7508,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker P | -CW | RUS"
+  },
+  {
+   "f": 7508,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker S | -CW | RUS"
+  },
+  {
+   "f": 7509,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker C | -CW | RUS"
+  },
+  {
+   "f": 7509,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker A | -CW | RUS"
+  },
+  {
+   "f": 7510,
+   "s": "1900",
+   "e": "2000",
+   "n": "USA | Trans World Radio | K | FE"
+  },
+  {
+   "f": 7535,
+   "s": "1915",
+   "e": "2045",
+   "n": "AUS | VMW Wiluna Met Fax | Oc"
+  },
+  {
+   "f": 7540,
+   "s": "1930",
+   "e": "2000",
+   "n": "CLA | Voice of Martyrs | K | KRE"
+  },
+  {
+   "f": 7540,
+   "s": "1900",
+   "e": "2000",
+   "n": "USA | Trans World Radio | K | FE"
+  },
+  {
+   "f": 7565,
+   "s": "1530",
+   "e": "0300",
+   "n": "USA | Voice of America | FS | IRN"
+  },
+  {
+   "f": 7570,
+   "s": "1900",
+   "e": "2000",
+   "n": "KRE | Voice of Korea | S | Eu"
+  },
+  {
+   "f": 7600,
+   "s": "0200",
+   "e": "0100",
+   "n": "CHN | CNR1 Jammer/Firedrake | M | FE"
+  },
+  {
+   "f": 7600,
+   "s": "1700",
+   "e": "2000",
+   "n": "TWN | Sound of Hope | M | FE"
+  },
+  {
+   "f": 7645,
+   "s": "1700",
+   "e": "2000",
+   "n": "TWN | Sound of Hope | M | FE"
+  },
+  {
+   "f": 7646,
+   "s": "0000",
+   "e": "2400",
+   "n": "D | DWD 1 Pinneberg RTTY | E | Eu"
+  },
+  {
+   "f": 7730,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | CNR1 Jammer/Firedrake | M | FE"
+  },
+  {
+   "f": 7730,
+   "s": "1700",
+   "e": "2000",
+   "n": "TWN | Sound of Hope | M | FE"
+  },
+  {
+   "f": 7730,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | WRMI Radio Miami Int. | E | ENA"
+  },
+  {
+   "f": 7750,
+   "s": "1700",
+   "e": "2000",
+   "n": "TWN | Sound of Hope | M | FE"
+  },
+  {
+   "f": 7795,
+   "s": "0000",
+   "e": "2400",
+   "n": "J | JMH Japan Meteo Fax | FE"
+  },
+  {
+   "f": 7810,
+   "s": "1700",
+   "e": "2000",
+   "n": "TWN | Sound of Hope | M | FE"
+  },
+  {
+   "f": 7830,
+   "s": "0000",
+   "e": "2400",
+   "n": "PTR | NAU US Navy | -TY | NAm"
+  },
+  {
+   "f": 7880,
+   "s": "1800",
+   "e": "1947",
+   "n": "D | DWD Pinneberg Met Fax | Eu"
+  },
+  {
+   "f": 7906,
+   "s": "1935",
+   "e": "1945",
+   "n": "VTN | Ca Mau Radio | VN | SEA"
+  },
+  {
+   "f": 8000,
+   "s": "0000",
+   "e": "2400",
+   "n": "B | Rádio Casa AM | P | B"
+  },
+  {
+   "f": 8029,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker G | -CW | FE"
+  },
+  {
+   "f": 8029,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker W | -CW | EEu"
+  },
+  {
+   "f": 8040,
+   "s": "0600",
+   "e": "2000",
+   "n": "G | GYA Northwood Meteo Fax | WEu"
+  },
+  {
+   "f": 8070,
+   "s": "1015",
+   "e": "2325",
+   "n": "BOL | La Paz Volmet x15 | S | BOL"
+  },
+  {
+   "f": 8113,
+   "s": "1000",
+   "e": "2300",
+   "n": "AUS | VMW Wiluna WA | E | AUS"
+  },
+  {
+   "f": 8117,
+   "s": "0000",
+   "e": "2400",
+   "n": "TWN | Central Weather Bureau | M | FE"
+  },
+  {
+   "f": 8120,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | BAF Beijing Meteo Fax | FE"
+  },
+  {
+   "f": 8176,
+   "s": "0800",
+   "e": "2100",
+   "n": "AUS | VMC Charleville QL | E | AUS"
+  },
+  {
+   "f": 8291,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | VFF Iqaluit Radio | E | NAm"
+  },
+  {
+   "f": 8376,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | VFF Iqaluit Radio | -TY | NAm"
+  },
+  {
+   "f": 8417,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSV Tianjin Radio | -TY | FE"
+  },
+  {
+   "f": 8418,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSV Tianjin Radio | -TY | FE"
+  },
+  {
+   "f": 8421,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSQ Guangzhou Meteo Fax | -TY | FE"
+  },
+  {
+   "f": 8421,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSV Tianjin Radio | -TY | FE"
+  },
+  {
+   "f": 8424,
+   "s": "0000",
+   "e": "2400",
+   "n": "GRC | SVO Olimpia Radio | -CW | SEu"
+  },
+  {
+   "f": 8425,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSG Shanghai Radio | -TY | FE"
+  },
+  {
+   "f": 8431,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSQ Guangzhou Radio | -TY | FE"
+  },
+  {
+   "f": 8431,
+   "s": "0000",
+   "e": "2400",
+   "n": "TUR | TAH Turk Radio Istanbul | -CW | ME"
+  },
+  {
+   "f": 8433,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSG Shanghai Radio | -TY | FE"
+  },
+  {
+   "f": 8434,
+   "s": "0000",
+   "e": "2400",
+   "n": "TUR | TAH Turk Radio Istanbul | -CW | ME"
+  },
+  {
+   "f": 8435,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSQ Guangzhou Radio | -TY | FE"
+  },
+  {
+   "f": 8484,
+   "s": "0900",
+   "e": "2400",
+   "n": "KOR | HLG Seoul Radio | -CW | FE"
+  },
+  {
+   "f": 8484,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker P | -CW | RUS"
+  },
+  {
+   "f": 8494,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker D | -CW | EEu"
+  },
+  {
+   "f": 8494,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker P | -CW | RUS"
+  },
+  {
+   "f": 8494,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker S | -CW | RUS"
+  },
+  {
+   "f": 8495,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker C | -CW | RUS"
+  },
+  {
+   "f": 8495,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker A | -CW | RUS"
+  },
+  {
+   "f": 8495,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker F | -CW | FE"
+  },
+  {
+   "f": 8495,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker K | -CW | FE"
+  },
+  {
+   "f": 8495,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker M | -CW | FE"
+  },
+  {
+   "f": 8497,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker L | -CW | RUS"
+  },
+  {
+   "f": 8503,
+   "s": "1800",
+   "e": "2105",
+   "n": "USA | NMG Fax New Orleans | Car"
+  },
+  {
+   "f": 8514,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSQ Guangzhou Radio x30 | M | FE"
+  },
+  {
+   "f": 8617,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSV Tianjin Radio | -TY | FE"
+  },
+  {
+   "f": 8636,
+   "s": "0900",
+   "e": "2400",
+   "n": "KOR | HLW Seoul Radio | -CW | FE"
+  },
+  {
+   "f": 8677,
+   "s": "1915",
+   "e": "2100",
+   "n": "CHL | CBV Valparaiso Met Fax | SAm"
+  },
+  {
+   "f": 8682,
+   "s": "1840",
+   "e": "2220",
+   "n": "USA | NMC Fax Pt Reyes CA | WNA"
+  },
+  {
+   "f": 8728,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | KLB Seattle, WA x15,x45 | E | WNA"
+  },
+  {
+   "f": 8743,
+   "s": "1800",
+   "e": "2000",
+   "n": "THA | Bangkok Meterolog.Radio | E,T | SEA"
+  },
+  {
+   "f": 8746,
+   "s": "0000",
+   "e": "2400",
+   "n": "TUR | TAH Turk Radio Istanbul | E | ME"
+  },
+  {
+   "f": 8749,
+   "s": "0000",
+   "e": "2400",
+   "n": "TUR | TAH Turk Radio Istanbul | E | ME"
+  },
+  {
+   "f": 8752,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | VFF Iqaluit Radio | E | NAm"
+  },
+  {
+   "f": 8755,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSV Tianjin Radio | M | FE"
+  },
+  {
+   "f": 8779,
+   "s": "0000",
+   "e": "2400",
+   "n": "I | Romaradio IAR | I | SEu"
+  },
+  {
+   "f": 8782,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSQ Guangzhou Radio | M | FE"
+  },
+  {
+   "f": 8782,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | KFS Rio Vista, CA | E | WNA"
+  },
+  {
+   "f": 8788,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | WLO Mobile Radio | E | Car"
+  },
+  {
+   "f": 8794,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | VFF Iqaluit Radio | E | NAm"
+  },
+  {
+   "f": 8806,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSG Shanghai Radio | M | FE"
+  },
+  {
+   "f": 8809,
+   "s": "0000",
+   "e": "2400",
+   "n": "TUR | TAH Turk Radio Istanbul | E | ME"
+  },
+  {
+   "f": 8819,
+   "s": "0000",
+   "e": "2400",
+   "n": "UZB | Tashkent Volmet x20,x50 | R | CAs"
+  },
+  {
+   "f": 8825,
+   "s": "0000",
+   "e": "2400",
+   "n": "AZR | Santa Maria Radio E | E | NAO"
+  },
+  {
+   "f": 8825,
+   "s": "0000",
+   "e": "2400",
+   "n": "THA | Hat Yai HFDL (ID6) | -HF | SEA"
+  },
+  {
+   "f": 8825,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | New York Radio | E | NAO"
+  },
+  {
+   "f": 8828,
+   "s": "0000",
+   "e": "2400",
+   "n": "HKG | Hongkong Volmet x15,x45 | E | FE"
+  },
+  {
+   "f": 8828,
+   "s": "0000",
+   "e": "2400",
+   "n": "J | Tokyo Volmet x10,x40 | E | FE"
+  },
+  {
+   "f": 8828,
+   "s": "0000",
+   "e": "2400",
+   "n": "NZL | Auckland Volmet x20,x50 | E | FE"
+  },
+  {
+   "f": 8831,
+   "s": "0000",
+   "e": "2400",
+   "n": "AUS | Brisbane Radio | E | AUS"
+  },
+  {
+   "f": 8831,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | Gander Radio F | E | NAO"
+  },
+  {
+   "f": 8834,
+   "s": "0000",
+   "e": "2400",
+   "n": "AFS | Johannesburg HFDL (ID8) | -HF | SAf"
+  },
+  {
+   "f": 8843,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon HFDL (ID7) | -HF | NAO"
+  },
+  {
+   "f": 8843,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco Radio CEP | E | EOc"
+  },
+  {
+   "f": 8846,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | New York Radio | E | Car"
+  },
+  {
+   "f": 8861,
+   "s": "0000",
+   "e": "2400",
+   "n": "CNR | Las Palmas Radio | E | WAf"
+  },
+  {
+   "f": 8864,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | Gander Radio B | E | NAO"
+  },
+  {
+   "f": 8864,
+   "s": "0900",
+   "e": "2100",
+   "n": "IRL | Shannon Aeradio B | E | NAO"
+  },
+  {
+   "f": 8864,
+   "s": "0000",
+   "e": "2400",
+   "n": "ISL | Iceland Radio B | E | NAO"
+  },
+  {
+   "f": 8867,
+   "s": "0000",
+   "e": "2400",
+   "n": "NZL | Auckland Radio | E | Oc"
+  },
+  {
+   "f": 8867,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco Radio SP | E | Oc"
+  },
+  {
+   "f": 8870,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco Radio CWP | E | WOc"
+  },
+  {
+   "f": 8879,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | Gander Radio C | E | NAO"
+  },
+  {
+   "f": 8879,
+   "s": "0000",
+   "e": "2400",
+   "n": "IND | Mumbai Radio | E | SAs"
+  },
+  {
+   "f": 8879,
+   "s": "0900",
+   "e": "2100",
+   "n": "IRL | Shannon Aeradio C | E | NAO"
+  },
+  {
+   "f": 8879,
+   "s": "0000",
+   "e": "2400",
+   "n": "ISL | Iceland Radio C | E | NAO"
+  },
+  {
+   "f": 8885,
+   "s": "0000",
+   "e": "2400",
+   "n": "BHR | Al Muharraq HFDL (ID15) | -HF | ME"
+  },
+  {
+   "f": 8888,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Novosibir Volmet x07,37 | R | CIS"
+  },
+  {
+   "f": 8888,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Samara Volmet x15,45 | R | CIS"
+  },
+  {
+   "f": 8888,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Syktyvkar Volmet x00,30 | R | CIS"
+  },
+  {
+   "f": 8891,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | Gander Radio | E | NAO"
+  },
+  {
+   "f": 8891,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio D | E | NAO"
+  },
+  {
+   "f": 8891,
+   "s": "0000",
+   "e": "2400",
+   "n": "ISL | Iceland Radio B | E | NAO"
+  },
+  {
+   "f": 8891,
+   "s": "0000",
+   "e": "2400",
+   "n": "NOR | Bodo Radio | E | NAO"
+  },
+  {
+   "f": 8894,
+   "s": "0000",
+   "e": "2400",
+   "n": "PNR | Albrook HFDL (ID11) | -HF | CAm"
+  },
+  {
+   "f": 8903,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco Radio CWP | E | WOc"
+  },
+  {
+   "f": 8906,
+   "s": "0000",
+   "e": "2400",
+   "n": "AZR | Santa Maria Radio A | E | NAO"
+  },
+  {
+   "f": 8906,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | Gander Radio A | E | NAO"
+  },
+  {
+   "f": 8906,
+   "s": "0900",
+   "e": "2100",
+   "n": "IRL | Shannon Aeradio A | E | NAO"
+  },
+  {
+   "f": 8906,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | New York Radio | E | NAO"
+  },
+  {
+   "f": 8912,
+   "s": "0000",
+   "e": "2400",
+   "n": "HWA | Moloka'i HFDL (ID2) | -HF | Oc"
+  },
+  {
+   "f": 8912,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | Riverhead HFDL (ID4) | -HF | ENA"
+  },
+  {
+   "f": 8915,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco Radio CEP | E | EOc"
+  },
+  {
+   "f": 8918,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | Gander Radio | E | NAO"
+  },
+  {
+   "f": 8918,
+   "s": "0000",
+   "e": "2400",
+   "n": "TRD | Piarco Radio CAR-B | E | Car"
+  },
+  {
+   "f": 8918,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | New York Radio | E | Car"
+  },
+  {
+   "f": 8921,
+   "s": "0000",
+   "e": "2400",
+   "n": "NZL | Auckland HFDL (ID5) | -HF | SOc"
+  },
+  {
+   "f": 8927,
+   "s": "0000",
+   "e": "2400",
+   "n": "ALS | Barrow HFDL (ID9) | -HF | NOc"
+  },
+  {
+   "f": 8927,
+   "s": "0000",
+   "e": "2400",
+   "n": "GUM | Agana Guam HFDL (ID16) | -HF | WOc"
+  },
+  {
+   "f": 8927,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco HFDL(ID1) | -HF | WNA"
+  },
+  {
+   "f": 8933,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | New York Radio | E | NAO"
+  },
+  {
+   "f": 8933,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco R. LDOC | E | Oc"
+  },
+  {
+   "f": 8936,
+   "s": "0000",
+   "e": "2400",
+   "n": "ALS | Barrow HFDL (ID9) | -HF | NOc"
+  },
+  {
+   "f": 8936,
+   "s": "0000",
+   "e": "2400",
+   "n": "HWA | Moloka'i HFDL (ID2) | -HF | Oc"
+  },
+  {
+   "f": 8939,
+   "s": "0000",
+   "e": "2400",
+   "n": "KOR | Seoul Muan HFDL (ID10) | -HF | FE"
+  },
+  {
+   "f": 8939,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Rostov Volmet x25,55 | R | CIS"
+  },
+  {
+   "f": 8939,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | StPeterbg Volmet x05,35 | R | CIS"
+  },
+  {
+   "f": 8942,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon HFDL (ID7) | -HF | NAO"
+  },
+  {
+   "f": 8948,
+   "s": "0000",
+   "e": "2400",
+   "n": "CNR | Canarias HFDL (ID17) | -HF | WAf"
+  },
+  {
+   "f": 8948,
+   "s": "0000",
+   "e": "2400",
+   "n": "IND | Mumbai Radio | E | SAs"
+  },
+  {
+   "f": 8951,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco Radio NP | E | NOc"
+  },
+  {
+   "f": 8954,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio J | E | NAO"
+  },
+  {
+   "f": 8957,
+   "s": "0000",
+   "e": "2400",
+   "n": "BOL | Santa Cruz HFDL (ID13) | -HF | SAm"
+  },
+  {
+   "f": 8957,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Volmet | E | Eu"
+  },
+  {
+   "f": 8977,
+   "s": "0000",
+   "e": "2400",
+   "n": "ISL | Reykjavik HFDL (ID3) | -HF | NAO"
+  },
+  {
+   "f": 8992,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | US Air Force Messages | E | NAm"
+  },
+  {
+   "f": 9025,
+   "s": "1500",
+   "e": "2100",
+   "n": "USA | Presidential Pirate | E | NAm"
+  },
+  {
+   "f": 9110,
+   "s": "1720",
+   "e": "2251",
+   "n": "USA | NMF Fax Boston MA | ENA"
+  },
+  {
+   "f": 9116,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker M | -CW | FE"
+  },
+  {
+   "f": 9155,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | CNR1 Jammer/Firedrake | M | FE"
+  },
+  {
+   "f": 9155,
+   "s": "1700",
+   "e": "2000",
+   "n": "TWN | Sound of Hope | M | FE"
+  },
+  {
+   "f": 9165,
+   "s": "1200",
+   "e": "2400",
+   "n": "KOR | HLL Seoul Meteo Fax | FE"
+  },
+  {
+   "f": 9215,
+   "s": "1700",
+   "e": "2000",
+   "n": "TWN | Sound of Hope | M | FE"
+  },
+  {
+   "f": 9280,
+   "s": "1700",
+   "e": "2000",
+   "n": "TWN | Sound of Hope | M | FE"
+  },
+  {
+   "f": 9320,
+   "s": "1900",
+   "e": "2000",
+   "n": "USA | Trans World Radio | K | FE"
+  },
+  {
+   "f": 9330,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | WBCQ World's Last Chance | E | NAm"
+  },
+  {
+   "f": 9370,
+   "s": "1730",
+   "e": "2030",
+   "n": "PHL | Radyo Pilipinas | TAG | ME"
+  },
+  {
+   "f": 9380,
+   "s": "0000",
+   "e": "2400",
+   "n": "HOL | SunDance Radio | NL | Eu"
+  },
+  {
+   "f": 9385,
+   "s": "0000",
+   "e": "2400",
+   "n": "HOL | SunDance Radio | NL | Eu"
+  },
+  {
+   "f": 9395,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | WRMI Radio Miami Int. | E | ENA"
+  },
+  {
+   "f": 9425,
+   "s": "1900",
+   "e": "2000",
+   "n": "KRE | Voice of Korea | D | Eu"
+  },
+  {
+   "f": 9440,
+   "s": "1900",
+   "e": "2000",
+   "n": "CHN | China Radio Int. | E | ME"
+  },
+  {
+   "f": 9510,
+   "s": "1900",
+   "e": "2100",
+   "n": "J | NHK Radio Japan | J | CAf"
+  },
+  {
+   "f": 9535,
+   "s": "1900",
+   "e": "2000",
+   "n": "CHN | China Radio Int. | P | EAf"
+  },
+  {
+   "f": 9540,
+   "s": "1700",
+   "e": "2000",
+   "n": "TWN | Sound of Hope | M | FE"
+  },
+  {
+   "f": 9545,
+   "s": "1930",
+   "e": "2030",
+   "n": "G | BBC | HA | WAf"
+  },
+  {
+   "f": 9615,
+   "s": "1800",
+   "e": "2000",
+   "n": "CHN | China Radio Int. | D | WEu"
+  },
+  {
+   "f": 9645,
+   "s": "1830",
+   "e": "2030",
+   "n": "CHN | China Radio Int. | F | WAf"
+  },
+  {
+   "f": 9655,
+   "s": "1900",
+   "e": "2000",
+   "n": "CHN | China Radio Int. | TU | ME"
+  },
+  {
+   "f": 9665,
+   "s": "0000",
+   "e": "2400",
+   "n": "B | Rádio Voz Missionária | P | B"
+  },
+  {
+   "f": 9670,
+   "s": "0000",
+   "e": "2400",
+   "n": "D | Channel 292 | D,E | Eu"
+  },
+  {
+   "f": 9690,
+   "s": "1900",
+   "e": "2100",
+   "n": "E | Radio Exterior España | S | NAm"
+  },
+  {
+   "f": 9690,
+   "s": "1900",
+   "e": "2000",
+   "n": "INS | Voice of Indonesia | NL | INS"
+  },
+  {
+   "f": 9705,
+   "s": "1940",
+   "e": "2000",
+   "n": "CVA | Radio Vaticana | Ros | CAf"
+  },
+  {
+   "f": 9730,
+   "s": "1900",
+   "e": "2000",
+   "n": "CHN | China Radio Int. | P | SEu"
+  },
+  {
+   "f": 9745,
+   "s": "1930",
+   "e": "2030",
+   "n": "CHN | China Radio Int. | EO | Eu"
+  },
+  {
+   "f": 9770,
+   "s": "1900",
+   "e": "2000",
+   "n": "CHN | China Radio Int. | CA | Eu"
+  },
+  {
+   "f": 9770,
+   "s": "1930",
+   "e": "2030",
+   "n": "F | Radio for Peace Int. | FS | IRN"
+  },
+  {
+   "f": 9790,
+   "s": "1900",
+   "e": "2000",
+   "n": "F | Radio France Int. | F | WAf"
+  },
+  {
+   "f": 9818,
+   "s": "0000",
+   "e": "2400",
+   "n": "B | Rádio 9 de Julho | P | SAm"
+  },
+  {
+   "f": 9830,
+   "s": "1900",
+   "e": "2000",
+   "n": "EGY | Radio Cairo | D | WEu"
+  },
+  {
+   "f": 9830,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | NSS US Navy | -TY | NAm"
+  },
+  {
+   "f": 9835,
+   "s": "1930",
+   "e": "2000",
+   "n": "VTN | Voice of Vietnam | F | Eu"
+  },
+  {
+   "f": 9845,
+   "s": "1900",
+   "e": "2000",
+   "n": "MDG | MWV New Life Station | R | EEu"
+  },
+  {
+   "f": 9855,
+   "s": "1920",
+   "e": "2020",
+   "n": "IRN | IRIB Voice of I.R.Iran | E | SAf"
+  },
+  {
+   "f": 9875,
+   "s": "1900",
+   "e": "2000",
+   "n": "KRE | Voice of Korea | E | ME"
+  },
+  {
+   "f": 9890,
+   "s": "1900",
+   "e": "2000",
+   "n": "EGY | Radio Cairo | R | EEu"
+  },
+  {
+   "f": 9920,
+   "s": "1730",
+   "e": "2030",
+   "n": "PHL | Radyo Pilipinas | TAG | ME"
+  },
+  {
+   "f": 9930,
+   "s": "1300",
+   "e": "0130",
+   "n": "USA | WTWW Lebanon, TN | E | NAm"
+  },
+  {
+   "f": 9950,
+   "s": "1500",
+   "e": "2300",
+   "n": "USA | Voice of America | K | FE"
+  },
+  {
+   "f": 9970,
+   "s": "0000",
+   "e": "2400",
+   "n": "B | Rádio Casa AM | P | B"
+  },
+  {
+   "f": 9985,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | CNR1 Jammer/Firedrake | M | FE"
+  },
+  {
+   "f": 9996,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | RWM Moscow | -TS | RUS"
+  },
+  {
+   "f": 10000,
+   "s": "0000",
+   "e": "2400",
+   "n": "B | PPE Observatorio Nac. | -TS | B"
+  },
+  {
+   "f": 10000,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | BPM Xian | -TS | CHN"
+  },
+  {
+   "f": 10000,
+   "s": "0000",
+   "e": "2400",
+   "n": "HWA | WWVH Hawaii (f.ann.) | -TS | USA"
+  },
+  {
+   "f": 10000,
+   "s": "0000",
+   "e": "2400",
+   "n": "I | ItalCable | -TS | SEu"
+  },
+  {
+   "f": 10000,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | WWV Colorado (m.ann.) | -TS | USA"
+  },
+  {
+   "f": 10018,
+   "s": "0000",
+   "e": "2400",
+   "n": "IND | Mumbai Radio | E | SAs"
+  },
+  {
+   "f": 10021,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio H | E | NAO"
+  },
+  {
+   "f": 10027,
+   "s": "0000",
+   "e": "2400",
+   "n": "ALS | Barrow HFDL (ID9) | -HF | NOc"
+  },
+  {
+   "f": 10027,
+   "s": "0000",
+   "e": "2400",
+   "n": "HWA | Moloka'i HFDL (ID2) | -HF | Oc"
+  },
+  {
+   "f": 10030,
+   "s": "0000",
+   "e": "2400",
+   "n": "BHR | Al Muharraq HFDL (ID15) | -HF | ME"
+  },
+  {
+   "f": 10036,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio H | E | NAO"
+  },
+  {
+   "f": 10048,
+   "s": "0000",
+   "e": "2400",
+   "n": "J | Tokyo Radio | E | FE"
+  },
+  {
+   "f": 10048,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco Radio NP | E | NOc"
+  },
+  {
+   "f": 10057,
+   "s": "0000",
+   "e": "2400",
+   "n": "MDG | Antanan.Volmet x25,x50 | E | EAf"
+  },
+  {
+   "f": 10057,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco Radio CEP | E | EOc"
+  },
+  {
+   "f": 10060,
+   "s": "0000",
+   "e": "2400",
+   "n": "KOR | Seoul Muan HFDL (ID10) | -HF | FE"
+  },
+  {
+   "f": 10063,
+   "s": "0000",
+   "e": "2400",
+   "n": "PNR | Albrook HFDL (ID11) | -HF | CAm"
+  },
+  {
+   "f": 10066,
+   "s": "0000",
+   "e": "2400",
+   "n": "IND | Kolkata Radio | E | SAs"
+  },
+  {
+   "f": 10066,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio I | E | NAO"
+  },
+  {
+   "f": 10066,
+   "s": "0000",
+   "e": "2400",
+   "n": "THA | Hat Yai HFDL (ID6) | -HF | SEA"
+  },
+  {
+   "f": 10081,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon HFDL (ID7) | -HF | NAO"
+  },
+  {
+   "f": 10081,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco HFDL(ID1) | -HF | WNA"
+  },
+  {
+   "f": 10084,
+   "s": "0000",
+   "e": "2400",
+   "n": "IND | Delhi Radio | E | SAs"
+  },
+  {
+   "f": 10084,
+   "s": "0000",
+   "e": "2400",
+   "n": "IND | Mumbai Radio | E | SAs"
+  },
+  {
+   "f": 10084,
+   "s": "0000",
+   "e": "2400",
+   "n": "NZL | Auckland HFDL (ID5) | -HF | SOc"
+  },
+  {
+   "f": 10093,
+   "s": "0000",
+   "e": "2400",
+   "n": "ALS | Barrow HFDL (ID9) | -HF | NOc"
+  },
+  {
+   "f": 10100,
+   "s": "0000",
+   "e": "2400",
+   "n": "D | DWD 1 Pinneberg RTTY | E | Eu"
+  },
+  {
+   "f": 10115,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | BAF Beijing Meteo Fax | FE"
+  },
+  {
+   "f": 10153,
+   "s": "0000",
+   "e": "2400",
+   "n": "PTR | NAU US Navy | -TY | NAm"
+  },
+  {
+   "f": 10536,
+   "s": "1000",
+   "e": "2200",
+   "n": "CAN | CFH Halifax Radio | -TY | NAm"
+  },
+  {
+   "f": 10555,
+   "s": "1915",
+   "e": "2045",
+   "n": "AUS | VMW Wiluna Met Fax | Oc"
+  },
+  {
+   "f": 10871,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker D | -CW | EEu"
+  },
+  {
+   "f": 10871,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker P | -CW | RUS"
+  },
+  {
+   "f": 10871,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker S | -CW | RUS"
+  },
+  {
+   "f": 10872,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker C | -CW | RUS"
+  },
+  {
+   "f": 10872,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker A | -CW | RUS"
+  },
+  {
+   "f": 10872,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker F | -CW | FE"
+  },
+  {
+   "f": 10872,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker K | -CW | FE"
+  },
+  {
+   "f": 10872,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker M | -CW | FE"
+  },
+  {
+   "f": 11030,
+   "s": "1915",
+   "e": "2045",
+   "n": "AUS | VMC Charleville Met Fax | Oc"
+  },
+  {
+   "f": 11039,
+   "s": "0000",
+   "e": "2400",
+   "n": "D | DWD 2 Pinneberg RTTY | E | Eu"
+  },
+  {
+   "f": 11086,
+   "s": "0600",
+   "e": "2000",
+   "n": "G | GYA Northwood Meteo Fax | WEu"
+  },
+  {
+   "f": 11090,
+   "s": "1719",
+   "e": "0400",
+   "n": "HWA | KVM70 Fax Honolulu | Oc"
+  },
+  {
+   "f": 11100,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | CNR1 Jammer/Firedrake | M | FE"
+  },
+  {
+   "f": 11175,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | US Air Force Messages | E | NAm"
+  },
+  {
+   "f": 11184,
+   "s": "0000",
+   "e": "2400",
+   "n": "ISL | Reykjavik HFDL (ID3) | -HF | NAO"
+  },
+  {
+   "f": 11232,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | Trenton Military | E | NAm"
+  },
+  {
+   "f": 11253,
+   "s": "0000",
+   "e": "2400",
+   "n": "G | RAF Volmet Military 1 | E | Eu"
+  },
+  {
+   "f": 11276,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio J | E | NAO"
+  },
+  {
+   "f": 11279,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | Gander Radio | E | NAO"
+  },
+  {
+   "f": 11279,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio D | E | NAO"
+  },
+  {
+   "f": 11279,
+   "s": "0000",
+   "e": "2400",
+   "n": "UZB | Tashkent Volmet x20,x50 | R | CAs"
+  },
+  {
+   "f": 11282,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco Radio CEP | E | EOc"
+  },
+  {
+   "f": 11285,
+   "s": "0000",
+   "e": "2400",
+   "n": "CLN | Colombo Radio | E | SAs"
+  },
+  {
+   "f": 11285,
+   "s": "0000",
+   "e": "2400",
+   "n": "IND | Chennai Radio | E | SAs"
+  },
+  {
+   "f": 11300,
+   "s": "0000",
+   "e": "2400",
+   "n": "SEY | Seychelles Control | E | SEY"
+  },
+  {
+   "f": 11306,
+   "s": "0000",
+   "e": "2400",
+   "n": "GUM | Agana Guam HFDL (ID16) | -HF | WOc"
+  },
+  {
+   "f": 11309,
+   "s": "0000",
+   "e": "2400",
+   "n": "AZR | Santa Maria Radio E | E | NAO"
+  },
+  {
+   "f": 11309,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | New York Radio | E | NAO"
+  },
+  {
+   "f": 11312,
+   "s": "0000",
+   "e": "2400",
+   "n": "HWA | Moloka'i HFDL (ID2) | -HF | Oc"
+  },
+  {
+   "f": 11318,
+   "s": "0000",
+   "e": "2400",
+   "n": "BOL | Santa Cruz HFDL (ID13) | -HF | SAm"
+  },
+  {
+   "f": 11321,
+   "s": "0000",
+   "e": "2400",
+   "n": "AFS | Johannesburg HFDL (ID8) | -HF | SAf"
+  },
+  {
+   "f": 11327,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco HFDL(ID1) | -HF | WNA"
+  },
+  {
+   "f": 11330,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | New York Radio | E | Car"
+  },
+  {
+   "f": 11336,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | Gander Radio C | E | NAO"
+  },
+  {
+   "f": 11336,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio C | E | NAO"
+  },
+  {
+   "f": 11336,
+   "s": "0000",
+   "e": "2400",
+   "n": "ISL | Iceland Radio C | E | NAO"
+  },
+  {
+   "f": 11342,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | New York Radio | E | NAO"
+  },
+  {
+   "f": 11342,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco R. LDOC | E | Oc"
+  },
+  {
+   "f": 11348,
+   "s": "0000",
+   "e": "2400",
+   "n": "CNR | Canarias HFDL (ID17) | -HF | WAf"
+  },
+  {
+   "f": 11348,
+   "s": "0000",
+   "e": "2400",
+   "n": "HWA | Moloka'i HFDL (ID2) | -HF | Oc"
+  },
+  {
+   "f": 11354,
+   "s": "0000",
+   "e": "2400",
+   "n": "ALS | Barrow HFDL (ID9) | -HF | NOc"
+  },
+  {
+   "f": 11363,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio H | E | NAO"
+  },
+  {
+   "f": 11369,
+   "s": "0000",
+   "e": "2400",
+   "n": "ARG | Ezeiza Volmet x01 | S | SAm"
+  },
+  {
+   "f": 11384,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon HFDL (ID7) | -HF | NAO"
+  },
+  {
+   "f": 11384,
+   "s": "0000",
+   "e": "2400",
+   "n": "J | Naha Radio CWP | E | WOc"
+  },
+  {
+   "f": 11384,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco Radio CWP | E | WOc"
+  },
+  {
+   "f": 11387,
+   "s": "0000",
+   "e": "2400",
+   "n": "AUS | Australia Volmet x00,30 | E | Oc"
+  },
+  {
+   "f": 11387,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | Riverhead HFDL (ID4) | -HF | ENA"
+  },
+  {
+   "f": 11396,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | New York Radio | E | NAO"
+  },
+  {
+   "f": 11575,
+   "s": "1400",
+   "e": "2000",
+   "n": "USA | Radio Farda | FS | IRN"
+  },
+  {
+   "f": 11625,
+   "s": "0000",
+   "e": "2400",
+   "n": "HOL | SunDance Radio | NL | Eu"
+  },
+  {
+   "f": 11635,
+   "s": "1900",
+   "e": "2000",
+   "n": "KRE | Voice of Korea | E | ME"
+  },
+  {
+   "f": 11640,
+   "s": "1930",
+   "e": "2000",
+   "n": "CHN | China Radio Int. | P | EAf"
+  },
+  {
+   "f": 11660,
+   "s": "1930",
+   "e": "2030",
+   "n": "G | BBC | HA | WAf"
+  },
+  {
+   "f": 11688,
+   "s": "0000",
+   "e": "2400",
+   "n": "PTR | NAU US Navy | -TY | NAm"
+  },
+  {
+   "f": 11690,
+   "s": "1759",
+   "e": "1958",
+   "n": "NZL | RNZ Pacific DIGITAL | E | Oc"
+  },
+  {
+   "f": 11700,
+   "s": "1900",
+   "e": "2000",
+   "n": "F | Radio France Int. | F | WAf"
+  },
+  {
+   "f": 11730,
+   "s": "0000",
+   "e": "2400",
+   "n": "HOL | SunDance Radio | NL | Eu"
+  },
+  {
+   "f": 11740,
+   "s": "1920",
+   "e": "2020",
+   "n": "IRN | IRIB Voice of I.R.Iran | E | SAf"
+  },
+  {
+   "f": 11750,
+   "s": "0000",
+   "e": "2400",
+   "n": "B | Rádio Voz Missionária | P | B"
+  },
+  {
+   "f": 11755,
+   "s": "1940",
+   "e": "2000",
+   "n": "CVA | Radio Vaticana | Ros | ME"
+  },
+  {
+   "f": 11760,
+   "s": "1900",
+   "e": "2000",
+   "n": "CUB | Radio Habana Cuba | E | Am"
+  },
+  {
+   "f": 11780,
+   "s": "0745",
+   "e": "2000",
+   "n": "B | Rádio Nacional Amazônia | P | B"
+  },
+  {
+   "f": 11790,
+   "s": "1930",
+   "e": "2000",
+   "n": "USA | Adventist World Radio | IG | WAf"
+  },
+  {
+   "f": 11805,
+   "s": "1900",
+   "e": "2000",
+   "n": "USA | Adventist World Radio | A | ME"
+  },
+  {
+   "f": 11815,
+   "s": "0000",
+   "e": "2400",
+   "n": "B | Rádio Brasil Central | P | B"
+  },
+  {
+   "f": 11840,
+   "s": "0000",
+   "e": "2400",
+   "n": "HOL | Radio Piepzender | NL | Eu"
+  },
+  {
+   "f": 11860,
+   "s": "1200",
+   "e": "2400",
+   "n": "USA | Radio Marti | S | CUB"
+  },
+  {
+   "f": 11870,
+   "s": "1940",
+   "e": "2000",
+   "n": "CVA | Radio Vaticana | Ros | WAf"
+  },
+  {
+   "f": 11880,
+   "s": "1900",
+   "e": "2000",
+   "n": "CUB | Radio Habana Cuba | E | CAm"
+  },
+  {
+   "f": 11880,
+   "s": "1920",
+   "e": "2020",
+   "n": "IRN | IRIB Voice of I.R.Iran | E | SAf"
+  },
+  {
+   "f": 11885,
+   "s": "1930",
+   "e": "2000",
+   "n": "VTN | Voice of Vietnam | F | Eu"
+  },
+  {
+   "f": 11900,
+   "s": "1930",
+   "e": "2030",
+   "n": "IND | AIR Akashvani Ext.Sce | F | Eu"
+  },
+  {
+   "f": 11910,
+   "s": "1900",
+   "e": "2000",
+   "n": "KRE | Voice of Korea | E | SAf"
+  },
+  {
+   "f": 11920,
+   "s": "1900",
+   "e": "2050",
+   "n": "J | NHK Radio Japan | J | SAf"
+  },
+  {
+   "f": 11930,
+   "s": "1300",
+   "e": "2400",
+   "n": "USA | Radio Marti | S | CUB"
+  },
+  {
+   "f": 11980,
+   "s": "0000",
+   "e": "2400",
+   "n": "PTR | NAU US Navy | -TY | NAm"
+  },
+  {
+   "f": 12015,
+   "s": "1900",
+   "e": "2000",
+   "n": "KRE | Voice of Korea | S | Eu"
+  },
+  {
+   "f": 12015,
+   "s": "1900",
+   "e": "2000",
+   "n": "KRE | Voice of Korea | D | Eu"
+  },
+  {
+   "f": 12015,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | NSS US Navy | -TY | NAm"
+  },
+  {
+   "f": 12030,
+   "s": "1900",
+   "e": "2100",
+   "n": "E | Radio Exterior España | S | ME"
+  },
+  {
+   "f": 12050,
+   "s": "0000",
+   "e": "2400",
+   "n": "HOL | SunDance Radio | NL | Eu"
+  },
+  {
+   "f": 12055,
+   "s": "0000",
+   "e": "2400",
+   "n": "HOL | SunDance Radio | NL | Eu"
+  },
+  {
+   "f": 12100,
+   "s": "0000",
+   "e": "2400",
+   "n": "HOL | SunDance Radio | NL | Eu"
+  },
+  {
+   "f": 12120,
+   "s": "1730",
+   "e": "2030",
+   "n": "PHL | Radyo Pilipinas | TAG | ME"
+  },
+  {
+   "f": 12120,
+   "s": "0000",
+   "e": "2400",
+   "n": "PTR | NAU US Navy | -TY | NAm"
+  },
+  {
+   "f": 12160,
+   "s": "1600",
+   "e": "2100",
+   "n": "USA | WWCR 2 Nashville, TN | E | NAm"
+  },
+  {
+   "f": 12290,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | VFF Iqaluit Radio | E | NAm"
+  },
+  {
+   "f": 12362,
+   "s": "1000",
+   "e": "2300",
+   "n": "AUS | VMW Wiluna WA | E | AUS"
+  },
+  {
+   "f": 12365,
+   "s": "0800",
+   "e": "2100",
+   "n": "AUS | VMC Charleville QL | E | AUS"
+  },
+  {
+   "f": 12520,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | VFF Iqaluit Radio | -TY | NAm"
+  },
+  {
+   "f": 12557,
+   "s": "0000",
+   "e": "2400",
+   "n": "TUR | TAH Turk Radio Istanbul | -TY | ME"
+  },
+  {
+   "f": 12577,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | VFF Iqaluit Radio | -TY | NAm"
+  },
+  {
+   "f": 12580,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSV Tianjin Radio | -TY | FE"
+  },
+  {
+   "f": 12581,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSV Tianjin Radio | -TY | FE"
+  },
+  {
+   "f": 12603,
+   "s": "0000",
+   "e": "2400",
+   "n": "GRC | SVO Olimpia Radio | -TY | SEu"
+  },
+  {
+   "f": 12613,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSQ Guangzhou Radio | -TY | FE"
+  },
+  {
+   "f": 12624,
+   "s": "0000",
+   "e": "2400",
+   "n": "TUR | TAH Turk Radio Istanbul | -CW | ME"
+  },
+  {
+   "f": 12629,
+   "s": "0000",
+   "e": "2400",
+   "n": "TUR | TAH Turk Radio Istanbul | -CW | ME"
+  },
+  {
+   "f": 12637,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSG Shanghai Radio | -TY | FE"
+  },
+  {
+   "f": 12648,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSQ Guangzhou Radio | -TY | FE"
+  },
+  {
+   "f": 12654,
+   "s": "0000",
+   "e": "2400",
+   "n": "TUR | TAH Turk Radio Istanbul | -CW | ME"
+  },
+  {
+   "f": 12700,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSQ Guangzhou Radio x30 | M | FE"
+  },
+  {
+   "f": 12750,
+   "s": "1720",
+   "e": "2251",
+   "n": "USA | NMF Fax Boston MA | ENA"
+  },
+  {
+   "f": 12786,
+   "s": "1840",
+   "e": "2215",
+   "n": "USA | NMC Fax Pt Reyes CA | WNA"
+  },
+  {
+   "f": 12789,
+   "s": "1800",
+   "e": "2105",
+   "n": "USA | NMG Fax New Orleans | Car"
+  },
+  {
+   "f": 12822,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSV Tianjin Radio | -TY | FE"
+  },
+  {
+   "f": 12843,
+   "s": "0900",
+   "e": "2400",
+   "n": "KOR | HLO Seoul Radio | -CW | FE"
+  },
+  {
+   "f": 12856,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSG Shanghai Radio | -TY | FE"
+  },
+  {
+   "f": 12916,
+   "s": "0900",
+   "e": "2400",
+   "n": "KOR | HLF Seoul Radio | -CW | FE"
+  },
+  {
+   "f": 12923,
+   "s": "0900",
+   "e": "2400",
+   "n": "KOR | HLW Seoul Radio | -CW | FE"
+  },
+  {
+   "f": 12935,
+   "s": "0900",
+   "e": "2400",
+   "n": "KOR | HLG Seoul Radio | -CW | FE"
+  },
+  {
+   "f": 13077,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | VFF Iqaluit Radio | E | NAm"
+  },
+  {
+   "f": 13092,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSV Tianjin Radio | M | FE"
+  },
+  {
+   "f": 13107,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSQ Guangzhou Radio | M | FE"
+  },
+  {
+   "f": 13122,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSV Tianjin Radio | M | FE"
+  },
+  {
+   "f": 13137,
+   "s": "0000",
+   "e": "2400",
+   "n": "I | Romaradio IAR | I | SEu"
+  },
+  {
+   "f": 13140,
+   "s": "0000",
+   "e": "2400",
+   "n": "TUR | TAH Turk Radio Istanbul | E | ME"
+  },
+  {
+   "f": 13149,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSQ Guangzhou Radio | M | FE"
+  },
+  {
+   "f": 13149,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | KLN Riverhead Radio | E | ENA"
+  },
+  {
+   "f": 13158,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | KPH Rio Vista, CA | E | WNA"
+  },
+  {
+   "f": 13158,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | WLO Mobile Radio | E | Car"
+  },
+  {
+   "f": 13173,
+   "s": "0000",
+   "e": "2400",
+   "n": "TUR | TAH Turk Radio Istanbul | E | ME"
+  },
+  {
+   "f": 13182,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSQ Guangzhou Radio | M | FE"
+  },
+  {
+   "f": 13191,
+   "s": "0000",
+   "e": "2400",
+   "n": "TUR | TAH Turk Radio Istanbul | E | ME"
+  },
+  {
+   "f": 13229,
+   "s": "0000",
+   "e": "2400",
+   "n": "PTR | NAU US Navy | -TY | NAm"
+  },
+  {
+   "f": 13261,
+   "s": "0000",
+   "e": "2400",
+   "n": "AUS | Brisbane Radio | E | Oc"
+  },
+  {
+   "f": 13261,
+   "s": "0000",
+   "e": "2400",
+   "n": "FJI | Nadi Radio | E | Oc"
+  },
+  {
+   "f": 13261,
+   "s": "0000",
+   "e": "2400",
+   "n": "NZL | Auckland Radio | E | Oc"
+  },
+  {
+   "f": 13261,
+   "s": "0000",
+   "e": "2400",
+   "n": "OCE | Tahiti Radio | E | Oc"
+  },
+  {
+   "f": 13261,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco Radio SP | E | Oc"
+  },
+  {
+   "f": 13264,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Volmet | E | Eu"
+  },
+  {
+   "f": 13264,
+   "s": "0000",
+   "e": "2400",
+   "n": "PNR | Albrook HFDL (ID11) | -HF | CAm"
+  },
+  {
+   "f": 13270,
+   "s": "0000",
+   "e": "2400",
+   "n": "THA | Hat Yai HFDL (ID6) | -HF | SEA"
+  },
+  {
+   "f": 13276,
+   "s": "0000",
+   "e": "2400",
+   "n": "HWA | Moloka'i HFDL (ID2) | -HF | Oc"
+  },
+  {
+   "f": 13276,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | Riverhead HFDL (ID4) | -HF | ENA"
+  },
+  {
+   "f": 13276,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco HFDL(ID1) | -HF | WNA"
+  },
+  {
+   "f": 13282,
+   "s": "0000",
+   "e": "2400",
+   "n": "HKG | Hongkong Volmet x15,x45 | E | FE"
+  },
+  {
+   "f": 13282,
+   "s": "0000",
+   "e": "2400",
+   "n": "J | Tokyo Volmet x10,x40 | E | FE"
+  },
+  {
+   "f": 13282,
+   "s": "0000",
+   "e": "2400",
+   "n": "NZL | Auckland Volmet x20,x50 | E | FE"
+  },
+  {
+   "f": 13288,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco Radio CEP | E | EOc"
+  },
+  {
+   "f": 13291,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | Gander Radio F | E | NAO"
+  },
+  {
+   "f": 13291,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio B | E | NAO"
+  },
+  {
+   "f": 13291,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio F | E | NAO"
+  },
+  {
+   "f": 13297,
+   "s": "0000",
+   "e": "2400",
+   "n": "TRD | Piarco Radio CAR-B | E | Car"
+  },
+  {
+   "f": 13297,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | New York Radio | E | Car"
+  },
+  {
+   "f": 13300,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco Radio CWP | E | WOc"
+  },
+  {
+   "f": 13303,
+   "s": "0000",
+   "e": "2400",
+   "n": "CNR | Canarias HFDL (ID17) | -HF | WAf"
+  },
+  {
+   "f": 13306,
+   "s": "0000",
+   "e": "2400",
+   "n": "AUS | Brisbane Radio | E | Oc"
+  },
+  {
+   "f": 13306,
+   "s": "1000",
+   "e": "2100",
+   "n": "AZR | Santa Maria Radio A | E | NAO"
+  },
+  {
+   "f": 13306,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | Gander Radio A | E | NAO"
+  },
+  {
+   "f": 13306,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio A | E | NAO"
+  },
+  {
+   "f": 13306,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio C | E | NAO"
+  },
+  {
+   "f": 13306,
+   "s": "0000",
+   "e": "2400",
+   "n": "ISL | Iceland Radio C | E | NAO"
+  },
+  {
+   "f": 13306,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | New York Radio | E | NAO"
+  },
+  {
+   "f": 13312,
+   "s": "0000",
+   "e": "2400",
+   "n": "BHR | Al Muharraq HFDL (ID15) | -HF | ME"
+  },
+  {
+   "f": 13312,
+   "s": "0000",
+   "e": "2400",
+   "n": "GUM | Agana Guam HFDL (ID16) | -HF | WOc"
+  },
+  {
+   "f": 13312,
+   "s": "0000",
+   "e": "2400",
+   "n": "HWA | Moloka'i HFDL (ID2) | -HF | Oc"
+  },
+  {
+   "f": 13315,
+   "s": "0000",
+   "e": "2400",
+   "n": "BOL | Santa Cruz HFDL (ID13) | -HF | SAm"
+  },
+  {
+   "f": 13321,
+   "s": "0000",
+   "e": "2400",
+   "n": "AFS | Johannesburg HFDL (ID8) | -HF | SAf"
+  },
+  {
+   "f": 13324,
+   "s": "0000",
+   "e": "2400",
+   "n": "HWA | Moloka'i HFDL (ID2) | -HF | Oc"
+  },
+  {
+   "f": 13339,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco Radio NP | E | NOc"
+  },
+  {
+   "f": 13342,
+   "s": "0000",
+   "e": "2400",
+   "n": "KOR | Seoul Muan HFDL (ID10) | -HF | FE"
+  },
+  {
+   "f": 13348,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | New York Radio | E | NAO"
+  },
+  {
+   "f": 13348,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco R. LDOC | E | Oc"
+  },
+  {
+   "f": 13351,
+   "s": "0000",
+   "e": "2400",
+   "n": "NZL | Auckland HFDL (ID5) | -HF | SOc"
+  },
+  {
+   "f": 13354,
+   "s": "0000",
+   "e": "2400",
+   "n": "AZR | Santa Maria Radio E | E | NAO"
+  },
+  {
+   "f": 13354,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | New York Radio | E | NAO"
+  },
+  {
+   "f": 13354,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco Radio CEP | E | EOc"
+  },
+  {
+   "f": 13357,
+   "s": "0000",
+   "e": "2400",
+   "n": "SEN | Dakar Radio | E | WAf"
+  },
+  {
+   "f": 13417,
+   "s": "1800",
+   "e": "0600",
+   "n": "F | FUG French Navy FSK | F | Eu"
+  },
+  {
+   "f": 13510,
+   "s": "1000",
+   "e": "2200",
+   "n": "CAN | CFH Halifax Radio | -TY | NAm"
+  },
+  {
+   "f": 13527,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker D | -CW | EEu"
+  },
+  {
+   "f": 13527,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker P | -CW | RUS"
+  },
+  {
+   "f": 13527,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker S | -CW | RUS"
+  },
+  {
+   "f": 13528,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker C | -CW | RUS"
+  },
+  {
+   "f": 13528,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker A | -CW | RUS"
+  },
+  {
+   "f": 13528,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker F | -CW | FE"
+  },
+  {
+   "f": 13528,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker K | -CW | FE"
+  },
+  {
+   "f": 13528,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker M | -CW | FE"
+  },
+  {
+   "f": 13560,
+   "s": "0000",
+   "e": "2400",
+   "n": "XUU | RFID devices"
+  },
+  {
+   "f": 13570,
+   "s": "1400",
+   "e": "2400",
+   "n": "USA | Radio Marti | S | CUB"
+  },
+  {
+   "f": 13585,
+   "s": "0000",
+   "e": "2400",
+   "n": "HOL | Radio Piepzender | NL | Eu"
+  },
+  {
+   "f": 13630,
+   "s": "1930",
+   "e": "2000",
+   "n": "CHN | China Radio Int. | P | EAf"
+  },
+  {
+   "f": 13640,
+   "s": "1900",
+   "e": "0300",
+   "n": "ALG | Ifrikya FM | A | CAf"
+  },
+  {
+   "f": 13670,
+   "s": "1900",
+   "e": "2000",
+   "n": "MDG | MWV Radio Feda | A | ME"
+  },
+  {
+   "f": 13690,
+   "s": "1859",
+   "e": "1958",
+   "n": "NZL | RNZ Pacific | E | Oc"
+  },
+  {
+   "f": 13740,
+   "s": "1900",
+   "e": "2000",
+   "n": "F | Radio France Int. | F | CAf"
+  },
+  {
+   "f": 13755,
+   "s": "0000",
+   "e": "2400",
+   "n": "HOL | SunDance Radio | NL | Eu"
+  },
+  {
+   "f": 13760,
+   "s": "1900",
+   "e": "2000",
+   "n": "KRE | Voice of Korea | S | Eu"
+  },
+  {
+   "f": 13780,
+   "s": "0000",
+   "e": "2400",
+   "n": "HOL | SunDance Radio | NL | Eu"
+  },
+  {
+   "f": 13800,
+   "s": "1935",
+   "e": "2005",
+   "n": "SWZ | Trans World Radio | LIN | COD"
+  },
+  {
+   "f": 13845,
+   "s": "1200",
+   "e": "2400",
+   "n": "USA | WWCR 3 Nashville, TN | E | NAm"
+  },
+  {
+   "f": 13845,
+   "s": "1300",
+   "e": "0100",
+   "n": "USA | WWCR 3 Nashville, TN | E | NAm"
+  },
+  {
+   "f": 13855,
+   "s": "1900",
+   "e": "0400",
+   "n": "ALG | Ifrikya FM | A | WAf"
+  },
+  {
+   "f": 13865,
+   "s": "0000",
+   "e": "2400",
+   "n": "HOL | Radio Piepzender | NL | Eu"
+  },
+  {
+   "f": 13865,
+   "s": "0000",
+   "e": "2400",
+   "n": "HOL | Radio Europa | NL | Eu"
+  },
+  {
+   "f": 13882,
+   "s": "1800",
+   "e": "1947",
+   "n": "D | DWD Pinneberg Met Fax | Eu"
+  },
+  {
+   "f": 13920,
+   "s": "1915",
+   "e": "2045",
+   "n": "AUS | VMC Charleville Met Fax | Oc"
+  },
+  {
+   "f": 13988,
+   "s": "0000",
+   "e": "2400",
+   "n": "J | JMH Japan Meteo Fax | FE"
+  },
+  {
+   "f": 14365,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | BAF Beijing Meteo Fax | FE"
+  },
+  {
+   "f": 14467,
+   "s": "0000",
+   "e": "2400",
+   "n": "D | DWD 2 Pinneberg RTTY | E | Eu"
+  },
+  {
+   "f": 14996,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | RWM Moscow | -TS | RUS"
+  },
+  {
+   "f": 15000,
+   "s": "0000",
+   "e": "2400",
+   "n": "HWA | WWVH Hawaii (f.ann.) | -TS | USA"
+  },
+  {
+   "f": 15000,
+   "s": "0000",
+   "e": "2400",
+   "n": "I | ItalCable | -TS | SEu"
+  },
+  {
+   "f": 15000,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | WWV Colorado (m.ann.) | -TS | USA"
+  },
+  {
+   "f": 15016,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | US Air Force Messages | E | NAm"
+  },
+  {
+   "f": 15025,
+   "s": "0000",
+   "e": "2400",
+   "n": "ISL | Reykjavik HFDL (ID3) | -HF | NAO"
+  },
+  {
+   "f": 15034,
+   "s": "1100",
+   "e": "0200",
+   "n": "CAN | Trenton Volmet | E | NAm"
+  },
+  {
+   "f": 15105,
+   "s": "0000",
+   "e": "2400",
+   "n": "HOL | SunDance Radio | NL | Eu"
+  },
+  {
+   "f": 15110,
+   "s": "0000",
+   "e": "2400",
+   "n": "HOL | SunDance Radio | NL | Eu"
+  },
+  {
+   "f": 15140,
+   "s": "1900",
+   "e": "2000",
+   "n": "CUB | Radio Habana Cuba | E | NAm"
+  },
+  {
+   "f": 15145,
+   "s": "0000",
+   "e": "2400",
+   "n": "HOL | SunDance Radio | NL | Eu"
+  },
+  {
+   "f": 15160,
+   "s": "1500",
+   "e": "2300",
+   "n": "USA | Radio Marti | S | CUB"
+  },
+  {
+   "f": 15180,
+   "s": "1800",
+   "e": "1100",
+   "n": "CHN | China National Radio | M | CHN"
+  },
+  {
+   "f": 15190,
+   "s": "0000",
+   "e": "2400",
+   "n": "B | Rádio Inconfidência | P | B"
+  },
+  {
+   "f": 15245,
+   "s": "1900",
+   "e": "2000",
+   "n": "KRE | Voice of Korea | S | Eu"
+  },
+  {
+   "f": 15300,
+   "s": "1900",
+   "e": "2000",
+   "n": "F | Radio France Int. | F | WAf"
+  },
+  {
+   "f": 15320,
+   "s": "1920",
+   "e": "2020",
+   "n": "IRN | IRIB Voice of I.R.Iran | E | SAf"
+  },
+  {
+   "f": 15340,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | CNR1 Jammer/Firedrake | M | FE"
+  },
+  {
+   "f": 15380,
+   "s": "1600",
+   "e": "2200",
+   "n": "USA | Radio Marti | S | CUB"
+  },
+  {
+   "f": 15390,
+   "s": "1800",
+   "e": "2000",
+   "n": "E | Radio Exterior España | S | Af"
+  },
+  {
+   "f": 15500,
+   "s": "1800",
+   "e": "2000",
+   "n": "E | Radio Exterior España | S | NAm"
+  },
+  {
+   "f": 15520,
+   "s": "1800",
+   "e": "2000",
+   "n": "E | Radio Exterior España | S | ME"
+  },
+  {
+   "f": 15555,
+   "s": "1358",
+   "e": "2200",
+   "n": "USA | WJHR Milton, FL (USB) | E | NAm"
+  },
+  {
+   "f": 15610,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | CNR1 Jammer/Firedrake | M | FE"
+  },
+  {
+   "f": 15615,
+   "s": "1915",
+   "e": "2045",
+   "n": "AUS | VMW Wiluna Met Fax | Oc"
+  },
+  {
+   "f": 15745,
+   "s": "0000",
+   "e": "2400",
+   "n": "HOL | SunDance Radio | NL | Eu"
+  },
+  {
+   "f": 15760,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | CNR1 Jammer/Firedrake | M | FE"
+  },
+  {
+   "f": 15770,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | WRMI Radio Miami Int. | E | ENA"
+  },
+  {
+   "f": 15785,
+   "s": "0000",
+   "e": "2400",
+   "n": "D | funklust DIGITAL | D | CEu"
+  },
+  {
+   "f": 15920,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | CNR1 Jammer/Firedrake | M | FE"
+  },
+  {
+   "f": 15959,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | NSS US Navy | -TY | NAm"
+  },
+  {
+   "f": 16024,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | BAF Beijing Meteo Fax | FE"
+  },
+  {
+   "f": 16123,
+   "s": "0000",
+   "e": "2400",
+   "n": "PTR | NAU US Navy | -TY | NAm"
+  },
+  {
+   "f": 16135,
+   "s": "1719",
+   "e": "0400",
+   "n": "HWA | KVM70 Fax Honolulu | Oc"
+  },
+  {
+   "f": 16213,
+   "s": "0000",
+   "e": "2400",
+   "n": "PTR | NAU US Navy | -TY | NAm"
+  },
+  {
+   "f": 16331,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker D | -CW | EEu"
+  },
+  {
+   "f": 16331,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker P | -CW | RUS"
+  },
+  {
+   "f": 16331,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker S | -CW | RUS"
+  },
+  {
+   "f": 16332,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker C | -CW | RUS"
+  },
+  {
+   "f": 16332,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker A | -CW | RUS"
+  },
+  {
+   "f": 16332,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker F | -CW | FE"
+  },
+  {
+   "f": 16332,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker K | -CW | FE"
+  },
+  {
+   "f": 16332,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker M | -CW | FE"
+  },
+  {
+   "f": 16420,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | VFF Iqaluit Radio | E | NAm"
+  },
+  {
+   "f": 16695,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | VFF Iqaluit Radio | -TY | NAm"
+  },
+  {
+   "f": 16804,
+   "s": "0000",
+   "e": "2400",
+   "n": "CAN | VFF Iqaluit Radio | -TY | NAm"
+  },
+  {
+   "f": 16808,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSV Tianjin Radio | -TY | FE"
+  },
+  {
+   "f": 16830,
+   "s": "0000",
+   "e": "2400",
+   "n": "GRC | SVO Olimpia Radio | -CW | SEu"
+  },
+  {
+   "f": 16851,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSQ Guangzhou Radio | -TY | FE"
+  },
+  {
+   "f": 16880,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSQ Guangzhou Radio | -TY | FE"
+  },
+  {
+   "f": 16886,
+   "s": "0000",
+   "e": "2400",
+   "n": "TUR | TAH Turk Radio Istanbul | -CW | ME"
+  },
+  {
+   "f": 16898,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSG Shanghai Radio | -TY | FE"
+  },
+  {
+   "f": 17132,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSV Tianjin Radio | -TY | FE"
+  },
+  {
+   "f": 17146,
+   "s": "1915",
+   "e": "2100",
+   "n": "CHL | CBV Valparaiso Met Fax | SAm"
+  },
+  {
+   "f": 17146,
+   "s": "1800",
+   "e": "2105",
+   "n": "USA | NMG Fax New Orleans | Car"
+  },
+  {
+   "f": 17151,
+   "s": "1840",
+   "e": "2215",
+   "n": "USA | NMC Fax Pt Reyes CA | WNA"
+  },
+  {
+   "f": 17238,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSV Tianjin Radio | -TY | FE"
+  },
+  {
+   "f": 17257,
+   "s": "0000",
+   "e": "2400",
+   "n": "TUR | TAH Turk Radio Istanbul | E | ME"
+  },
+  {
+   "f": 17269,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSV Tianjin Radio | M | FE"
+  },
+  {
+   "f": 17272,
+   "s": "0000",
+   "e": "2400",
+   "n": "TUR | TAH Turk Radio Istanbul | E | ME"
+  },
+  {
+   "f": 17293,
+   "s": "0000",
+   "e": "2400",
+   "n": "TUR | TAH Turk Radio Istanbul | E | ME"
+  },
+  {
+   "f": 17302,
+   "s": "0000",
+   "e": "2400",
+   "n": "I | Romaradio IAR | I | SEu"
+  },
+  {
+   "f": 17341,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSV Tianjin Radio | M | FE"
+  },
+  {
+   "f": 17392,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSV Tianjin Radio | M | FE"
+  },
+  {
+   "f": 17398,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSQ Guangzhou Radio | M | FE"
+  },
+  {
+   "f": 17525,
+   "s": "1730",
+   "e": "2230",
+   "n": "USA | WMLK Bethel, PA | E | Eu"
+  },
+  {
+   "f": 17540,
+   "s": "0000",
+   "e": "2400",
+   "n": "HOL | SunDance Radio | NL | Eu"
+  },
+  {
+   "f": 17600,
+   "s": "0700",
+   "e": "0200",
+   "n": "ALG | Ifrikya FM | A | CAf"
+  },
+  {
+   "f": 17715,
+   "s": "1900",
+   "e": "2100",
+   "n": "E | Radio Exterior España | S | SAm"
+  },
+  {
+   "f": 17715,
+   "s": "1800",
+   "e": "2000",
+   "n": "E | Radio Exterior España | S | SAm"
+  },
+  {
+   "f": 17720,
+   "s": "0700",
+   "e": "2000",
+   "n": "CHN | CNR1 DIGITAL | M | CHN"
+  },
+  {
+   "f": 17755,
+   "s": "1900",
+   "e": "2100",
+   "n": "E | Radio Exterior España | S | Af"
+  },
+  {
+   "f": 17790,
+   "s": "1500",
+   "e": "2130",
+   "n": "USA | PAB Radio Africa | E | SAm"
+  },
+  {
+   "f": 17825,
+   "s": "1400",
+   "e": "2100",
+   "n": "USA | Radio Marti | S | CUB"
+  },
+  {
+   "f": 17885,
+   "s": "0000",
+   "e": "2400",
+   "n": "HOL | SunDance Radio | NL | Eu"
+  },
+  {
+   "f": 17901,
+   "s": "0000",
+   "e": "2400",
+   "n": "PNR | Albrook HFDL (ID11) | -HF | CAm"
+  },
+  {
+   "f": 17904,
+   "s": "0000",
+   "e": "2400",
+   "n": "AUS | Brisbane Radio | E | Oc"
+  },
+  {
+   "f": 17904,
+   "s": "0000",
+   "e": "2400",
+   "n": "FJI | Nadi Radio | E | Oc"
+  },
+  {
+   "f": 17904,
+   "s": "0000",
+   "e": "2400",
+   "n": "NZL | Auckland Radio | E | Oc"
+  },
+  {
+   "f": 17904,
+   "s": "0000",
+   "e": "2400",
+   "n": "OCE | Tahiti Radio | E | Oc"
+  },
+  {
+   "f": 17904,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco Radio CWP | E | WOc"
+  },
+  {
+   "f": 17904,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco Radio SP | E | Oc"
+  },
+  {
+   "f": 17907,
+   "s": "0000",
+   "e": "2400",
+   "n": "TRD | Piarco Radio CAR-B | E | Car"
+  },
+  {
+   "f": 17907,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | New York Radio | E | Car"
+  },
+  {
+   "f": 17916,
+   "s": "0000",
+   "e": "2400",
+   "n": "BOL | Santa Cruz HFDL (ID13) | -HF | SAm"
+  },
+  {
+   "f": 17916,
+   "s": "0000",
+   "e": "2400",
+   "n": "NZL | Auckland Radio | E | Oc"
+  },
+  {
+   "f": 17916,
+   "s": "0000",
+   "e": "2400",
+   "n": "NZL | Auckland HFDL (ID5) | -HF | SOc"
+  },
+  {
+   "f": 17919,
+   "s": "0000",
+   "e": "2400",
+   "n": "ALS | Barrow HFDL (ID9) | -HF | NOc"
+  },
+  {
+   "f": 17919,
+   "s": "0000",
+   "e": "2400",
+   "n": "GUM | Agana Guam HFDL (ID16) | -HF | WOc"
+  },
+  {
+   "f": 17919,
+   "s": "0000",
+   "e": "2400",
+   "n": "HWA | Moloka'i HFDL (ID2) | -HF | Oc"
+  },
+  {
+   "f": 17919,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | Riverhead HFDL (ID4) | -HF | ENA"
+  },
+  {
+   "f": 17919,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco HFDL(ID1) | -HF | WNA"
+  },
+  {
+   "f": 17922,
+   "s": "0000",
+   "e": "2400",
+   "n": "AFS | Johannesburg HFDL (ID8) | -HF | SAf"
+  },
+  {
+   "f": 17925,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco R. LDOC | E | Oc"
+  },
+  {
+   "f": 17928,
+   "s": "0000",
+   "e": "2400",
+   "n": "CNR | Canarias HFDL (ID17) | -HF | WAf"
+  },
+  {
+   "f": 17928,
+   "s": "0000",
+   "e": "2400",
+   "n": "THA | Hat Yai HFDL (ID6) | -HF | SEA"
+  },
+  {
+   "f": 17934,
+   "s": "0000",
+   "e": "2400",
+   "n": "ALS | Barrow HFDL (ID9) | -HF | NOc"
+  },
+  {
+   "f": 17946,
+   "s": "0000",
+   "e": "2400",
+   "n": "IRL | Shannon Aeradio F | E | NAO"
+  },
+  {
+   "f": 17946,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | New York Radio | E | NAO"
+  },
+  {
+   "f": 17946,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco Radio NP | E | NOc"
+  },
+  {
+   "f": 17952,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | New York Radio | E | NAO"
+  },
+  {
+   "f": 17958,
+   "s": "0000",
+   "e": "2400",
+   "n": "KOR | Seoul Muan HFDL (ID10) | -HF | FE"
+  },
+  {
+   "f": 17967,
+   "s": "0000",
+   "e": "2400",
+   "n": "BHR | Al Muharraq HFDL (ID15) | -HF | ME"
+  },
+  {
+   "f": 17985,
+   "s": "0000",
+   "e": "2400",
+   "n": "ISL | Reykjavik HFDL (ID3) | -HF | NAO"
+  },
+  {
+   "f": 18235,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | BAF Beijing Meteo Fax | FE"
+  },
+  {
+   "f": 18925,
+   "s": "0000",
+   "e": "2400",
+   "n": "HOL | Radio Europa | NL | Eu"
+  },
+  {
+   "f": 18965,
+   "s": "0000",
+   "e": "2400",
+   "n": "HOL | SunDance Radio | NL | Eu"
+  },
+  {
+   "f": 19770,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSQ Guangzhou Radio | M | FE"
+  },
+  {
+   "f": 19770,
+   "s": "0000",
+   "e": "2400",
+   "n": "I | Romaradio IAR | I | SEu"
+  },
+  {
+   "f": 19779,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSQ Guangzhou Radio | M | FE"
+  },
+  {
+   "f": 19794,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSQ Guangzhou Radio | M | FE"
+  },
+  {
+   "f": 20000,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | WWV Colorado (m.ann.) | -TS | USA"
+  },
+  {
+   "f": 20047,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker D | -CW | EEu"
+  },
+  {
+   "f": 20047,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker P | -CW | RUS"
+  },
+  {
+   "f": 20047,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker S | -CW | RUS"
+  },
+  {
+   "f": 20048,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker C | -CW | RUS"
+  },
+  {
+   "f": 20048,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker A | -CW | RUS"
+  },
+  {
+   "f": 20048,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker F | -CW | FE"
+  },
+  {
+   "f": 20048,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker K | -CW | FE"
+  },
+  {
+   "f": 20048,
+   "s": "0000",
+   "e": "2400",
+   "n": "RUS | Channel Marker M | -CW | FE"
+  },
+  {
+   "f": 20469,
+   "s": "1915",
+   "e": "2045",
+   "n": "AUS | VMC Charleville Met Fax | Oc"
+  },
+  {
+   "f": 21490,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | CNR1 Jammer/Firedrake | M | CHN"
+  },
+  {
+   "f": 21490,
+   "s": "1700",
+   "e": "2000",
+   "n": "TWN | Sound of Hope | M | FE"
+  },
+  {
+   "f": 21610,
+   "s": "0000",
+   "e": "2400",
+   "n": "B | Radio Nacional Brasil | P | B"
+  },
+  {
+   "f": 21615,
+   "s": "0000",
+   "e": "2400",
+   "n": "HOL | SunDance Radio | NL | Eu"
+  },
+  {
+   "f": 21925,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | New York Radio | E | NAO"
+  },
+  {
+   "f": 21925,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco Radio NP | E | NOc"
+  },
+  {
+   "f": 21928,
+   "s": "0000",
+   "e": "2400",
+   "n": "ALS | Barrow HFDL (ID9) | -HF | NOc"
+  },
+  {
+   "f": 21928,
+   "s": "0000",
+   "e": "2400",
+   "n": "GUM | Agana Guam HFDL (ID16) | -HF | WOc"
+  },
+  {
+   "f": 21931,
+   "s": "0000",
+   "e": "2400",
+   "n": "KOR | Seoul Muan HFDL (ID10) | -HF | FE"
+  },
+  {
+   "f": 21931,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | Riverhead HFDL (ID4) | -HF | ENA"
+  },
+  {
+   "f": 21934,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco HFDL(ID1) | -HF | WNA"
+  },
+  {
+   "f": 21937,
+   "s": "0000",
+   "e": "2400",
+   "n": "ALS | Barrow HFDL (ID9) | -HF | NOc"
+  },
+  {
+   "f": 21937,
+   "s": "0000",
+   "e": "2400",
+   "n": "HWA | Moloka'i HFDL (ID2) | -HF | Oc"
+  },
+  {
+   "f": 21946,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | New York Radio | E | NAO"
+  },
+  {
+   "f": 21949,
+   "s": "0000",
+   "e": "2400",
+   "n": "AFS | Johannesburg HFDL (ID8) | -HF | SAf"
+  },
+  {
+   "f": 21949,
+   "s": "0000",
+   "e": "2400",
+   "n": "THA | Hat Yai HFDL (ID6) | -HF | SEA"
+  },
+  {
+   "f": 21955,
+   "s": "0000",
+   "e": "2400",
+   "n": "CNR | Canarias HFDL (ID17) | -HF | WAf"
+  },
+  {
+   "f": 21964,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | New York Radio | E | NAO"
+  },
+  {
+   "f": 21964,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco Radio CEP | E | EOc"
+  },
+  {
+   "f": 21964,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco R. LDOC | E | Oc"
+  },
+  {
+   "f": 21982,
+   "s": "0000",
+   "e": "2400",
+   "n": "BHR | Al Muharraq HFDL (ID15) | -HF | ME"
+  },
+  {
+   "f": 21985,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | New York Radio CAR-B | E | Car"
+  },
+  {
+   "f": 21985,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | San Francisco Radio CWP | E | WOc"
+  },
+  {
+   "f": 21997,
+   "s": "0000",
+   "e": "2400",
+   "n": "BOL | Santa Cruz HFDL (ID13) | -HF | SAm"
+  },
+  {
+   "f": 22442,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSV Tianjin Radio | -TY | FE"
+  },
+  {
+   "f": 22527,
+   "s": "1840",
+   "e": "2215",
+   "n": "USA | NMC Fax Pt Reyes CA | WNA"
+  },
+  {
+   "f": 22688,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSV Tianjin Radio | -TY | FE"
+  },
+  {
+   "f": 22696,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSV Tianjin Radio | M | FE"
+  },
+  {
+   "f": 22735,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSQ Guangzhou Radio | M | FE"
+  },
+  {
+   "f": 22735,
+   "s": "0000",
+   "e": "2400",
+   "n": "TUR | TAH Turk Radio Istanbul | E | ME"
+  },
+  {
+   "f": 22738,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSV Tianjin Radio | M | FE"
+  },
+  {
+   "f": 22753,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSQ Guangzhou Radio | M | FE"
+  },
+  {
+   "f": 22756,
+   "s": "0000",
+   "e": "2400",
+   "n": "I | Romaradio IAR | I | SEu"
+  },
+  {
+   "f": 22762,
+   "s": "0000",
+   "e": "2400",
+   "n": "TUR | TAH Turk Radio Istanbul | E | ME"
+  },
+  {
+   "f": 22783,
+   "s": "0000",
+   "e": "2400",
+   "n": "TUR | TAH Turk Radio Istanbul | E | ME"
+  },
+  {
+   "f": 22837,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSV Tianjin Radio | M | FE"
+  },
+  {
+   "f": 25000,
+   "s": "0000",
+   "e": "2400",
+   "n": "FIN | MIKES Espoo (1 W) | -TS | FIN"
+  },
+  {
+   "f": 25000,
+   "s": "0000",
+   "e": "2400",
+   "n": "USA | WWV Colorado (m.ann.) | -TS | USA"
+  },
+  {
+   "f": 25780,
+   "s": "0000",
+   "e": "2400",
+   "n": "HOL | SunDance Radio | NL | Eu"
+  },
+  {
+   "f": 25800,
+   "s": "0000",
+   "e": "2400",
+   "n": "DNK | World Music Radio | E | Eu"
+  },
+  {
+   "f": 26151,
+   "s": "0000",
+   "e": "2400",
+   "n": "CHN | XSV Tianjin Radio | M | FE"
+  },
+  {
+   "f": 26163,
+   "s": "0000",
+   "e": "2400",
+   "n": "GRC | SVO Olimpia Radio | -TY | SEu"
+  },
+  {
+   "f": 26172,
+   "s": "0000",
+   "e": "2400",
+   "n": "I | Romaradio IAR | I | SEu"
+  }
+ ]
+}

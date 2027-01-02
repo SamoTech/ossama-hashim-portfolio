@@ -1,0 +1,7 @@
+# Search engines and AI assistants are welcome to read and cite the lessons.
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+Sitemap: https://ossama-hashim.cv/tools/kdp-cover-fixer/sitemap.xml

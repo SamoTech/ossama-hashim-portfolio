@@ -1,0 +1,60 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /merchant
+Disallow: /invite
+
+# Traditional Search Engines (SEO)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# AI Answer Engines, Generative Engines & Shopping Agents (AEO / GEO / AIO / AXO)
+User-agent: Google-Extended
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+# Machine-readable AI & Agent Endpoints:
+# - https://pricehub-eg.web.app/llms.txt
+# - https://pricehub-eg.web.app/llms-full.txt
+# - https://pricehub-eg.web.app/agent-catalog.json
+# - https://pricehub-eg.web.app/brand-facts.json
+
+Sitemap: https://pricehub-eg.web.app/sitemap.xml

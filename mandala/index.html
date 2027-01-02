@@ -1,0 +1,538 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <script>(function(){if(location.hostname==='ossama-hashim.web.app'||location.hostname==='ossama-hashim.firebaseapp.com'){var p=location.pathname.replace(/^\/mandala/,'/apps/mandala-art');location.replace('https://ossama-hashim.cv'+p+location.search+location.hash);}})();</script>
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Mandala Art: Color Book — a relaxing mandala coloring app for Android, free to start with ads and optional in-app purchases. Color beautiful designs at your own pace. No account needed." />
+    <link rel="canonical" href="https://ossama-hashim.cv/apps/mandala-art/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Mandala Art: Color Book — Relaxing Mandala Coloring App for Android" />
+    <meta property="og:description" content="Mandala Art: Color Book — a relaxing mandala coloring app for Android, free to start with ads and optional in-app purchases. Color beautiful designs at your own pace. No account needed." />
+    <meta property="og:url" content="https://ossama-hashim.cv/apps/mandala-art/" />
+    <meta property="og:image" content="https://ossama-hashim.cv/og-mandala.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" /><meta property="og:image:alt" content="Mandala Art Color Book app icon" />
+    <meta property="og:site_name" content="Mandala Art: Color Book" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Mandala Art: Color Book — Relaxing Mandala Coloring App for Android" />
+    <meta name="twitter:description" content="Mandala Art: Color Book — a relaxing mandala coloring app for Android, free to start with ads and optional in-app purchases. Color beautiful designs at your own pace. No account needed." />
+    <meta name="twitter:image" content="https://ossama-hashim.cv/og-mandala.jpg" />
+    <meta name="twitter:image:alt" content="Mandala Art Color Book app icon" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Mandala Art: Color Book",
+        "operatingSystem": "Android",
+        "applicationCategory": "EntertainmentApplication",
+        "description": "Mandala Art: Color Book — a relaxing mandala coloring app for Android, free to start with ads and optional in-app purchases. Color beautiful designs at your own pace. No account needed.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "author": {
+          "@type": "Person",
+          "name": "Ossama Hashim"
+        },
+        "installUrl": "https://play.google.com/store/apps/details?id=com.samotech.mandalaart",
+        "url": "https://ossama-hashim.cv/apps/mandala-art/"
+      }
+    </script>
+    <link rel="icon" href="icon-512.png" />
+    <title>Mandala Art: Color Book — Relaxing Mandala Coloring App for Android</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #faf6ee;
+        --bg-soft: #f3ecdd;
+        --surface: #ffffff;
+        --ink: #241a20;
+        --ink-soft: #5d4f57;
+        --line: #e3d7c3;
+        --gold: #7c5612;
+        --gold-bright: #c9962e;
+        --plum: #6d2a7a;
+        --chip-dark: #17121b;
+        --chip-dark-ink: #f4ecd9;
+        --footer-bg: #17121b;
+        --footer-ink: #efe6d2;
+        --footer-soft: #b9ab94;
+        --shadow: 0 18px 44px rgba(58, 38, 12, 0.16);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #131013;
+          --bg-soft: #1b161c;
+          --surface: #211a24;
+          --ink: #f3ead9;
+          --ink-soft: #c4b6a4;
+          --line: #3a2f3d;
+          --gold: #dfae54;
+          --gold-bright: #eebd6a;
+          --plum: #c99bd8;
+          --chip-dark: #0d0a10;
+          --chip-dark-ink: #f4ecd9;
+          --footer-bg: #0d0a10;
+          --footer-ink: #efe6d2;
+          --footer-soft: #a2937d;
+          --shadow: 0 18px 44px rgba(0, 0, 0, 0.5);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Outfit", system-ui, sans-serif;
+        font-size: 17px;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+      button, [role="button"], a.btn, summary { min-height: 2.75rem; }
+      img { max-width: 100%; display: block; }
+      .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+      h1, h2, .serif { font-family: "Playfair Display", Georgia, serif; }
+
+      /* ---------- Hero ---------- */
+      .hero { padding: 44px 0 8px; text-align: center; }
+      .hero-icon {
+        width: 118px; height: 118px; margin: 0 auto 18px;
+        border-radius: 26px; box-shadow: var(--shadow);
+      }
+      .hero h1 { font-size: clamp(2.6rem, 7vw, 4.2rem); margin: 0 0 6px; font-weight: 700; letter-spacing: 0.01em; }
+      .hero .tagline {
+        font-family: "Playfair Display", Georgia, serif; font-style: italic;
+        font-size: clamp(1.15rem, 3vw, 1.5rem); color: var(--gold);
+        margin: 0 auto 14px; max-width: 640px;
+      }
+      .hero .lede { color: var(--ink-soft); max-width: 620px; margin: 0 auto 26px; }
+      .play-btn {
+        display: inline-flex; align-items: center; gap: 12px;
+        background: #17121b; color: #f7f1e3; text-decoration: none;
+        padding: 10px 22px 10px 18px; border-radius: 12px;
+        border: 1px solid rgba(201, 150, 46, 0.55);
+        transition: transform 0.15s ease, box-shadow 0.15s ease;
+      }
+      .play-btn:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(23, 18, 27, 0.35); }
+      .play-btn .small { display: block; font-size: 0.68rem; letter-spacing: 0.08em; text-transform: uppercase; line-height: 1.2; color: #cbbd9d; text-align: left; }
+      .play-btn .big { display: block; font-size: 1.22rem; font-weight: 600; line-height: 1.15; text-align: left; }
+      .facts {
+        display: flex; flex-wrap: wrap; gap: 8px; justify-content: center;
+        margin: 22px auto 34px; padding: 0; list-style: none;
+      }
+      .facts li {
+        border: 1px solid var(--line); background: var(--surface);
+        border-radius: 999px; padding: 5px 14px; font-size: 0.88rem; color: var(--ink-soft);
+      }
+      .facts li strong { color: var(--ink); font-weight: 600; }
+      .feature-graphic {
+        border-radius: 18px; box-shadow: var(--shadow);
+        margin: 0 auto; width: 100%;
+      }
+
+      /* ---------- Sections ---------- */
+      section { padding: 52px 0 8px; }
+      .section-head { text-align: center; max-width: 640px; margin: 0 auto 28px; }
+      .section-head h2 { font-size: clamp(1.8rem, 4.5vw, 2.5rem); margin: 0 0 8px; font-weight: 600; }
+      .section-head p { color: var(--ink-soft); margin: 0; }
+
+      .shots {
+        display: grid; gap: 18px;
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      }
+      figure.shot { margin: 0; }
+      .shot button {
+        padding: 0; border: 1px solid var(--line); background: var(--surface);
+        border-radius: 16px; overflow: hidden; cursor: zoom-in; width: 100%;
+        box-shadow: 0 6px 18px rgba(58, 38, 12, 0.08);
+      }
+      .shot img { width: 100%; height: auto; }
+      .shot figcaption { text-align: center; font-size: 0.9rem; color: var(--ink-soft); padding-top: 8px; }
+
+      .features {
+        display: grid; gap: 14px;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      }
+      .feature {
+        background: var(--surface); border: 1px solid var(--line);
+        border-radius: 14px; padding: 20px 20px 16px;
+      }
+      .feature .ico {
+        width: 42px; height: 42px; border-radius: 50%;
+        background: var(--bg-soft); color: var(--gold);
+        display: flex; align-items: center; justify-content: center; margin-bottom: 10px;
+      }
+      .feature h3 { margin: 0 0 6px; font-size: 1.08rem; font-weight: 600; }
+      .feature p { margin: 0; color: var(--ink-soft); font-size: 0.96rem; }
+
+      .about { max-width: 720px; margin: 0 auto; }
+      .about p { color: var(--ink-soft); }
+      .about p:first-of-type { font-size: 1.12rem; color: var(--ink); }
+
+      .cta-band {
+        margin: 56px 0 0; background: var(--bg-soft);
+        border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+        padding: 44px 0; text-align: center;
+      }
+      .cta-band h2 { margin: 0 0 8px; font-size: clamp(1.7rem, 4vw, 2.3rem); font-weight: 600; }
+      .cta-band p { color: var(--ink-soft); margin: 0 auto 22px; max-width: 520px; }
+
+      /* ---------- Footer + badges ---------- */
+      footer { background: var(--footer-bg); color: var(--footer-ink); margin-top: 0; padding: 44px 0 30px; }
+      footer .badges-title {
+        text-align: center; font-size: 0.8rem; letter-spacing: 0.22em;
+        text-transform: uppercase; color: var(--footer-soft); margin: 0 0 20px;
+      }
+      .badges {
+        display: flex; flex-wrap: wrap; gap: 10px; justify-content: center;
+        max-width: 980px; margin: 0 auto;
+      }
+      .badge {
+        display: inline-flex; flex-direction: column; justify-content: center;
+        border-radius: 9px; padding: 7px 14px 8px; line-height: 1.15;
+        min-height: 44px;
+      }
+      .badge .b-kicker { font-size: 0.56rem; letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.75; white-space: nowrap; }
+      .badge .b-name { font-size: 0.92rem; font-weight: 700; white-space: nowrap; }
+      .badge .b-name .up { font-weight: 500; font-size: 0.78rem; opacity: 0.85; }
+      .badge.dark { background: #241b2e; color: #f4ecd9; border: 1px solid #3d2f4d; }
+      .badge.light { background: #f6efdf; color: #241a20; border: 1px solid #d9c9a6; }
+      .badge.gold { background: #8a6414; color: #fdf6e0; border: 1px solid #a97a1f; }
+      .badge.green { background: #0e7a4f; color: #eafff3; border: 1px solid #0e7a4f; }
+      .footer-links {
+        display: flex; flex-wrap: wrap; gap: 6px 26px; justify-content: center;
+        margin: 34px 0 10px; padding: 22px 0 0; border-top: 1px solid rgba(239, 230, 210, 0.16);
+      }
+      .footer-links a {
+        color: var(--footer-ink); text-decoration: none; font-size: 0.95rem;
+        display: inline-flex; align-items: center; min-height: 2rem; padding: 2px 4px;
+      }
+      .footer-links a:hover { color: var(--gold-bright); text-decoration: underline; }
+      .fineprint { text-align: center; color: var(--footer-soft); font-size: 0.85rem; margin: 6px 0 0; }
+      .fineprint a { color: var(--footer-soft); }
+
+      /* ---------- Lightbox ---------- */
+      .lightbox {
+        position: fixed; inset: 0; background: rgba(10, 7, 12, 0.92);
+        display: none; align-items: center; justify-content: center; z-index: 50; padding: 18px;
+      }
+      .lightbox.open { display: flex; }
+      .lightbox img { max-height: 88vh; max-width: min(92vw, 430px); border-radius: 14px; }
+      .lightbox .close {
+        position: absolute; top: 14px; right: 14px; width: 44px; height: 44px;
+        border-radius: 50%; border: 1px solid rgba(255,255,255,0.35);
+        background: rgba(255,255,255,0.08); color: #fff; font-size: 1.3rem; cursor: pointer;
+      }
+      .lightbox .cap { position: absolute; bottom: 16px; left: 0; right: 0; text-align: center; color: #e9dfc9; font-size: 0.95rem; padding: 0 16px; }
+
+      @media (max-width: 560px) {
+        .shots { grid-template-columns: repeat(2, 1fr); }
+        section { padding-top: 40px; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        .play-btn { transition: none; }
+      }
+    </style>
+  <script>(function hubChoice(id) {
+  if (window.__ohUnifiedGa) return;
+  window.__ohUnifiedGa = 1;
+  const key = 'oh.hub.analytics.v1';
+  const allowed = () => {
+    try { return localStorage.getItem(key) === 'yes'; } catch { return false; }
+  };
+  window.dataLayer = window.dataLayer || [];
+  if (!window.gtag) window.gtag = function(){ window.dataLayer.push(arguments); };
+  const tag = window.gtag;
+  if (!window.__ohConsentDefault) {
+    window.__ohConsentDefault = 1;
+    tag('consent', 'default', {ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',functionality_storage:'granted',security_storage:'granted',wait_for_update:500});
+    tag('set', 'ads_data_redaction', true);
+    tag('set', 'url_passthrough', true);
+    if (allowed()) tag('consent', 'update', { analytics_storage: 'granted' });
+  }
+  const keepParams = ['utm_source','utm_medium','utm_campaign','utm_term','utm_content','gclid','fbclid','msclkid'];
+  const cleanParams = new URLSearchParams();
+  const rawParams = new URLSearchParams(location.search);
+  for (const p of keepParams) {
+    const v = rawParams.get(p);
+    if (v) cleanParams.set(p, v);
+  }
+  const cleanSearch = cleanParams.toString();
+  const cleanLocation = location.origin + location.pathname + (cleanSearch ? '?' + cleanSearch : '');
+  let cleanReferrer = '';
+  try {
+    if (document.referrer) {
+      const ref = new URL(document.referrer);
+      if (ref.protocol === 'http:' || ref.protocol === 'https:') cleanReferrer = ref.origin + '/';
+    }
+  } catch {}
+  tag('js', new Date());
+  tag('config', id, { cookie_prefix:'oh', cookie_domain:'none', cookie_path:'/',
+    allow_google_signals:false, allow_ad_personalization_signals:false,
+    page_location:cleanLocation, page_referrer:cleanReferrer, send_page_view:true });
+  if (!document.querySelector('script[src*="googletagmanager.com/gtag/js"]')) {
+    const js = document.createElement('script');
+    js.async = true;
+    js.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+    document.head.append(js);
+  }
+  document.addEventListener('click', e => {
+    const a = e.target.closest?.('a[href]');
+    if (!a || a.hasAttribute('data-event') || a.hasAttribute('data-outbound-retailer')) return;
+    const target = new URL(a.href, location.href);
+    const host = target.hostname, path = target.pathname;
+    const local = target.origin === location.origin;
+    let event;
+    if (['www.amazon.com','amazon.com'].includes(host)) event = 'amazon_click';
+    else if (host === 'play.google.com' && path === '/store/apps/details') event = 'play_click';
+    else if (host === 'play.google.com' && path.startsWith('/apps/testing/')) event = 'tester_join_click';
+    else if (host === 'github.com') event = 'github_click';
+    else if (local && path.startsWith('/downloads/') && /\.zip$/i.test(path)) event = 'zip_download';
+    else if (local && /\.pdf$/i.test(path)) event = 'sample_download';
+    else if (local && path.startsWith('/books/claude-skills-for-small-business') &&
+      !location.pathname.startsWith('/books/claude-skills-for-small-business')) event = 'book_cta_click';
+    if (!event) return;
+    const attr = s => /^[a-z0-9._-]{1,72}$/i.test(s || '') ? s : undefined;
+    const asin = path.match(/\/dp\/([A-Z0-9]{10})(?:\/|$)/)?.[1];
+    tag('event', event, {link_domain:host, position:attr(a.dataset.position),
+      action_type:event, placement:attr(a.dataset.position) || 'page',
+      product_type:event === 'amazon_click' ? 'book' : event === 'play_click' ? 'app' : 'resource',
+      product_id:attr(a.dataset.product || asin || (host === 'play.google.com' && target.searchParams.get('id')))});
+  }, true);
+  let box;
+  function sync() {
+    const yes = allowed();
+    if (box) box.checked = yes;
+    tag('consent', 'update', { analytics_storage: yes ? 'granted' : 'denied' });
+    if (!yes) {
+      for (const name of ['_oh', '_oh_' + id.slice(2), 'oh_ga', 'oh_ga_' + id.slice(2)]) {
+        document.cookie = name + '=; Path=/; Max-Age=0; Secure; SameSite=Lax';
+      }
+    }
+  }
+  document.addEventListener('DOMContentLoaded', () => {
+    // Mandala and Keep render their own choice UI writing the same key.
+    if (/^\/apps\/(mandala-art|keep-or-cancel)(\/|$)/.test(location.pathname)) return;
+    const label = document.createElement('label');
+    label.id = 'hub-analytics-choice';
+    label.style.cssText = 'display:block;background:white;color:#18232f;padding:14px;font:16px/1.6 system-ui;text-align:center';
+    box = document.createElement('input');
+    box.type = 'checkbox';
+    box.checked = allowed();
+    label.append(box, document.documentElement.lang.startsWith('ar')
+      ? ' أوافق على ملفات ارتباط Google Analytics لقياس الزيارات والنقرات في صفحات المنصة المشتركة. من غير موافقة، بتتحسب زيارات مجمعة مجهولة من غير ملفات ارتباط. أقدر ألغي اختياري هنا.'
+      : ' Allow Google Analytics cookies to measure visits and clicks on shared Hub pages. Without consent, only anonymous aggregate visits are counted without cookies. Uncheck here to withdraw.');
+    document.body.append(label);
+    box.onchange = () => {
+      try { localStorage.setItem(key, box.checked ? 'yes' : 'no'); }
+      catch { box.checked = false; }
+      sync();
+      dispatchEvent(new CustomEvent('oh-consent'));
+    };
+  }, { once:true });
+  addEventListener('storage', e => { if (!e.key || e.key === key) sync(); });
+  addEventListener('oh-consent', sync);
+})("G-Q0JDCHJVJL");</script></head>
+  <body>
+    <main>
+      <!-- ================= HERO ================= -->
+      <div class="wrap">
+        <div class="hero">
+          <img class="hero-icon" src="icon-512.png" alt="Mandala Art: Color Book app icon — a gold mandala on black" width="512" height="512" />
+          <h1>Mandala Art: Color Book</h1>
+          <p class="tagline">Relaxing mandala coloring — color beautiful designs at your own pace, free to start.</p>
+          <p class="lede">
+            Find your calm, one color at a time. Pick a mandala, choose your colors, and color
+            with no timers and no pressure — a quiet few minutes in a busy day, whenever you need them.
+          </p>
+          <a class="play-btn" href="https://play.google.com/store/apps/details?id=com.samotech.mandalaart" target="_blank" rel="noopener" aria-label="Get Mandala Art: Color Book on Google Play">
+            <svg width="26" height="28" viewBox="0 0 24 26" aria-hidden="true"><path fill="#00d2ff" d="M2.6 1.8 13 13 2.6 24.2c-.37-.33-.6-.9-.6-1.7V3.5c0-.8.23-1.37.6-1.7Z"/><path fill="#ffe600" d="m16.4 9.6-3.4 3.4L2.9 1.6c.27-.2.66-.24 1.14.02l12.36 7Z"/><path fill="#ff3a44" d="M16.4 16.4 4.04 24.4c-.48.26-.87.22-1.14.02L13 13l3.4 3.4Z"/><path fill="#00f076" d="m20.7 10.3-4.3 2.7-3.4-3.4 3.4-3.4 4.3 2.7c1 .64 1 1.12 0 1.76Z" transform="translate(0 .6)"/></svg>
+            <span><span class="small">Get it on</span><span class="big">Google Play</span></span>
+          </a>
+          <ul class="facts">
+            <li><strong>Free to start</strong> · ads &amp; optional in-app purchases</li>
+            <li><strong>No account</strong> required</li>
+            <li>For <strong>Android</strong> phones &amp; tablets</li>
+            <li>Art &amp; Design · Mindful coloring</li>
+          </ul>
+          <img class="feature-graphic" src="real_feature_graphic_1024x500.png" alt="Mandala Art: Color Book before and after: an uncolored mandala outline beside the same mandala colored in teal, purple, pink and gold" width="1024" height="500" / loading="lazy" decoding="async">
+        </div>
+      </div>
+
+      <!-- ================= SCREENSHOTS ================= -->
+      <section aria-labelledby="shots-h">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 id="shots-h">Inside the app</h2>
+            <p>Real screens from Mandala Art: Color Book — tap any screenshot to see it up close.</p>
+          </div>
+          <div class="shots">
+            <figure class="shot">
+              <button type="button" data-cap="Explore — browse the Mandala Gallery and find your next design"><img src="shot-01.jpg" alt="Mandala Gallery screen with search, filter chips and a colorful floral mandala" loading="lazy" /></button>
+              <figcaption>Explore the gallery</figcaption>
+            </figure>
+            <figure class="shot">
+              <button type="button" data-cap="Home — Daily Challenge, your streak and categories, all above the fold"><img src="shot-02.jpg" alt="Mandala Art: Color Book home screen with daily challenge and categories" loading="lazy" /></button>
+              <figcaption>Home &amp; daily challenge</figcaption>
+            </figure>
+            <figure class="shot">
+              <button type="button" data-cap="The coloring editor — pick a design and start with a blank canvas"><img src="shot-03.jpg" alt="Coloring editor showing an uncolored mandala ready to start" loading="lazy" /></button>
+              <figcaption>Start coloring</figcaption>
+            </figure>
+            <figure class="shot">
+              <button type="button" data-cap="The coloring editor — your finished mandala in your own colors"><img src="shot-04.jpg" alt="Coloring editor showing a fully colored mandala" loading="lazy" /></button>
+              <figcaption>Make it yours</figcaption>
+            </figure>
+            <figure class="shot">
+              <button type="button" data-cap="Before &amp; after — watch your mandala come to life side by side"><img src="shot-05.jpg" alt="Split before-and-after view of a mandala being colored" loading="lazy" /></button>
+              <figcaption>Before &amp; after</figcaption>
+            </figure>
+            <figure class="shot">
+              <button type="button" data-cap="Color by Number — follow the numbers for a guided, relaxing color session"><img src="shot-06.jpg" alt="Color by number mode with numbered mandala regions and a color palette" loading="lazy" /></button>
+              <figcaption>Color by number</figcaption>
+            </figure>
+            <figure class="shot">
+              <button type="button" data-cap="Mandala Maker Studio — craft your own original symmetrical mandalas and color them right away"><img src="shot-07.jpg" alt="Mandala Maker Studio screen with a freshly generated symmetrical mandala" loading="lazy" /></button>
+              <figcaption>Mandala Maker Studio</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= FEATURES ================= -->
+      <section aria-labelledby="feat-h">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 id="feat-h">What you get</h2>
+            <p>Everything in Mandala Art: Color Book is made for slow moments — on the train, before bed, or whenever you need to switch off.</p>
+          </div>
+          <div class="features">
+            <div class="feature">
+              <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><circle cx="12" cy="12" r="7.5" stroke-dasharray="3.5 3"/><circle cx="12" cy="12" r="10.2" stroke-dasharray="2 4"/></svg></div>
+              <h3>Beautiful mandala designs</h3>
+              <p>Geometric, floral, and intricate patterns to color — new designs and levels are added regularly.</p>
+            </div>
+            <div class="feature">
+              <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/><circle cx="12" cy="12" r="3.4"/></svg></div>
+              <h3>Color at your own pace</h3>
+              <p>A simple, smooth coloring experience that feels good on any phone. No timers, no pressure, no account needed.</p>
+            </div>
+            <div class="feature">
+              <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2Z"/><path d="M17 21v-8H7v8M7 3v5h8"/></svg></div>
+              <h3>Save your artwork</h3>
+              <p>Finished pieces are saved on your device, so you can come back to your collection anytime.</p>
+            </div>
+            <div class="feature">
+              <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5v13Z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></div>
+              <h3>Mandala Journey</h3>
+              <p>Follow your progress and unlock new designs and levels as you color your way along the journey.</p>
+            </div>
+            <div class="feature">
+              <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div>
+              <h3>Ambient music</h3>
+              <p>Optional ambient music while you color, for an even calmer session.</p>
+            </div>
+            <div class="feature">
+              <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2.7 14.9 8.6 21.4 9.5 16.7 14.1 17.8 20.6 12 17.5 6.2 20.6 7.3 14.1 2.6 9.5 9.1 8.6Z"/></svg></div>
+              <h3>ZEN invite code</h3>
+              <p>Invite friends with your ZEN invite code and earn bonus coins as you both color.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= ABOUT ================= -->
+      <section aria-labelledby="about-h">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 id="about-h">About Mandala Art: Color Book</h2>
+          </div>
+          <div class="about">
+            <p>Find your calm, one color at a time.</p>
+            <p>
+              Mandala Art: Color Book is a relaxing coloring app for anyone who wants a quiet few minutes in a busy day — free to start, with ads and optional in-app purchases.
+              Pick a mandala, choose your colors, and color at your own pace — no timers, no pressure, no account needed.
+            </p>
+            <p>
+              Made for slow moments: on the train, before bed, or whenever you need to switch off and make
+              something beautiful.
+            </p>
+            <p>Free to start, with ads and optional in-app purchases. New designs and levels are added regularly.</p>
+            <p>Download Mandala Art: Color Book and make each mandala your own.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= CTA ================= -->
+      <div class="cta-band">
+        <div class="wrap">
+          <h2>Make each mandala your own</h2>
+          <p>Download Mandala Art: Color Book on Google Play — free to start, with ads and optional in-app purchases — and start coloring in under a minute.</p>
+          <a class="play-btn" href="https://play.google.com/store/apps/details?id=com.samotech.mandalaart" target="_blank" rel="noopener" aria-label="Get Mandala Art: Color Book on Google Play">
+            <svg width="26" height="28" viewBox="0 0 24 26" aria-hidden="true"><path fill="#00d2ff" d="M2.6 1.8 13 13 2.6 24.2c-.37-.33-.6-.9-.6-1.7V3.5c0-.8.23-1.37.6-1.7Z"/><path fill="#ffe600" d="m16.4 9.6-3.4 3.4L2.9 1.6c.27-.2.66-.24 1.14.02l12.36 7Z"/><path fill="#ff3a44" d="M16.4 16.4 4.04 24.4c-.48.26-.87.22-1.14.02L13 13l3.4 3.4Z"/><path fill="#00f076" d="m20.7 10.3-4.3 2.7-3.4-3.4 3.4-3.4 4.3 2.7c1 .64 1 1.12 0 1.76Z" transform="translate(0 .6)"/></svg>
+            <span><span class="small">Get it on</span><span class="big">Google Play</span></span>
+          </a>
+        </div>
+      </div>
+    </main>
+
+    <!-- ================= FOOTER + LAUNCH BADGES ================= -->
+    <footer>
+      <div class="wrap">
+        <p class="badges-title">Launched &amp; featured on</p>
+        <div class="badges" aria-label="Launch platform badges">
+          <span class="badge dark"><span class="b-kicker">Launched on</span><span class="b-name">TrueLaunch</span></span>
+        </div>
+
+        <nav class="footer-links" aria-label="Footer">
+          <a href="https://play.google.com/store/apps/details?id=com.samotech.mandalaart" target="_blank" rel="noopener">Google Play</a>
+          <a href="https://samotech-mandala-art.web.app/privacy.html" target="_blank" rel="noopener">Privacy Policy</a>
+          <a href="https://samotech-mandala-art.web.app/terms.html" target="_blank" rel="noopener">Terms of Service</a>
+          <a href="https://samotech-mandala-art.web.app/support.html" target="_blank" rel="noopener">Support</a>
+          <a href="mailto:support@ossama-hashim.cv">support@ossama-hashim.cv</a>
+        </nav>
+        <p class="fineprint">© 2026 Ossama Hashim · Mandala Art: Color Book for Android · Google Play is a trademark of Google LLC.</p>
+      </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot viewer">
+      <button class="close" id="lb-close" aria-label="Close">×</button>
+      <img id="lb-img" alt="" / loading="lazy" decoding="async">
+      <p class="cap" id="lb-cap"></p>
+    </div>
+
+    <script>
+      (function () {
+        var lb = document.getElementById('lightbox');
+        var lbImg = document.getElementById('lb-img');
+        var lbCap = document.getElementById('lb-cap');
+        function open(btn) {
+          var img = btn.querySelector('img');
+          lbImg.src = img.src;
+          lbImg.alt = img.alt;
+          lbCap.textContent = btn.getAttribute('data-cap') || img.alt;
+          lb.classList.add('open');
+          document.getElementById('lb-close').focus();
+        }
+        function close() {
+          lb.classList.remove('open');
+          lbImg.removeAttribute('src');
+        }
+        document.querySelectorAll('.shot button').forEach(function (btn) {
+          btn.addEventListener('click', function () { open(btn); });
+        });
+        document.getElementById('lb-close').addEventListener('click', close);
+        lb.addEventListener('click', function (e) { if (e.target === lb) close(); });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+      })();
+    </script>
+  </body>
+</html>

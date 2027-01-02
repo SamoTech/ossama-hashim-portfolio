@@ -1,0 +1,7 @@
+User-Agent: *
+Allow: /
+Disallow: /compare
+Disallow: /search
+Disallow: /api/
+
+Sitemap: https://ossama-hashim.cv/tools/repo-registry/sitemap.xml

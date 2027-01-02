@@ -1,0 +1,21 @@
+{
+  "name": "Mandala Art – Mindful Android Coloring Studio (Rated 3+)",
+  "short_name": "Mandala Art",
+  "description": "Mindful Android coloring studio (Rated 3+) with Symmetry Fill, Shimmer Pearl Finish, Daily Streaks, 4 ambient soundscapes, 13 languages, local Room/SQLite My Art saving, and zero login.",
+  "start_url": "/apps/mandala-art/",
+  "display": "standalone",
+  "background_color": "#0d0a14",
+  "theme_color": "#0d0a14",
+  "icons": [
+    {
+      "src": "/apps/mandala-art/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/apps/mandala-art/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

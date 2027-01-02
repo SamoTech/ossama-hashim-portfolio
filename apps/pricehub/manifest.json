@@ -1,0 +1,30 @@
+{
+  "name": "PriceHub Egypt",
+  "short_name": "PriceHub",
+  "description": "منصة مصرية متخصصة في مقارنة الأسعار النقدية (الكاش) للموبايلات والإلكترونيات والأجهزة المنزلية بالجنيه المصري.",
+  "start_url": "/apps/pricehub/",
+  "display": "standalone",
+  "background_color": "#f8faf9",
+  "theme_color": "#065f46",
+  "icons": [
+    {
+      "src": "/apps/pricehub/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/apps/pricehub/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/apps/pricehub/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "lang": "ar",
+  "dir": "rtl"
+}

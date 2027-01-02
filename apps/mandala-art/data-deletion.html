@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f4efe4" />
+  <title>Data &amp; Deletion Requests – Mandala Art Android App</title>
+  <meta name="description" content="Instructions to delete local Mandala Art v446.0 drawings in My Art, reset local coins/streaks, clear Android storage, manage Auto Backups, or submit a privacy request to SamoTech." />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:site_name" content="Mandala Art by SamoTech" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ossama-hashim.cv/apps/mandala-art/data-deletion" />
+  <meta property="og:title" content="Data &amp; Deletion Requests – Mandala Art Android App" />
+  <meta property="og:description" content="Clear local Mandala Art data on Android, manage backups, or email a privacy/deletion request directly to SamoTech." />
+  <meta property="og:image" content="https://ossama-hashim.cv/apps/mandala-art/assets/mandala-og.jpg" />
+  <meta property="og:image:secure_url" content="https://ossama-hashim.cv/apps/mandala-art/assets/mandala-og.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Mandala Art Android coloring studio — Data &amp; Deletion Requests" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Data &amp; Deletion Requests – Mandala Art Android App" />
+  <meta name="twitter:description" content="How to delete local My Art drawings on Android, clear storage, manage backups, or email a privacy request." />
+  <meta name="twitter:image" content="https://ossama-hashim.cv/apps/mandala-art/assets/mandala-og.jpg" />
+  <link rel="canonical" href="https://ossama-hashim.cv/apps/mandala-art/data-deletion" />
+  <link rel="manifest" href="/apps/mandala-art/manifest.webmanifest" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/apps/mandala-art/assets/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apps/mandala-art/assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="/apps/mandala-art/theme.css?v=20261116c" />
+<script>(function hubChoice(id) {
+  if (window.__ohUnifiedGa) return;
+  window.__ohUnifiedGa = 1;
+  const key = 'oh.hub.analytics.v1';
+  const allowed = () => {
+    try { return localStorage.getItem(key) === 'yes'; } catch { return false; }
+  };
+  window.dataLayer = window.dataLayer || [];
+  if (!window.gtag) window.gtag = function(){ window.dataLayer.push(arguments); };
+  const tag = window.gtag;
+  if (!window.__ohConsentDefault) {
+    window.__ohConsentDefault = 1;
+    tag('consent', 'default', {ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',functionality_storage:'granted',security_storage:'granted',wait_for_update:500});
+    tag('set', 'ads_data_redaction', true);
+    tag('set', 'url_passthrough', true);
+    if (allowed()) tag('consent', 'update', { analytics_storage: 'granted' });
+  }
+  const keepParams = ['utm_source','utm_medium','utm_campaign','utm_term','utm_content','gclid','fbclid','msclkid'];
+  const cleanParams = new URLSearchParams();
+  const rawParams = new URLSearchParams(location.search);
+  for (const p of keepParams) {
+    const v = rawParams.get(p);
+    if (v) cleanParams.set(p, v);
+  }
+  const cleanSearch = cleanParams.toString();
+  const cleanLocation = location.origin + location.pathname + (cleanSearch ? '?' + cleanSearch : '');
+  let cleanReferrer = '';
+  try {
+    if (document.referrer) {
+      const ref = new URL(document.referrer);
+      if (ref.protocol === 'http:' || ref.protocol === 'https:') cleanReferrer = ref.origin + '/';
+    }
+  } catch {}
+  tag('js', new Date());
+  tag('config', id, { cookie_prefix:'oh', cookie_domain:'none', cookie_path:'/',
+    allow_google_signals:false, allow_ad_personalization_signals:false,
+    page_location:cleanLocation, page_referrer:cleanReferrer, send_page_view:true });
+  if (!document.querySelector('script[src*="googletagmanager.com/gtag/js"]')) {
+    const js = document.createElement('script');
+    js.async = true;
+    js.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+    document.head.append(js);
+  }
+  document.addEventListener('click', e => {
+    const a = e.target.closest?.('a[href]');
+    if (!a || a.hasAttribute('data-event') || a.hasAttribute('data-outbound-retailer')) return;
+    const target = new URL(a.href, location.href);
+    const host = target.hostname, path = target.pathname;
+    const local = target.origin === location.origin;
+    let event;
+    if (['www.amazon.com','amazon.com'].includes(host)) event = 'amazon_click';
+    else if (host === 'play.google.com' && path === '/store/apps/details') event = 'play_click';
+    else if (host === 'play.google.com' && path.startsWith('/apps/testing/')) event = 'tester_join_click';
+    else if (host === 'github.com') event = 'github_click';
+    else if (local && path.startsWith('/downloads/') && /\.zip$/i.test(path)) event = 'zip_download';
+    else if (local && /\.pdf$/i.test(path)) event = 'sample_download';
+    else if (local && path.startsWith('/books/claude-skills-for-small-business') &&
+      !location.pathname.startsWith('/books/claude-skills-for-small-business')) event = 'book_cta_click';
+    if (!event) return;
+    const attr = s => /^[a-z0-9._-]{1,72}$/i.test(s || '') ? s : undefined;
+    const asin = path.match(/\/dp\/([A-Z0-9]{10})(?:\/|$)/)?.[1];
+    tag('event', event, {link_domain:host, position:attr(a.dataset.position),
+      action_type:event, placement:attr(a.dataset.position) || 'page',
+      product_type:event === 'amazon_click' ? 'book' : event === 'play_click' ? 'app' : 'resource',
+      product_id:attr(a.dataset.product || asin || (host === 'play.google.com' && target.searchParams.get('id')))});
+  }, true);
+  let box;
+  function sync() {
+    const yes = allowed();
+    if (box) box.checked = yes;
+    tag('consent', 'update', { analytics_storage: yes ? 'granted' : 'denied' });
+    if (!yes) {
+      for (const name of ['_oh', '_oh_' + id.slice(2), 'oh_ga', 'oh_ga_' + id.slice(2)]) {
+        document.cookie = name + '=; Path=/; Max-Age=0; Secure; SameSite=Lax';
+      }
+    }
+  }
+  document.addEventListener('DOMContentLoaded', () => {
+    // Mandala and Keep render their own choice UI writing the same key.
+    if (/^\/apps\/(mandala-art|keep-or-cancel)(\/|$)/.test(location.pathname)) return;
+    const label = document.createElement('label');
+    label.id = 'hub-analytics-choice';
+    label.style.cssText = 'display:block;background:white;color:#18232f;padding:14px;font:16px/1.6 system-ui;text-align:center';
+    box = document.createElement('input');
+    box.type = 'checkbox';
+    box.checked = allowed();
+    label.append(box, document.documentElement.lang.startsWith('ar')
+      ? ' أوافق على ملفات ارتباط Google Analytics لقياس الزيارات والنقرات في صفحات المنصة المشتركة. من غير موافقة، بتتحسب زيارات مجمعة مجهولة من غير ملفات ارتباط. أقدر ألغي اختياري هنا.'
+      : ' Allow Google Analytics cookies to measure visits and clicks on shared Hub pages. Without consent, only anonymous aggregate visits are counted without cookies. Uncheck here to withdraw.');
+    document.body.append(label);
+    box.onchange = () => {
+      try { localStorage.setItem(key, box.checked ? 'yes' : 'no'); }
+      catch { box.checked = false; }
+      sync();
+      dispatchEvent(new CustomEvent('oh-consent'));
+    };
+  }, { once:true });
+  addEventListener('storage', e => { if (!e.key || e.key === key) sync(); });
+  addEventListener('oh-consent', sync);
+})("G-Q0JDCHJVJL");</script></head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a href="/apps/mandala-art/" class="brand">Mandala Art</a>
+      <button type="button" id="mobile-nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <nav id="primary-nav" class="navlinks" aria-label="Main navigation">
+        <a href="/apps/mandala-art/">Home</a>
+        <a href="/apps/mandala-art/privacy.html">Privacy</a>
+        <a href="/apps/mandala-art/terms.html">Terms</a>
+        <a href="/apps/mandala-art/support.html">Support</a>
+        <a href="/apps/mandala-art/data-deletion.html" aria-current="page">Data Requests</a>
+      </nav>
+      <a class="btn btn-primary btn-sm nav-action" href="https://play.google.com/store/apps/details?id=com.samotech.mandalaart" target="_blank" rel="noopener noreferrer">Join Google Play</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="wrap doc-page">
+      <span class="kicker">Privacy Choices</span>
+      <h1>Data &amp; Deletion Requests</h1>
+      <div class="meta-line">
+        <span>Mandala Art (v446.0) · SamoTech / Ossama Hashim</span>
+        <span aria-hidden="true">·</span>
+        <span class="mono">com.samotech.mandalaart</span>
+      </div>
+      <p>Mandala Art's current Android release does <strong>not</strong> provide a registered app account or a sign-in feature. All coloring works, custom hex swatches, Daily Streaks, virtual coin balances, and preferences remain locally on your device, and you can remove them without contacting us.</p>
+
+      <h2>Delete saved coloring data, coins, and streaks</h2>
+      <ol>
+        <li>In <strong>My Art</strong>, remove individual saved artwork where the delete option is available, or reset artwork using editor controls.</li>
+        <li>To cancel any scheduled local Daily Reminder alarm, turn off <strong>Daily Reminder</strong> in Settings or revoke notification permission in Android Settings.</li>
+        <li>To delete <strong>all local app data</strong> (saved mandalas, custom palettes, streaks, achievements, virtual coin balance, and preferences), open Android <strong>Settings → Apps → Mandala Art → Storage → Clear data / Clear storage</strong>.</li>
+        <li>Uninstalling the app also removes local app data and scheduled alarms, subject to Android's backup and restore behavior.</li>
+      </ol>
+
+      <h2>Android backups and exported images</h2>
+      <p>Android Auto Backup and device transfer may preserve eligible local data outside the app, and clearing local data does not necessarily delete an existing backup. Manage backups through your device and Google account backup settings. If you exported or shared files (PNG wallpapers, Instagram posts, 9:16 Stories, framed gallery prints, or MP4 timelapse replays) to your gallery or external apps, delete those copies separately.</p>
+
+      <h2>Advertising and third-party information</h2>
+      <p>Google may process advertising data independently under its own policies. Clearing Mandala Art storage does not delete information already processed by Google. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> and Android advertising settings for options, or revisit consent inside the app under <strong>Settings → Manage Ad &amp; Privacy Consent</strong>.</p>
+
+      <h2>Request access, correction or deletion of information we control</h2>
+      <p>Email <a href="mailto:ossam.hashim@gmail.com?subject=Mandala%20Art%20Privacy%20or%20Deletion%20Request">ossam.hashim@gmail.com</a> with the subject <strong>Mandala Art Privacy or Deletion Request</strong>. Explain the request and provide only details necessary to help locate any information under our control. We will respond in accordance with applicable law, and may ask for proportionate verification. If we do not hold the requested information, we will tell you.</p>
+      <div class="hero-actions" style="margin: 20px 0;">
+        <a class="btn btn-primary btn-sm" href="mailto:ossam.hashim@gmail.com?subject=Mandala%20Art%20Privacy%20or%20Deletion%20Request">Email a privacy request</a>
+      </div>
+
+      <h2>Historical cloud data</h2>
+      <p>The current release does not connect to Firebase cloud services for user data, but historical records from older experimental versions or development may remain in a separate Firebase project. A request concerning any such identifiable records can be sent to the same contact address; availability, identification and lawful deletion will be assessed case by case.</p>
+      <p>Read the full <a href="/apps/mandala-art/privacy.html">Privacy Policy</a>.</p>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-links">
+          <a href="/apps/mandala-art/">Home</a>
+          <a href="/apps/mandala-art/privacy.html">Privacy</a>
+          <a href="/apps/mandala-art/terms.html">Terms</a>
+          <a href="/apps/mandala-art/support.html">Support</a>
+          <a href="/apps/mandala-art/data-deletion.html">Data Requests</a>
+          <a href="/app-ads.txt">app-ads.txt</a>
+          <a href="https://ossama-hashim.cv/samotech/" target="_blank" rel="noopener noreferrer">SamoTech Portal</a>
+        </div>
+      </div>
+      <p>© 2026 SamoTech · Mandala Art. Developer contact: <a href="mailto:ossam.hashim@gmail.com">ossam.hashim@gmail.com</a></p>
+    </div>
+  </footer>
+  <script src="/apps/mandala-art/site.js?v=20261116e" defer></script>
+<script defer src="/apps/mandala-art/mandala-web.js"></script></body>
+</html>

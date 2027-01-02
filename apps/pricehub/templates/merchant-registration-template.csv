@@ -1,0 +1,3 @@
+name,nameAr,category,website,salesChannel,governorates,merchantType,parentMerchantId,branchId,sellerId,priceSource
+"Al-nour Mobile Assiut","النور للموبايلات - أسيوط","phones","https://alnour-mobile.example.eg","website","أسيوط|المنيا","local_dealer","","","","merchant_csv"
+"Delta Tech Tanta","دلتا تك - طنطا","electronics","","offline_or_social","الغربية|الدقهلية","social_seller","","","","merchant_csv"

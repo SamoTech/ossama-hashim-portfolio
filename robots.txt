@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /tools/repo-registry/compare
+Disallow: /tools/repo-registry/search
+Disallow: /compare
+Disallow: /search
+Disallow: /apps/pricehub/compare
+Disallow: /apps/pricehub/admin
+Sitemap: https://ossama-hashim.cv/sitemap.xml

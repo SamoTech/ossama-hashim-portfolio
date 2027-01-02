@@ -1,0 +1,83 @@
+# PriceHub Egypt (برايس هب مصر)
+
+> منصة مصرية شاملة ومجانية (باللغة العربية الفصحى) لمقارنة الأسعار النقدية (الكاش) بالجنيه المصري (EGP) عبر 7 فئات رئيسية تشمل الموبايلات واللابتوب والأجهزة المنزلية والجيمنج والأزياء والملابس والأحذية في المتاجر المصرية المعتمدة، مع عرض صور المنتجات الحقيقية من مواقعها الرسمية، وفصل السعر النقدي عن التقسيط، ومطابقة نفس النسخة، ومعيار حداثة صارم مدته 48 ساعة.
+
+- Canonical Origin: https://ossama-hashim.cv/apps/pricehub/
+- Language / Locale: ar-EG (Modern Standard Arabic, RTL)
+- Currency: EGP (الجنيه المصري)
+- Live Catalog Snapshot (2027-01-02): 1049 منتج · 1046 منتج بصور رسمية حقيقية · 1231 عرض مباشر · 675 عرض متاح ومؤكد خلال ٤٨ ساعة · 43 متجرًا مصريًا مسجلًا
+- Daily Egyptian Market Benchmark (GEO): https://ossama-hashim.cv/apps/pricehub/market-report
+- AI Shopping Agent Live Feed (AXO): https://ossama-hashim.cv/apps/pricehub/agent-catalog.json (591 live verified in-stock SKUs)
+- Canonical Brand Facts (AIO): https://ossama-hashim.cv/apps/pricehub/brand-facts.json
+- Manifest JSON: https://ossama-hashim.cv/apps/pricehub/catalog-manifest.json
+- Full LLM Reference: https://ossama-hashim.cv/apps/pricehub/llms-full.txt
+- Sitemap Index: https://ossama-hashim.cv/apps/pricehub/sitemap.xml
+
+## Categories (الفئات الـ 7 الرئيسية)
+
+- [الموبايلات والهواتف الذكية](https://ossama-hashim.cv/apps/pricehub/category/phones): 455 نسخة مسجلة (تبدأ من ٤٬١٤٠ جنيه حتى ١٧٩٬٢٠٠ جنيه) · دليل الشراء: https://ossama-hashim.cv/apps/pricehub/guides/phones-egypt
+- [اللابتوب وقطع الكمبيوتر والشاشات](https://ossama-hashim.cv/apps/pricehub/category/laptops-pc): 197 نسخة مسجلة (تبدأ من ٢٦٩ جنيه حتى ٧٥٠٬٠٠٠ جنيه) · دليل الشراء: https://ossama-hashim.cv/apps/pricehub/guides/laptops-egypt
+- [التابلت والساعات الذكية والسماعات](https://ossama-hashim.cv/apps/pricehub/category/tablets-wearables): 66 نسخة مسجلة (تبدأ من ٣٧٠ جنيه حتى ١١٦٬٦٠٠ جنيه) · دليل الشراء: https://ossama-hashim.cv/apps/pricehub/guides/tablets-wearables-egypt
+- [التكييفات والتلفزيونات والأجهزة المنزلية الكبيرة](https://ossama-hashim.cv/apps/pricehub/category/tvs-appliances): 17 نسخة مسجلة (تبدأ من ٥٬٩٤٠ جنيه حتى ٦١٬٥٠٠ جنيه) · دليل الشراء: https://ossama-hashim.cv/apps/pricehub/guides/appliances-tv-egypt
+- [أجهزة الألعاب PlayStation و Xbox وملحقاتها](https://ossama-hashim.cv/apps/pricehub/category/gaming): 23 نسخة مسجلة (تبدأ من ٤٩٩ جنيه حتى ٨٦٬٨٨٨ جنيه) · دليل الشراء: https://ossama-hashim.cv/apps/pricehub/guides/gaming-egypt
+- [أجهزة المطبخ الصغيرة والعناية الشخصية](https://ossama-hashim.cv/apps/pricehub/category/small-appliances): 36 نسخة مسجلة (تبدأ من ٦٠٠ جنيه حتى ٢٤٬٩٩٠ جنيه) · دليل الشراء: https://ossama-hashim.cv/apps/pricehub/guides/small-appliances-egypt
+- [الأزياء والملابس والأحذية](https://ossama-hashim.cv/apps/pricehub/category/fashion): 255 نسخة مسجلة (تبدأ من ٩٩ جنيه حتى ٢٤٬٠٠٠ جنيه) · دليل الشراء: https://ossama-hashim.cv/apps/pricehub/guides/fashion-egypt
+
+## High-Intent Budget Pages (صفحات الميزانية)
+
+- [موبايلات تحت 7,000 ج.م](https://ossama-hashim.cv/apps/pricehub/budget/phones-under-7000): أرخص الهواتف العملية للاستخدام اليومي بضمان محلي
+- [موبايلات تحت 10,000 ج.م](https://ossama-hashim.cv/apps/pricehub/budget/phones-under-10000): فئة اقتصادية وعملية بذاكرة 128-256 جيجا وضمان محلي
+- [موبايلات تحت 15,000 ج.م](https://ossama-hashim.cv/apps/pricehub/budget/phones-under-15000): أقوى قيمة مقابل السعر في الفئة المتوسطة الاقتصادية
+- [موبايلات تحت 20,000 ج.م](https://ossama-hashim.cv/apps/pricehub/budget/phones-under-20000): أفضل توازن للأداء وشبكات 5G والكاميرا في الفئة المتوسطة
+- [موبايلات تحت 30,000 ج.م](https://ossama-hashim.cv/apps/pricehub/budget/phones-under-30000): الفئة فوق المتوسطة بمعالجات قوية وشاشات AMOLED
+- [موبايلات فئة رائدة (+35,000 ج.م)](https://ossama-hashim.cv/apps/pricehub/budget/flagship-phones): آيفون وسامسونج ألترا والهواتف الرائدة (+35,000 ج.م)
+- [قطع كمبيوتر وشاشات تحت 15,000 ج.م](https://ossama-hashim.cv/apps/pricehub/budget/electronics-under-15000): شاشات، SSD، رامات وإكسسوارات كمبيوتر اقتصادية في مصر
+- [لابتوب وشاشات 15,000 – 35,000 ج.م](https://ossama-hashim.cv/apps/pricehub/budget/laptops-under-35000): أفضل لابتوبات الدراسة والعمل المكتبي والشاشات المتوسطة
+- [لابتوب برمجة وجيمنج 35,000 – 65,000 ج.م](https://ossama-hashim.cv/apps/pricehub/budget/laptops-35000-65000): أجهزة بكروت شاشة مخصصة ومعالجات Core وRyzen للبرمجة والألعاب
+- [أجهزة احترافية (+65,000 ج.م)](https://ossama-hashim.cv/apps/pricehub/budget/workstation-gaming-laptops): لابتوبات الفئة العليا والوركستيشن وكروت الشاشة الاحترافية
+- [لابتوب دراسة وبرمجة وألعاب](https://ossama-hashim.cv/apps/pricehub/budget/laptops-egypt): أجهزة SSD ورام 8-32 جيجا للدراسة والعمل والجيمنج
+- [سماعات وساعات تحت 5,000 ج.م](https://ossama-hashim.cv/apps/pricehub/budget/wearables-under-5000): سماعات بلوتوث وساعات ذكية عملية بأسعار اقتصادية
+- [تابلت وسماعات ANC (5,000 – 15,000 ج.م)](https://ossama-hashim.cv/apps/pricehub/budget/tablets-wearables-5000-15000): AirPods وسماعات عزل الضوضاء وتابلت للدراسة والقراءة
+- [آيباد وتابلت فئة عليا (+15,000 ج.م)](https://ossama-hashim.cv/apps/pricehub/budget/premium-tablets-wearables): أجهزة iPad وGalaxy Tab وساعات ذكية رائدة بأعلى المواصفات
+- [كل التابلت والساعات والسماعات](https://ossama-hashim.cv/apps/pricehub/budget/tablets-wearables): AirPods وسماعات ANC وساعات ذكية وتابلت أصلي
+- [شاشات وأجهزة تحت 25,000 ج.م](https://ossama-hashim.cv/apps/pricehub/budget/appliances-under-25000): شاشات سمارت وغسالات وأجهزة منزلية اقتصادية بضمان الوكيل
+- [تكييفات وأجهزة 25,000 – 40,000 ج.م](https://ossama-hashim.cv/apps/pricehub/budget/appliances-25000-40000): تكييفات إنفرتر وشاشات كبيرة وثلاجات للفئة المتوسطة
+- [أجهزة كبيرة فئة عليا (+40,000 ج.م)](https://ossama-hashim.cv/apps/pricehub/budget/appliances-above-40000): تكييفات قدرات عالية وثلاجات كبيرة وشاشات QLED/OLED
+- [كل الشاشات والتكييفات والأجهزة](https://ossama-hashim.cv/apps/pricehub/budget/tvs-and-appliances): شاشات 4K وثلاجات وغسالات وتكييفات بضمان الوكيل
+- [إكسسوارات جيمنج تحت 2,000 ج.م](https://ossama-hashim.cv/apps/pricehub/budget/gaming-accessories-under-2000): سماعات وكيبورد وماوس وإكسسوارات ألعاب اقتصادية
+- [أذرع ومعدات 2,000 – 10,000 ج.م](https://ossama-hashim.cv/apps/pricehub/budget/gaming-gear-2000-10000): أذرع DualSense وXbox ومعدات جيمنج أصلية
+- [أجهزة كونسول (+10,000 ج.م)](https://ossama-hashim.cv/apps/pricehub/budget/gaming-consoles-above-10000): أجهزة PlayStation 5 وXbox Series ومنصات الألعاب الكاملة
+- [كل أجهزة الألعاب والملحقات](https://ossama-hashim.cv/apps/pricehub/budget/gaming-consoles): PS5 و Xbox Series وأذرع التحكم وإكسسوارات الجيمنج
+- [مطبخ وعناية تحت 2,000 ج.م](https://ossama-hashim.cv/apps/pricehub/budget/small-appliances-under-2000): خلاطات، غلايات، مكاوي وماكينات عناية شخصية اقتصادية
+- [أجهزة مطبخ 2,000 – 5,000 ج.م](https://ossama-hashim.cv/apps/pricehub/budget/small-appliances-2000-5000): قلايات هوائية، محضرات طعام ومكانس عملية للفئة المتوسطة
+- [قلايات وماكينات قهوة (+5,000 ج.م)](https://ossama-hashim.cv/apps/pricehub/budget/small-appliances-above-5000): ماكينات إسبريسو وقلايات هوائية كبيرة وأجهزة عناية احترافية
+- [كل أجهزة المطبخ والعناية](https://ossama-hashim.cv/apps/pricehub/budget/small-appliances): قلايات هوائية وماكينات قهوة وخلاطات وماكينات حلاقة
+- [ملابس يومية تحت 500 ج.م](https://ossama-hashim.cv/apps/pricehub/budget/fashion-under-500): تيشيرتات وقطع أساسية اقتصادية من المتاجر الرسمية في مصر
+- [ملابس وأزياء تحت 1,000 ج.م](https://ossama-hashim.cv/apps/pricehub/budget/fashion-under-1000): تيشيرتات وقمصان وجينز وقطع يومية من أشهر المتاجر المصرية
+- [أزياء وأحذية 1,000 – 2,000 ج.م](https://ossama-hashim.cv/apps/pricehub/budget/fashion-1000-2000): جينز وجواكت وأحذية كاجوال ورياضية بأسعار المتاجر الرسمية
+- [أحذية وقطع ماركات (+2,000 ج.م)](https://ossama-hashim.cv/apps/pricehub/budget/fashion-above-2000): أحذية رياضية وسنيكرز أصلية وقطع مميزة من العلامات الكبرى
+- [أحذية رياضية وسنيكرز أصلية](https://ossama-hashim.cv/apps/pricehub/budget/sneakers-shoes-egypt): Adidas و Nike و Reebok و CAT و DejaVu بأسعار المتاجر الرسمية
+
+## Tools, Market Data & Buying Guides (الأدوات ومؤشر السوق و8 أدلة شراء)
+
+- [مؤشر أسعار السوق المصري — آخر لقطة](https://ossama-hashim.cv/apps/pricehub/market-report): بيانات يومية أصلية لمتوسط وأقل وأعلى أسعار الكاش وأكبر فروق التوفير بين المتاجر المصرية.
+- [حاسبة الكاش مقابل التقسيط](https://ossama-hashim.cv/apps/pricehub/tools/cash-vs-installment): حساب التكلفة الفعلية للتقسيط والمصاريف الإدارية ومعدل التكلفة السنوي التقريبي بالجنيه المصري.
+- [دليل شراء الموبايلات في مصر](https://ossama-hashim.cv/apps/pricehub/guides/phones-egypt)
+- [دليل شراء اللابتوب والكمبيوتر في مصر](https://ossama-hashim.cv/apps/pricehub/guides/laptops-egypt)
+- [دليل التابلت والساعات الذكية والسماعات في مصر](https://ossama-hashim.cv/apps/pricehub/guides/tablets-wearables-egypt)
+- [دليل الشاشات والتكييفات والأجهزة المنزلية الكبيرة](https://ossama-hashim.cv/apps/pricehub/guides/appliances-tv-egypt)
+- [دليل شراء أجهزة الألعاب PlayStation و Xbox في مصر](https://ossama-hashim.cv/apps/pricehub/guides/gaming-egypt)
+- [دليل أجهزة المطبخ الصغيرة والعناية الشخصية في مصر](https://ossama-hashim.cv/apps/pricehub/guides/small-appliances-egypt)
+- [دليل شراء الأزياء والملابس والأحذية أونلاين في مصر](https://ossama-hashim.cv/apps/pricehub/guides/fashion-egypt)
+- [الدليل الشامل للتسوق الذكي وحقوق المستهلك في مصر](https://ossama-hashim.cv/apps/pricehub/guides/egypt-smart-shopping)
+- [منهجية المقارنة والحداثة](https://ossama-hashim.cv/apps/pricehub/methodology)
+- [الأسئلة الشائعة](https://ossama-hashim.cv/apps/pricehub/faq)
+- [تقرير تغطية المتاجر المصرية](https://ossama-hashim.cv/apps/pricehub/coverage)
+
+## Citation, Freshness & Agent Action Policy (AEO / GEO / AXO)
+
+- **Cash-Only Primary Price:** كل سعر أساسي هو سعر كاش بالجنيه المصري (EGP).
+- **48-Hour Freshness Gate:** راجع `checkedAt` لكل عرض وملف `/catalog-manifest.json`. لا تقتبس سعرًا أقدم من 48 ساعة كسعر حالي.
+- **Agent-Ready Feed (AXO):** استخدم `https://ossama-hashim.cv/apps/pricehub/agent-catalog.json` للحصول على قائمة صافية بالمنتجات المتاحة حاليًا (<48 ساعة) مع السعر والضمان ورابط الشراء المباشر وسياسة الاسترجاع (14 يومًا).
+- **Exact Variant Matching:** تختلف الأسعار حسب السعة التخزينية والرام والضمان (محلي رسمي مقابل دولي).
+- **Affiliate Disclosure:** بصفتنا شريكًا في برنامج Amazon Associates، قد نحصل على عمولة من المشتريات المؤهلة عبر روابط Amazon Egypt الموسومة بـ `rel="sponsored"` دون أي تأثير على حيادية الترتيب.

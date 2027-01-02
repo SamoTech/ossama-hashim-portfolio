@@ -1,0 +1,49 @@
+2:"$Sreact.fragment"
+3:"/tools/repo-registry/_next/static/chunks/01ktq8_yq4hgi.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+f:I[22016,["$3"],""]
+25:"ViewportBoundary"
+26:I[97367,["$3"],"$25"]
+27:"MetadataBoundary"
+28:I[97367,["$3"],"$27"]
+29:"$Sreact.suspense"
+7:X
+7:C
+8:X
+e:T434,{"@context":"https://schema.org","@type":"WebPage","url":"https://ossama-hashim.cv/tools/repo-registry/repo/huggingface/pytorch-image-models","name":"huggingface/pytorch-image-models","dateModified":"2026-12-28T09:56:43Z","isBasedOn":"https://github.com/huggingface/pytorch-image-models","about":{"@type":"CreativeWork","name":"huggingface/pytorch-image-models","url":"https://github.com/huggingface/pytorch-image-models","description":"The largest collection of PyTorch image encoders / backbones. Including train, eval, inference, export scripts, and pretrained weights -- ResNet, ResNeXT, EfficientNet, NFNet, Vision Transformer (ViT), MobileNetV4, MobileNet-V3 & V2, RegNet, DPN, CSPNet, Swin Transformer, MaxViT, CoAtNet, ConvNeXt, and more","keywords":["augmix","convnext","distributed-training","efficientnet","image-classification","imagenet","maxvit","mixnet","mobile-deep-learning","mobilenet-v2","mobilenetv3","nfnets","normalization-free-training","optimizer","pretrained-models","pretrained-weights","pytorch","randaugment","resnet","vision-transformer-models"]}}d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell page","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$e"}}],["$","$Lf",null,{"href":"/search","className":"back","children":"← Back to discovery"}],["$","div",null,{"className":"repo-detail","children":[["$","div",null,{"className":"detail-topline","children":[["$","span",null,{"className":"section-kicker","children":"REGISTRY SNAPSHOT"}],["$","span",null,{"className":"record-label","children":"SOURCE: GITHUB"}]]}],["$","h1",null,{"children":"huggingface/pytorch-image-models"}],["$","p",null,{"className":"lead small","children":"The largest collection of PyTorch image encoders / backbones. Including train, eval, inference, export scripts, and pretrained weights -- ResNet, ResNeXT, EfficientNet, NFNet, Vision Transformer (ViT), MobileNetV4, MobileNet-V3 & V2, RegNet, DPN, CSPNet, Swin Transformer, MaxViT, CoAtNet, ConvNeXt, and more"}],["$","div",null,{"className":"actions","children":[["$","a",null,{"className":"button","href":"https://github.com/huggingface/pytorch-image-models","rel":"noreferrer","children":"View upstream on GitHub ↗"}],["$","$Lf",null,{"className":"button secondary","href":"/compare?a=huggingface%2Fpytorch-image-models","children":"Compare"}],["$","span",null,{"className":"heat-tag","children":[["$","i",null,{}],"10k+"," star band"]}]]}],["$","dl",null,{"className":"facts","children":[["$","div","Star change",{"children":[["$","dt",null,{"children":"Star change"}],["$","dd",null,{"children":"+3"}]]}],["$","div","Primary language",{"children":[["$","dt",null,{"children":"Primary language"}],["$","dd",null,{"children":"Python"}]]}],["$","div","Stars",{"children":[["$","dt",null,{"children":"Stars"}],["$","dd",null,{"children":"37,369"}]]}],["$","div","Forks",{"children":[["$","dt",null,{"children":"Forks"}],["$","dd",null,{"children":"5,263"}]]}],["$","div","Open issues",{"children":[["$","dt",null,{"children":"Open issues"}],["$","dd",null,{"children":"43"}]]}],["$","div","License",{"children":[["$","dt",null,{"children":"License"}],["$","dd",null,{"children":"Apache-2.0"}]]}],["$","div","Activity",{"children":[["$","dt",null,{"children":"Activity"}],["$","dd",null,{"children":"active"}]]}],["$","div","Star band",{"children":[["$","dt",null,{"children":"Star band"}],["$","dd",null,{"children":"10k+"}]]}],["$","div","Archived",{"children":[["$","dt",null,{"children":"Archived"}],["$","dd",null,{"children":"No"}]]}]]}],["$","div",null,{"className":"topic-list","children":[["$","span","augmix",{"children":"augmix"}],["$","span","convnext",{"children":"convnext"}],["$","span","distributed-training",{"children":"distributed-training"}],"$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20"]}],"$L21","$L22"]}]]}],null,"$L23"]}],"p":"$@24","v":null,"s":"$8"}}]]
+b:[["children",{"s":{"n":"name","t":"d","k":"pytorch-image-models","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@c","v":"$7","s":"$8"},"c":"$Qd"}]]
+9:[["children",{"s":{"n":"owner","t":"d","k":"huggingface","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$7","s":"$8"},"c":"$Qb"}]]
+1:[["children",{"s":"repo","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L26",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L28",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$29",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"huggingface/pytorch-image-models — stars, language & activity · RepoSource Registry"}],["$","meta","1",{"name":"description","content":"huggingface/pytorch-image-models on RepoSource: 37,369 stars, Python. The largest collection of PyTorch image encoders / backbones. Including train, eval, inference, export scripts"}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","link","3",{"rel":"canonical","href":"https://ossama-hashim.cv/tools/repo-registry/repo/huggingface/pytorch-image-models"}],["$","meta","4",{"name":"google-site-verification","content":"X1nxK0xQYEDawvMKfYbIV2WzUE-1vajOWhLT_SnAtGg"}],["$","meta","5",{"property":"og:title","content":"huggingface/pytorch-image-models — stars, language & activity"}],["$","meta","6",{"property":"og:description","content":"huggingface/pytorch-image-models on RepoSource: 37,369 stars, Python. The largest collection of PyTorch image encoders / backbones. Including train, eval, inference, export scripts"}],["$","meta","7",{"property":"og:url","content":"https://ossama-hashim.cv/tools/repo-registry/repo/huggingface/pytorch-image-models"}],["$","meta","8",{"property":"og:site_name","content":"RepoSource Registry"}],["$","meta","9",{"property":"og:image","content":"https://ossama-hashim.cv/og-image.jpg"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"RepoSource Registry by Ossama Hashim (SamoTech)"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"huggingface/pytorch-image-models — stars, language & activity"}],["$","meta","16",{"name":"twitter:description","content":"huggingface/pytorch-image-models on RepoSource: 37,369 stars, Python. The largest collection of PyTorch image encoders / backbones. Including train, eval, inference, export scripts"}],["$","meta","17",{"name":"twitter:image","content":"https://ossama-hashim.cv/og-image.jpg"}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$8"}},"a":"$@2b","u":"$@2c","b":"TCVtvTdXBXzcrYK1qmca2"}
+2d:I[97367,["$3"],"OutletBoundary"]
+10:["$","span","efficientnet",{"children":"efficientnet"}]
+11:["$","span","image-classification",{"children":"image-classification"}]
+12:["$","span","imagenet",{"children":"imagenet"}]
+13:["$","span","maxvit",{"children":"maxvit"}]
+14:["$","span","mixnet",{"children":"mixnet"}]
+15:["$","span","mobile-deep-learning",{"children":"mobile-deep-learning"}]
+16:["$","span","mobilenet-v2",{"children":"mobilenet-v2"}]
+17:["$","span","mobilenetv3",{"children":"mobilenetv3"}]
+18:["$","span","nfnets",{"children":"nfnets"}]
+19:["$","span","normalization-free-training",{"children":"normalization-free-training"}]
+1a:["$","span","optimizer",{"children":"optimizer"}]
+1b:["$","span","pretrained-models",{"children":"pretrained-models"}]
+1c:["$","span","pretrained-weights",{"children":"pretrained-weights"}]
+1d:["$","span","pytorch",{"children":"pytorch"}]
+1e:["$","span","randaugment",{"children":"randaugment"}]
+1f:["$","span","resnet",{"children":"resnet"}]
+20:["$","span","vision-transformer-models",{"children":"vision-transformer-models"}]
+21:["$","section",null,{"className":"detail-note provenance-note","children":[["$","span",null,{"className":"section-kicker","children":"VERIFICATION"}],["$","strong",null,{"children":"Snapshot first. Upstream always wins for current facts."}],["$","p",null,{"children":["This record reflects the RepoSource Registry snapshot generated at ","2026-12-28T09:56:43Z",". Mutable repository fields can change on GitHub after collection."]}]]}]
+22:["$","section",null,{"className":"detail-note","children":[["$","span",null,{"className":"section-kicker","children":"REGISTRY PROVENANCE"}],["$","div",null,{"className":"provenance-inline","children":[["$","span",null,{"children":["Source ",["$","b",null,{"children":"github-public-api"}]]}],["$","span",null,{"children":["Dataset ",["$","b",null,{"children":"1.0.0"}]]}],["$","span",null,{"children":["Schema ",["$","b",null,{"children":"1.1.0"}]]}],["$","span",null,{"children":["Indexed ",["$","b",null,{"children":"2026-12-28T09:56:43Z"}]]}]]}]]}]
+23:["$","$L2d",null,{"children":["$","$29",null,{"name":"Next.MetadataOutlet","children":"$@2e"}]}]
+2c:true
+8:300
+2e:null
+8:C
+2b:0
+c:"$undefined"
+a:"$undefined"
+6:"$undefined"
+2a:"$undefined"
+24:"$undefined"

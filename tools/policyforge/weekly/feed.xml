@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PolicyForge — Policy of the Week</title>
+    <link>https://ossama-hashim.cv/tools/policyforge/weekly/</link>
+    <description>One high-impact Windows security baseline policy every week from PolicyForge.</description>
+    <language>en-us</language>
+    <atom:link href="https://ossama-hashim.cv/tools/policyforge/weekly/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>2026-W53: AD-002 — Enforce LDAP Channel Binding on Domain Controllers</title>
+      <link>https://ossama-hashim.cv/tools/policyforge/weekly/#2026-W53-AD-002</link>
+      <guid isPermaLink="true">https://ossama-hashim.cv/tools/policyforge/weekly/#2026-W53-AD-002</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 GMT</pubDate>
+      <description>NTLM relay to LDAPS (AD CS ESC8 and RBCD takeover) still works even when LDAP signing is enabled if Channel Binding Tokens (CBT) are not enforced. Setting LdapEnforceChannelBinding=2 on Domain Controllers closes the relay gap without breaking modern Windows clients. Full details: https://ossama-hashim.cv/tools/policyforge/policies/AD-002/</description>
+      <category>Active Directory</category>
+    </item>
+    <item>
+      <title>2026-W52: CRED-001 — Enable Microsoft LAPS (Local Administrator Password Solution)</title>
+      <link>https://ossama-hashim.cv/tools/policyforge/weekly/#2026-W52-CRED-001</link>
+      <guid isPermaLink="true">https://ossama-hashim.cv/tools/policyforge/weekly/#2026-W52-CRED-001</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Shared local Administrator passwords remain one of the fastest paths from a single compromised laptop to fleet-wide lateral movement. Windows LAPS is built natively into Windows 11 22H2+ and rotates each machine automatically. Full details: https://ossama-hashim.cv/tools/policyforge/policies/CRED-001/</description>
+      <category>Credential Protection</category>
+    </item>
+    <item>
+      <title>2026-W51: ASR-009 — Block Credential Stealing from LSASS</title>
+      <link>https://ossama-hashim.cv/tools/policyforge/weekly/#2026-W51-ASR-009</link>
+      <guid isPermaLink="true">https://ossama-hashim.cv/tools/policyforge/weekly/#2026-W51-ASR-009</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Dumping credentials from LSASS is still a default post-exploitation step in ransomware playbooks. Enabling this Attack Surface Reduction rule blocks unauthorized process access to LSASS memory. Full details: https://ossama-hashim.cv/tools/policyforge/policies/ASR-009/</description>
+      <category>Attack Surface Reduction</category>
+    </item>
+    <item>
+      <title>2026-W50: WIN-SECURITY-002 — Disable SMBv1 Protocol</title>
+      <link>https://ossama-hashim.cv/tools/policyforge/weekly/#2026-W50-WIN-SECURITY-002</link>
+      <guid isPermaLink="true">https://ossama-hashim.cv/tools/policyforge/weekly/#2026-W50-WIN-SECURITY-002</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Legacy SMBv1 has no modern cryptographic protections and enables wormable lateral movement. Verifying SMBv1 is disabled across workstations and servers removes an entire class of legacy exploits. Full details: https://ossama-hashim.cv/tools/policyforge/policies/WIN-SECURITY-002/</description>
+      <category>Security Settings</category>
+    </item>
+    <item>
+      <title>2026-W49: OFFICE-002 — Block Macros from Internet-Originated Office Files</title>
+      <link>https://ossama-hashim.cv/tools/policyforge/weekly/#2026-W49-OFFICE-002</link>
+      <guid isPermaLink="true">https://ossama-hashim.cv/tools/policyforge/weekly/#2026-W49-OFFICE-002</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Internet-originated Office attachments with VBA macros remain a primary initial-access vector in phishing campaigns. Blocking Mark-of-the-Web macros stops payload execution before it runs. Full details: https://ossama-hashim.cv/tools/policyforge/policies/OFFICE-002/</description>
+      <category>Microsoft Office</category>
+    </item>
+    <item>
+      <title>2026-W48: PRINT-001 — Disable Windows Print Spooler Service (Where Not Needed)</title>
+      <link>https://ossama-hashim.cv/tools/policyforge/weekly/#2026-W48-PRINT-001</link>
+      <guid isPermaLink="true">https://ossama-hashim.cv/tools/policyforge/weekly/#2026-W48-PRINT-001</guid>
+      <pubDate>Thu, 26 Nov 2026 09:00:00 GMT</pubDate>
+      <description>The Print Spooler service runs as SYSTEM and is enabled by default even on servers that never print. Disabling it where unused eliminates remote spooler attack surface immediately. Full details: https://ossama-hashim.cv/tools/policyforge/policies/PRINT-001/</description>
+      <category>Print Security</category>
+    </item>
+    <item>
+      <title>2026-W47: SMB-004 — Enable SMB Signing (Server)</title>
+      <link>https://ossama-hashim.cv/tools/policyforge/weekly/#2026-W47-SMB-004</link>
+      <guid isPermaLink="true">https://ossama-hashim.cv/tools/policyforge/weekly/#2026-W47-SMB-004</guid>
+      <pubDate>Thu, 19 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Unsigned SMB server sessions allow NTLM relay attacks on internal networks. Requiring SMB server signing prevents attackers from relaying captured authentication to other endpoints. Full details: https://ossama-hashim.cv/tools/policyforge/policies/SMB-004/</description>
+      <category>SMB Security</category>
+    </item>
+  </channel>
+</rss>

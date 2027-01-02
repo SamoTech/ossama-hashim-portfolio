@@ -1,0 +1,1301 @@
+# Amazon KDP for beginners: from idea to published book
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/beginner-guide/
+Reviewed: 2026-12-16
+
+Short answer: KDP is Amazon’s free self-publishing service. You upload an interior and a cover, Amazon prints each paperback after it is ordered, and the printing cost is taken from your royalty. Finish the interior first, because its page count sets the cover size.
+
+## What KDP does, and what it does not
+Kindle Direct Publishing is Amazon’s self-publishing service. You upload an interior file and a cover, set a price, and Amazon sells the book. Paper copies are printed one at a time after someone orders, so you never buy stock or ship a parcel.
+KDP does not edit your book, design it, or find readers for it. Those jobs are yours. Opening an account and publishing cost nothing, but editing, design, proof copies and ads can cost money, and no sales level is guaranteed.
+
+## Choose a format first
+Format | Good for | Know before you start | 
+Kindle eBook | Novels, guides, anything that is mostly text | No printing cost. Arabic is accepted in this format only. | 
+Paperback | Novels, workbooks, puzzles, coloring | 24 pages minimum. Printing is deducted from every sale. | 
+Hardcover | Gift editions, reference books | 75 to 550 pages, fewer trim sizes, its own cover dimensions. | 
+Pick one format for the first book. You can add another edition later, and each one needs its own file preparation.
+
+## What to prepare before you open an account
+- Your legal name and address, matching your identity document.
+- A bank account in your own name in a supported country.
+- Your tax details for the tax interview.
+- A phone number for two-step verification.
+You may publish under a pen name. Payment and tax details must still be real. Keep to one account: opening another to get round a problem puts both at risk.
+
+## The seven steps of a first book
+- Pick one reader and one need, such as large-type number puzzles for someone with weak eyesight.
+- Read ten comparable books and note what their readers complain about.
+- Choose the trim size, ink and paper before any layout work.
+- Write or make the content, then have another person read or solve it.
+- Finish the interior. Only then calculate the cover, because the page count sets the spine.
+- Check both files here, upload them, and go through every page in KDP’s previewer.
+- Order a proof copy if you can, correct what you find, then publish.
+
+## A worked example of the numbers
+Take a 120-page, 6 × 9 inch paperback in black ink, priced at $11.99 on Amazon.com. Printing is $1.00 plus 120 × $0.012, which is $2.44. At $9.99 or more the rate is 60%, so the royalty is $11.99 × 60% − $2.44 = $4.75 before tax, ads and your own costs.
+Price the same book at $9.98 and the rate falls to 50%: $9.98 × 50% − $2.44 = $2.55. One cent under the threshold changes the result by far more than one cent. These figures describe one sale. They say nothing about how many copies will sell.
+
+## A realistic first 30 days
+Days | Focus | 
+1 to 3 | Open the account, finish the bank and tax steps | 
+4 to 9 | Read the content rules, compare similar books, choose one idea | 
+10 to 17 | Make the content and have someone test it | 
+18 to 22 | Lay out the interior, then the cover, then check both | 
+23 to 25 | Write the book details, set the price, send it for review | 
+26 to 30 | Set up your author page and prepare samples | 
+The aim is one careful book sent for review. It may take longer, and that is fine.
+
+## What usually goes wrong
+- Designing the cover before the page count is final.
+- Publishing ten rushed books instead of one that has been read carefully.
+- Using images or fonts without a commercial licence.
+- Choosing the wrong language in the book details to publish print in a language KDP does not print.
+
+## Make a one-page production brief
+Imagine a reader who needs large numbers and room to circle them. Write down the reader, format, language, trim, ink and paper. Print one puzzle at actual size and try it with a pen. If the reader cannot mark the last column comfortably, adjust the layout before preparing the remaining pages. Record the final page count only after adding answers and front matter.
+
+## Is it free to publish on Amazon KDP?
+Yes. KDP charges nothing to join or to list a book. For a paperback, the printing cost is taken from each sale, so you pay nothing until a copy sells. Your real costs are optional: editing, cover design, proof copies and ads.
+
+## What do I need to publish my first paperback?
+You need three things: an interior PDF in the right page size, a one-page cover PDF that includes the back, spine and front, and the book details such as title, description and price. Finish the interior first, because its page count sets the spine width.
+
+## How much money can you make on KDP?
+Nobody can tell you in advance. Many books sell few copies and some sell none. What you can know is the royalty on one copy: a 120-page black ink paperback at $11.99 on Amazon.com leaves $4.75 before tax and ads.
+
+Sources:
+- KDP Help Center: https://kdp.amazon.com/en_US/help
+- Supported languages: https://kdp.amazon.com/en_US/help/topic/G200673300
+- Paperback royalty: https://kdp.amazon.com/en_US/help/topic/G201834330
+- Paperback printing cost: https://kdp.amazon.com/en_US/help/topic/G201834340
+- Paperback submission guidelines: https://kdp.amazon.com/en_US/help/topic/G201857950
+
+---
+
+# Create a coloring book
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/coloring/
+Reviewed: 2026-12-16
+
+Short answer: Draw original art for one age group, keep outlines at 0.75 pt or thicker, scan at 300 DPI at printed size, and leave at least 0.375 inches at the binding for books up to 150 pages.
+
+## Choose a reader and difficulty
+Compare books for the same age and use case. Preschool pages need broad shapes and little detail; adult pages can support intricate patterns. Avoid protected characters and verify commercial licenses for every asset.
+
+## Make and test the interior
+Start with 30 distinct designs at 8.5 × 11 inches if appropriate. Use strong black outlines, clean white space and 300 DPI raster artwork or vectors. Consider blank reverse sides to reduce interference between designs; paper is not guaranteed marker-proof. Print samples at actual size.
+
+## Quality gate and launch
+Check duplicates, clipped lines, margins and age suitability. Count actual designs, not blank backs, in marketing. Show representative pages in previews; disclose AI-generated artwork if used. Set pricing using the final page count.
+
+## A page plan that prints well
+Thirty designs printed on one side make 60 pages, plus a title page, a copyright page and a colour test page. Round up to an even number. At 8.5 × 11 inches in black ink that is a large trim, and up to 110 pages the US printing charge is a flat $2.84, so going from 64 to 100 pages does not change the printing cost.
+Element | Safe choice | Why | 
+Outline weight | 2 to 4 pt for young children, never under 0.75 pt | KDP’s minimum line is 0.75 pt. Thin lines break up. | 
+Margins | 0.375 in inside up to 150 pages, 0.25 in outside | Art too near the binding is hard to color. | 
+Scans | 300 DPI at final size | An 8 in wide drawing needs 2,400 pixels. |
+
+## Mistakes that bring bad reviews
+- Gray smudges around scanned lines. Set the background to pure white before export.
+- The same drawing repeated with a different frame.
+- A cover in a style that the pages inside do not match.
+- Characters from films, games or cartoons. “Inspired by” is not a licence.
+
+## See a published example & free drawing tool
+Want to inspect a real KDP children’s coloring book formatted with thick outlines and single-sided 8.5 × 11 pages? Browse our published Dinosaur Coloring Book for Ages 4–8. If you are creating geometric or symmetrical coloring pages, you can also sketch crisp vector patterns free in your browser with our Mandala Art Studio.
+
+## How many pages should a coloring book have?
+There is no single right number. The KDP minimum is 24 pages. Thirty drawings printed on one side make about 64 pages with the opening pages. At 8.5 × 11 inches in black ink, the US printing charge is the same $2.84 up to 110 pages.
+
+## Should coloring pages be printed on one side only?
+It is the safer choice. Markers can show through ordinary book paper, and a blank back protects the next drawing. Allow for it in the page count, because the blank sides count as pages.
+
+Sources:
+- Paperback submission guidelines: https://kdp.amazon.com/en_US/help/topic/G201857950
+- Print options: trim, ink and paper: https://kdp.amazon.com/en_US/help/topic/G201834180
+- KDP content guidelines, including AI disclosure: https://kdp.amazon.com/en_US/help/topic/G200672390
+- USPTO trademark search: https://www.uspto.gov/trademarks
+
+---
+
+# Create a puzzle book
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/puzzles/
+Reviewed: 2026-12-16
+
+Short answer: Check every puzzle with a script that finds each answer exactly once, match each solution to its puzzle number, and have a real reader test a printed page.
+
+## Specify the puzzle
+Define grid size, target length, allowed directions and difficulty. For seniors, test large digits and generous spacing. For example, a 12 × 12 grid with five-digit targets can be a warm-up, not a universal standard.
+
+## Generate and validate
+Preserve leading zeros as strings. Store each target's coordinates, scan every permitted direction and reject missing or unintended duplicate placements. For sudoku, verify the number of solutions. Compare grids against earlier books, including rotations and reflections where applicable.
+
+## Make solutions usable
+Assign each puzzle an ID, print matching solution IDs, and independently solve a random sample. Check that all puzzles have solutions, no text is clipped, and difficulty increases as advertised. Market the actual puzzle count; avoid claims about treating dementia or other diseases.
+
+## Test a puzzle the way a reader meets it
+- Print one puzzle and its solution at real size.
+- Give it to someone in your audience without explaining anything.
+- Time them and watch where they stop.
+- Fix the instructions first, then the difficulty.
+A grid that looks generous on a monitor can be tiring on paper. For large-print puzzles, compare your digits with the type in a book sold as large print.
+
+## A check that catches silent errors
+Keep the answer list as data and have a script search each grid for each answer. Count matches: zero means a missing word, and more than one means the solution page may disagree with the reader. Numbers that begin with zero must be stored as text, or 04712 quietly becomes 4712.
+- Puzzle numbers match solution numbers from first to last.
+- No offensive words appear by accident in any direction.
+- The promised count on the cover equals the real count.
+
+## See a published large-print puzzle series
+To see how large-print grids, generous margins, and verified answer keys come together in a live KDP series, explore our Number Search Puzzle Book Series, built and preflight-checked using this exact workflow.
+
+## Audit one puzzle against its answer key
+Pick a target with a repeated digit. Record its starting cell, direction and final cell in the grid. Read the digits back from the answer page. Then check whether the same sequence occurs elsewhere in any allowed direction. After shuffling pages, verify the first, middle and last puzzle numbers against their answer keys.
+
+## Are puzzle books low-content books on KDP?
+Generally not. KDP uses the low-content label for books such as blank journals and planners. A puzzle book with real puzzles and solutions is usually a normal book, so it can use a free KDP ISBN.
+
+## What size is best for a large print puzzle book?
+Many are 8.5 × 11 inches, because the wide page leaves room for big digits and a pen. It counts as a large trim, so printing costs a little more than at 6 × 9. Print one puzzle at actual size and solve it before you decide.
+
+Sources:
+- Paperback submission guidelines: https://kdp.amazon.com/en_US/help/topic/G201857950
+- KDP content guidelines, including AI disclosure: https://kdp.amazon.com/en_US/help/topic/G200672390
+- Print options: trim, ink and paper: https://kdp.amazon.com/en_US/help/topic/G201834180
+
+---
+
+# KDP keyword and niche research
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/keywords/
+Reviewed: 2026-12-16
+
+Short answer: KDP gives you seven keyword fields. Fill them with phrases readers really type that add something to the title and categories. Never use other authors’ names, quality claims or unrelated terms.
+
+## Build a research sheet
+Record 10–20 relevant titles, marketplace, date, price, pages, format, BSR and repeated complaints. Compare like-for-like formats and categories. Observe changes over time; search suggestions and BSR are signals, not sales counts.
+
+## Turn gaps into a product
+If readers complain about small type, test a larger type size before committing. Calculate printing cost and compare the viable selling price with comparable books. Reject ideas where the only differentiator is a copied cover or lower price.
+
+## Write accurate metadata
+Use the available keyword fields for relevant reader phrases that add meaning beyond the title. Select matching categories; avoid other authors' names, misleading claims and unrelated search terms. Record the date of changes and compare results without assuming causation.
+
+## Read a result page in ten minutes
+- Search the phrase a reader would type, in a private window, on the marketplace you plan to sell in.
+- Open the first ten books that really match. Skip sponsored results.
+- Write down price, pages, format, publication date and Best Sellers Rank.
+- Read the two- and three-star reviews. They explain what is missing more clearly than one-star anger.
+- Repeat a week later and compare.
+Best Sellers Rank moves all day and is relative to other books. A low number suggests recent sales. It does not tell you how many.
+
+## From phrase to keyword field
+Weak | Stronger | Reason | 
+puzzle | easy number search for beginners | Names the reader and the level | 
+best coloring book | dinosaur coloring pages ages 4 to 8 | Quality claims are not allowed | 
+a rival author’s name | the theme that author writes about | Other authors’ names break the rules | 
+You have seven fields. Fill them with phrases that add something the title and categories do not already say.
+
+## How many keywords can I add on KDP?
+KDP gives you seven keyword fields. Put a natural phrase in each one, and choose phrases that add something your title, subtitle and categories do not already say.
+
+## Does Best Sellers Rank show how many copies a book sells?
+No. The rank compares a book with others in the same store and moves all day. A low number suggests recent sales, but Amazon does not publish a formula that turns it into copies.
+
+Sources:
+- Keywords: https://kdp.amazon.com/en_US/help/topic/G201298500
+- Book titles and editions: https://kdp.amazon.com/en_US/help/topic/GW7J4WEKBVU25YEC
+- Google Trends: https://trends.google.com/
+
+---
+
+# AI-assisted publishing responsibly
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/ai/
+Reviewed: 2026-12-16
+
+Short answer: If an AI tool created text, images or translations in your book, you must tell KDP, even when you edited them heavily. If you made the content and AI only helped you edit, check or brainstorm, you do not.
+
+## Classify the contribution
+AI-generated means an AI tool created actual text, images or translations, even if edited later. Disclose this during title setup. AI-assisted means your own content was improved, checked or brainstormed with AI; the same disclosure is not required.
+
+## Create a provenance record
+Log asset origin, license, date, author and AI involvement. Check facts against reliable sources, verify translations with fluent readers and inspect every illustration for defects. Do not imitate protected characters or assume AI outputs are free of rights issues.
+
+## Review before release
+Read the finished book end to end, validate all exercises, remove filler and ensure metadata matches the result. Maintain evidence of human review and disclose accurately. Quality and compliance remain the publisher's responsibility.
+
+## Which side of the line are you on?
+What happened | KDP calls it | Tell KDP? | 
+A tool wrote a chapter and you rewrote most of it | AI-generated | Yes | 
+A tool translated your novel | AI-generated | Yes | 
+A tool drew the cover | AI-generated | Yes | 
+You wrote it and a tool fixed the grammar | AI-assisted | No | 
+A tool suggested ideas and you wrote the book | AI-assisted | No | 
+The question is who made the first version of the words or pictures in the book, not how much you edited afterwards. You are asked when you publish and again when you republish.
+
+## A human pass that finds real errors
+- Check each fact, date and quotation against its source. Tools invent convincing references.
+- Look at hands, eyes, text and repeated patterns in every picture.
+- Read the book aloud. Repeated sentence shapes are easy to hear.
+- Have a native speaker read any translation.
+
+## Practical AI workflows for solo publishers
+Using AI responsibly to assist with research, editing checklists, and small-business operations? Explore our published guide Claude Skills for Small Business, featuring 60 free reusable skill templates you can adapt to your own publishing workflow.
+
+## Does Amazon KDP allow AI-generated books?
+Yes, if you tell KDP. You must disclose text, images or translations created by a tool when you publish or republish, and you remain responsible for quality and rights. Content that breaks the guidelines can still be removed.
+
+## Do I have to tell KDP that I used AI to fix grammar?
+No. KDP calls that AI-assisted: you wrote it and a tool helped you edit, check or brainstorm. Disclosure is for AI-generated content, where the tool made the first version, even if you changed it a lot.
+
+Sources:
+- KDP content guidelines, including AI disclosure: https://kdp.amazon.com/en_US/help/topic/G200672390
+- USPTO trademark search: https://www.uspto.gov/trademarks
+- WIPO Global Brand Database: https://branddb.wipo.int/
+
+---
+
+# Choose trim size, ink and paper
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/print-options/
+Reviewed: 2026-12-16
+
+Short answer: Choose trim size first, then ink, then paper. Paperbacks in black ink can have 24 to 828 pages on white paper, 776 on cream and 812 on groundwood, and large trims allow fewer. Ink applies to the whole book.
+
+## Match ink to content
+Black ink on white, cream or groundwood paper suits text-heavy books. Choose premium or standard color only when images must print in color; standard color is paperback only and needs at least 72 pages. Ink type is locked after publication due to ISBN requirements, so decide before setup. Groundwood paper costs about 5% less per page than white or cream.
+
+## Respect page-count ranges
+Paperback black and white runs 24-828 pages on white, 24-776 on cream and 24-812 on groundwood; premium color runs 24-828 and standard color 72-600. Hardcovers run 75-550 on every available ink. Large trims such as 8.5 x 11 inches cap lower. A trim larger than 6.12 inches wide or 9 inches tall counts as large and prints at a different cost.
+
+## Fix trim before design
+Choose the trim first, then design the interior and full-wrap cover to match. Custom paperback sizes must be 4-8.5 inches wide and 6-11.69 inches tall. Covers print on 220 GSM stock with glossy or matte finish; hardcovers use case laminate. You can switch black-and-white paperbacks between paper types after publishing, but a new trim or ink means a new edition with a new ISBN. Always check the result in KDP Print Previewer.
+
+## US printing cost at a glance
+Ink and paper | Pages | Regular trim | Large trim | 
+Black, white or cream | 24 to 110 | $2.30 | $2.84 | 
+Black, white or cream | above 110 | $1.00 + $0.012 per page | $1.00 + $0.017 per page | 
+Standard color | 72 to 600 | $1.00 + $0.0255 per page | $1.00 + $0.0402 per page | 
+Premium color | 42 to 828 | $1.00 + $0.065 per page | $1.00 + $0.08 per page | 
+Amazon.com rates from KDP’s printing cost page, copied in October 2026. Other marketplaces have their own table and rates change, so confirm yours in the official calculator.
+
+## The same 120 pages, three ways
+At 6 × 9 inches, black ink costs $2.44 a copy, standard color $4.06 and premium color $8.80. Color on five pages makes you pay color for all 120. If the pictures still work in gray, black ink keeps the price within reach.
+
+## Recheck a 132-page cover after an edit
+For an 8.5 × 11 inch paperback in black ink on white paper, adding eight pages takes the count to 140. At 0.002252 inches per page the spine grows by about 0.018 inches. Recalculate with the final count, compare the full PDF against the new template and inspect both folds. For a hardcover, start with the hardcover template and inspect the hinge and wrap separately.
+
+## What is the minimum number of pages for a KDP paperback?
+The minimum is 24 pages for black ink and premium color, and 72 pages for standard color. A hardcover needs at least 75. The maximum depends on the paper and the trim size.
+
+## Is cream or white paper better for a novel?
+Cream is the usual choice for novels, because it is softer on the eyes. It is thicker, so the spine is about 11% wider at the same page count. White suits puzzles, coloring pages and pictures.
+
+## Can only some pages be printed in color?
+You can use color on a few pages, but KDP charges for color ink on every page of the book. At 120 pages and 6 × 9 inches, standard color costs $4.06 a copy on Amazon.com and black ink $2.44.
+
+Sources:
+- Print options: trim, ink and paper: https://kdp.amazon.com/en_US/help/topic/G201834180
+- Paperback printing cost: https://kdp.amazon.com/en_US/help/topic/G201834340
+- Paperback submission guidelines: https://kdp.amazon.com/en_US/help/topic/G201857950
+- Create a paperback cover: https://kdp.amazon.com/en_US/help/topic/G201953020
+- Create a hardcover cover: https://kdp.amazon.com/en_US/help/topic/GDTKFJPNQCBTMRV6
+- KDP cover calculator and templates: https://kdp.amazon.com/cover-calculator
+
+---
+
+# Free publishing worksheets and templates
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/templates/
+Reviewed: 2026-12-16
+
+Short answer: Two free CSV sheets: one to compare similar books and one to track every production step with evidence. Use KDP’s own cover calculator for the exact cover template.
+
+## Research and plan
+Use the CSV worksheet to record competing titles and your own production plan. Replace sample fields with your data; never publish the worksheet as a finished book.
+
+## Get the exact cover template
+Use Amazon's cover calculator with the final trim, paper and page count. A generic full-wrap template cannot fit every book. The free cover check shows what to correct; always inspect the final PDF in KDP Print Previewer.
+
+## Compare against the official template
+Generate the official template for your final trim, paper and exact page count, then compare it with your own cover file layer by layer: total size, spine width, fold lines and bleed margins. Use the spine calculation consistently; premium and standard color use different thicknesses. Keep the template as a sizing reference only; build your design in your own file and confirm the result in KDP Print Previewer before publishing.
+
+## What is in each sheet
+Research sheet: one row per competing book, with a column for the complaint you could solve. Production checklist: one row per task, with a column for evidence, such as the name of the file you checked. Both open in Excel, Google Sheets or LibreOffice.
+
+## Name files so you never upload the wrong one
+Put the facts that change into the file name: number-search_6x9_120p_white_cover_v3.pdf. If the interior is 124 pages and the cover says 120p, you have found the mistake before KDP does.
+
+Sources:
+- KDP cover calculator and templates: https://kdp.amazon.com/cover-calculator
+- Create a paperback cover: https://kdp.amazon.com/en_US/help/topic/G201953020
+- Print options: trim, ink and paper: https://kdp.amazon.com/en_US/help/topic/G201834180
+
+---
+
+# KDP cover size error: find the right width and height
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/guides/cover-size/
+Reviewed: 2026-12-16
+
+Short answer: Cover width = 0.125 + trim width + spine + trim width + 0.125 inches. Cover height = trim height + 0.25 inches. Spine = pages × 0.002252 for white paper or × 0.0025 for cream.
+
+## Cause
+KDP compares the physical size of your cover PDF with the size it calculates for your book. The file must hold the back cover, the spine and the front cover on one page.
+
+## Steps
+- Write down the expected size and the submitted size from the KDP message.
+- Confirm the final page count, the trim size and the paper. A change to any of them moves the spine.
+- Run the cover check with those values to see the exact difference.
+- In your design app, change the canvas size. Do not stretch the artwork to fit.
+- Move the spine and front cover elements to the new fold lines, then export the PDF at actual size.
+
+## Worked example
+A 6 × 9 inch book with 120 pages on white paper has a spine of 120 × 0.002252 = 0.270 inches. The width is 0.125 + 6 + 0.270 + 6 + 0.125 = 12.520 inches and the height is 0.125 + 9 + 0.125 = 9.250 inches. Switch to cream paper and the spine becomes 0.300 inches, so the old file is 0.030 inches too narrow.
+
+## KDP says my cover is 6 inches wide. Why?
+You uploaded the front cover only. Build one page that contains back, spine and front.
+
+## The numbers are right but KDP still refuses the file.
+Look for a “fit to page” or “scale” option in the export window. It shrinks the page without telling you.
+
+## Does Kindle use the same file?
+No. A Kindle cover is the front image only, so keep a separate file for it.
+
+Sources:
+- Create a paperback cover: https://kdp.amazon.com/en_US/help/topic/G201953020
+- KDP cover calculator and templates: https://kdp.amazon.com/cover-calculator
+- Paperback submission guidelines: https://kdp.amazon.com/en_US/help/topic/G201857950
+
+---
+
+# KDP bleed error: add 0.125 inches the right way
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/guides/insufficient-bleed/
+Reviewed: 2026-12-16
+
+Short answer: A KDP paperback cover needs 0.125 inches (3.2 mm) of background past the cut line on every outside edge, so the file is 0.25 inches wider and taller than the trimmed cover.
+
+## Cause
+Paper shifts slightly when it is cut. Bleed is the extra 0.125 inches of background past the cut line, so a small shift never shows as a white strip.
+
+## Steps
+- Check that the canvas is 0.25 inches wider and 0.25 inches taller than the trimmed cover.
+- Extend the background color, photo or pattern to the new edge on all four sides.
+- Leave titles, faces and logos where they were: at least 0.25 inches from the outside edge of the file.
+- Export with bleed included and without crop marks.
+
+## Worked example
+The trimmed cover of a 6 × 9 book is 9 inches tall, so the file is 9.25 inches tall. If your photo stops at 9 inches, do not enlarge everything by 3%. Extend only the photo, or use a wider crop of it, and keep the text in place.
+
+## Does the spine need bleed?
+No. Bleed goes on the outside edges only: left, right, top and bottom of the whole wrap.
+
+## My background is white. Do I still need it?
+Yes. The file size has to match even when the extra area is white.
+
+## Is interior bleed the same?
+It is 0.125 inches too, but only on the top, bottom and outside edge. Page files are 0.125 wider and 0.25 taller than the trim.
+
+Sources:
+- Create a paperback cover: https://kdp.amazon.com/en_US/help/topic/G201953020
+- Paperback submission guidelines: https://kdp.amazon.com/en_US/help/topic/G201857950
+
+---
+
+# KDP spine text error: page count, width and safe space
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/guides/spine-text/
+Reviewed: 2026-12-16
+
+Short answer: KDP allows spine text only on paperbacks with more than 79 pages. Keep it at least 0.0625 inches (1.6 mm) from each edge of the spine.
+
+## Cause
+KDP prints spine text only on paperbacks with more than 79 pages. Even then the fold can shift by 0.0625 inches, so the usable strip is narrower than the spine.
+
+## Steps
+- If the book has 79 pages or fewer, remove all text from the spine.
+- Work out the spine width with the final page count and paper.
+- Take 0.0625 inches off each side. Letters must fit in what is left.
+- Center the text on the spine and compare it with the fold lines in the cover check.
+
+## Worked example
+A 120-page book on cream paper has a 0.300 inch spine and 0.175 inches of safe width. That is enough for type of about 11 points. At 80 pages on white paper the spine is 0.180 inches and the safe width drops to 0.055 inches, about 4 points, which is below KDP’s 7 point minimum. Leaving the spine empty is the better choice there.
+
+## Which way should the text read?
+For English books the title usually reads from top to bottom when the book stands upright.
+
+## Can the background change color at the fold?
+It can, but a small shift will show. A background that wraps round the spine hides it.
+
+## Why did it pass last month and fail now?
+You may have changed the page count or paper. Either one changes the spine.
+
+Sources:
+- Create a paperback cover: https://kdp.amazon.com/en_US/help/topic/G201953020
+- Paperback submission guidelines: https://kdp.amazon.com/en_US/help/topic/G201857950
+
+---
+
+# KDP image below 300 DPI: what it means and how to fix it
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/guides/low-resolution/
+Reviewed: 2026-12-16
+
+Short answer: Real DPI = image width in pixels ÷ printed width in inches. KDP asks for at least 300. Changing the DPI setting does not add pixels, so you need a larger original or a smaller placement.
+
+## Cause
+DPI is simply pixels divided by printed inches. A picture can look perfect on a phone and still have too few pixels for paper.
+
+## Steps
+- Find the pixel width of the original image.
+- Divide it by the width it will have on the printed cover. That is its real DPI.
+- Below 300, find a larger original or place the image smaller.
+- Export the cover as a print PDF and turn off “reduce file size”.
+
+## Worked example
+An image 1,800 pixels wide gives exactly 300 DPI across 6 inches. Stretch it to 6.125 inches to cover the bleed and it falls to 294. A 1,080 pixel social media picture across the same 6 inches is only 180.
+
+## Can I change the DPI setting to 300?
+That edits a label. The number of pixels stays the same, so the print looks the same.
+
+## Do AI upscalers help?
+They add pixels by guessing. Smooth art may look fine, while faces and lettering often look wrong. Inspect at full size.
+
+## Is more than 300 better?
+Up to a point. KDP recommends no more than 600 DPI. Beyond that the file only gets heavier.
+
+Sources:
+- Paperback submission guidelines: https://kdp.amazon.com/en_US/help/topic/G201857950
+- Create a paperback cover: https://kdp.amazon.com/en_US/help/topic/G201953020
+
+---
+
+# KDP barcode area: keep the back cover corner clear
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/guides/barcode-clearance/
+Reviewed: 2026-12-16
+
+Short answer: If your cover has no barcode, KDP prints one in the lower corner of the back cover beside the spine. Keep text, logos and faces out of that corner and confirm the area on the official template.
+
+## Cause
+If your cover has no barcode, KDP prints one in the lower corner of the back cover, next to the spine. Anything you placed there disappears under a white box.
+
+## Steps
+- Download the official template for your trim, paper and page count.
+- Put the template under your design and find the barcode box.
+- Move the last lines of the blurb, logos and web addresses out of it.
+- Check the fold lines again, because a wider spine moves the box too.
+
+## Worked example
+Our preview draws a box 2.0 × 1.2 inches, 0.25 inches from the spine and from the bottom cut line. It is a planning guide. On a 6 inch wide back cover it leaves about 3.5 inches to the side, enough for a short author note or a logo.
+
+## Can I add my own barcode?
+Yes. Follow Amazon’s instructions for it and tell KDP during upload that the cover already has one.
+
+## Should I draw a white box myself?
+You do not have to. Keep the background simple there and KDP adds its own.
+
+## Does the box change for right-to-left books?
+The wrap is laid out the other way round, so use the official template for that reading direction.
+
+Sources:
+- Create a paperback cover: https://kdp.amazon.com/en_US/help/topic/G201953020
+- KDP cover calculator and templates: https://kdp.amazon.com/cover-calculator
+
+---
+
+# Canva to KDP cover & bleed rejection fix guide
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/guides/canva-kdp-cover-fix/
+Reviewed: 2026-12-16
+
+Short answer: To stop Amazon KDP from rejecting a Canva cover, set your custom Canva canvas in inches to the full wrap width and height (including spine and 0.125-inch bleed), export as PDF Print with Flatten PDF enabled, and leave “Crop marks and bleed” unchecked.
+
+## Cause
+Canva is one of the fastest ways to design a book cover, yet Canva PDFs are among the most frequently rejected files in Amazon KDP’s Print Previewer. Nearly every Canva rejection comes from four predictable settings: building the canvas at trim size instead of full wrap size with bleed, turning on Canva’s “Crop marks and bleed” checkbox (which adds an extra 0.25 inches on top of your custom dimensions), exporting as “PDF Standard” instead of “PDF Print” with flattened transparency, or forgetting to recalculate the spine after editing your final page count.
+
+## Steps
+- Finalize your interior page count, trim size, and paper type (white, cream, or color) before opening Canva. Even a four-page change shifts the spine width.
+- Calculate your exact full wrap width and height in inches, including the 0.125-inch bleed on all four outside edges, and create a Custom Size canvas in Canva set to inches (not pixels or millimeters).
+- Upload Amazon’s official KDP cover template PNG onto a locked bottom layer stretched edge-to-edge so you can verify the front cover, back cover, spine folds, safe zone, and barcode box.
+- Extend every background color, gradient, and edge-to-edge photo all the way to the outer edge of the Canva canvas, while keeping titles, author names, faces, and logos at least 0.25 inches inside the trim line.
+- Hide or delete the KDP template layer, click Share → Download → PDF Print, enable “Flatten PDF”, choose CMYK (Canva Pro) or RGB (Canva Free), and leave “Crop marks and bleed” UNCHECKED because bleed is already built into your custom canvas size.
+- Run your downloaded Canva PDF through our free, browser-only KDP Cover Check before uploading to Amazon so you can inspect exact dimensions, DPI, fonts, and fold lines with zero file upload.
+
+## Worked example
+Suppose you design a 6 × 9 inch paperback with 140 pages on white paper. The spine width is 140 × 0.002252 = 0.315 inches. Your Canva custom canvas must be 0.125 + 6 + 0.315 + 6 + 0.125 = 12.565 inches wide by 9.250 inches tall. If you type 12.565 × 9.250 in Canva and also tick “Crop marks and bleed” on export, Canva silently outputs a 12.815 × 9.500 inch PDF with crop marks—triggering an instant KDP dimension rejection. Leaving that box unchecked produces the exact 12.565 × 9.250 inch wrap KDP expects.
+
+## Why does KDP reject my Canva PDF when I used the exact dimensions?
+Most often because “Crop marks and bleed” was checked in Canva’s download menu, adding extra margin around your already-sized wrap, or because you exported as PDF Standard instead of PDF Print.
+
+## Should I check Flatten PDF when exporting a KDP cover from Canva?
+Yes. Flattening PDF merges transparent layers, shadows, and decorative effects so KDP’s print rip does not render white boxes or drop fonts.
+
+## Can I use Canva Free RGB PDFs for Amazon KDP covers?
+Yes. Amazon KDP accepts RGB PDF Print exports from Canva Free and converts them for printing, though bright neon RGB colors will look slightly softer on paper than on screen.
+
+## What if Canva rounds my decimal inches when creating a custom size?
+Canva accepts up to three decimal places in inches; always verify the exported PDF’s exact physical width and height in our browser cover check before uploading to KDP.
+
+Sources:
+- Create a paperback cover: https://kdp.amazon.com/en_US/help/topic/G201953020
+- KDP cover calculator and templates: https://kdp.amazon.com/cover-calculator
+- Paperback submission guidelines: https://kdp.amazon.com/en_US/help/topic/G201857950
+
+---
+
+# Book rejections and account safety
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/rejections/
+Reviewed: 2026-12-16
+
+Short answer: Read the exact reason first. Most print rejections come from a cover size that no longer matches the page count, content too close to the edge, fonts that are not embedded, or a title that differs between the cover and the form.
+
+## Read the actual notice
+Distinguish formatting errors, metadata mismatch, rights requests and account restrictions. Save the original notice and identify the title, format and exact reason. Do not repeatedly submit an unchanged file.
+
+## Correct and verify
+For cover size use the official template for the final page count and paper. For interior margins use the correct bleed option and re-export. For intellectual property concerns supply genuine licenses or remove disputed content; if unsure, obtain advice.
+
+## Respond through official channels
+Describe the specific correction and attach requested evidence. Never create a second account to bypass restrictions, falsify documents or conceal AI-generated content. Keep version history and proof of rights for future releases.
+
+## Match the message to the cause
+What KDP says | Usual cause | Where to look | 
+Cover size does not match | Page count or paper changed after the cover was made | Cover check | 
+Text too close to the edge or gutter | Wrong margins, or bleed chosen without a bleed file | Interior check | 
+Fonts not embedded | The export preset left them out | Interior check | 
+Low-resolution image | A small image stretched to fill the page | Resolution calculator | 
+Title mismatch | The cover and the book details use different wording | Compare them character by character |
+
+## A reply that can be acted on
+Give the title, format and ASIN or ISBN, quote the exact reason in the notice, say what you changed and on which pages, and attach only the proof they asked for. Keep it short and factual. One clear message works better than five anxious ones.
+
+## Keep a resubmission log
+Suppose the notice flags the gutter on pages 8 and 10. Check the inside edge of both even pages and compare page 9. Record the source file, the changed setting and the exported file name. Reopen the exported pages, then recheck the final count and cover before replacing anything in Bookshelf.
+
+## Why did KDP reject my book cover?
+Most often the file is the wrong size. That happens when pages or paper changed after the cover was made, or when the design app exported without bleed. Recalculate with the final page count, then compare the PDF size with the result.
+
+## Can I upload a rejected book again?
+For a file problem, yes: correct the file and submit again. For a rights or content problem, answer the request in the email first. Sending the same files again solves nothing and can hurt the account.
+
+Sources:
+- Paperback submission guidelines: https://kdp.amazon.com/en_US/help/topic/G201857950
+- Create a paperback cover: https://kdp.amazon.com/en_US/help/topic/G201953020
+- KDP content guidelines, including AI disclosure: https://kdp.amazon.com/en_US/help/topic/G200672390
+- KDP Help Center: https://kdp.amazon.com/en_US/help
+
+---
+
+# Write accurate title, description and keywords
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/metadata/
+Reviewed: 2026-12-16
+
+Short answer: Title and subtitle together can have up to 200 characters and the description up to 4,000. The title must match the cover. Sales claims, promotions and other people’s trademarks are not allowed.
+
+## Title and subtitle rules
+Title and subtitle together must be 200 characters or less, with a colon added automatically before the subtitle on the detail page. Do not include generic keywords like "notebook" or "journal", other authors' or titles' names, trademarks without rights, sales-rank claims such as "bestselling", promotions such as "free", punctuation-only strings, HTML tags, or placeholders like "N/A". For print books the title must appear on the cover or spine.
+
+## Description limits
+The description field has a limit of 4000 characters, counted including any HTML you use. Aim for a short, scannable paragraph of about 150 words: state the main plot, theme or idea, open with a sentence that draws the reader in, and set the genre expectation. Basic HTML such as bold, italics and lists is supported; avoid unsupported tags, emoji, URLs and email addresses.
+
+## Keyword slots that add meaning
+Use up to seven keywords or short phrases per format. Think like a reader and put words in the natural search order. Avoid repeating words already in the title, categories or contributors, subjective quality claims, time-sensitive words such as "new" or "on sale", spelling variants of the same word, and any author name not associated with the book. Test candidate keywords in Amazon search before publishing.
+
+## A description, before and after
+Before: “The best puzzle book ever! Buy now! Perfect gift for everyone!”
+After: “Sixty number search puzzles in extra-large type, one to a page, with every solution at the back. The first twenty are short warm-ups, and the grids grow slowly from there. Printed on 8.5 × 11 inch pages that lie open on a table.”
+The second version makes no claim that can be disputed. It lets the right reader recognize the book and the wrong reader leave without a bad review.
+
+## Check three places for the same title
+The cover, the title page inside and the title field should agree, including the subtitle and volume number. Small differences such as “Vol. 2” and “Volume 2” are a common reason for a book to come back.
+
+## Distinguish a public-domain edition
+Before using an older work, document the rights for the text, translation and images in the intended territories. If a free version exists, check the KDP differentiation rules. A new cover alone is insufficient. For an annotated edition, show what your original commentary adds, use the required title designation and summarize the additions at the start of the description.
+
+## How long can a KDP book title be?
+The title and subtitle together can have up to 200 characters. The description can have up to 4,000, and its HTML tags count. Short titles are easier to read on a phone.
+
+## Can I change my book title after publishing?
+On a printed book, most title and author details are fixed once it is live, and so is the ISBN. You can still change the description, keywords, categories and price. Check the title on the cover, the title page and the form before you publish.
+
+Sources:
+- Book titles and editions: https://kdp.amazon.com/en_US/help/topic/GW7J4WEKBVU25YEC
+- Metadata guidelines for books: https://kdp.amazon.com/en_US/help/topic/G201097560
+- Book description: https://kdp.amazon.com/en_US/help/topic/G201189630
+- Keywords: https://kdp.amazon.com/en_US/help/topic/G201298500
+- Publishing public domain content: https://kdp.amazon.com/en_US/help/topic/G200743940
+
+---
+
+# KDP payments and taxes
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/payments/
+Reviewed: 2026-12-16
+
+Short answer: KDP normally pays about 60 days after the end of the sales month. The methods you can use depend on the country of your bank account, not your nationality. PayPal is not a direct option.
+
+## Account setup
+Use your legal identity, one permitted KDP account and bank details matching the account holder. Check the payment options for your bank country. Egypt has EGP direct deposit for many marketplaces; exceptions exist. PayPal is not a direct KDP payment method.
+
+## Tax interview
+Complete the tax interview truthfully. A non-US individual may use W-8BEN; US-source withholding depends on eligibility and treaty status, potentially up to 30%. Do not invent a US address or tax ID. Ask a qualified adviser about local obligations.
+
+## Reconcile payments
+Payments are generally issued about 60 days after the sales month ends, or longer for expanded distribution. Match marketplace, currency and royalty report against bank deposits. Track exchange differences, withholding and business expenses separately.
+
+## Read a royalty statement
+A sale in March on Amazon.de is counted in euros, closes at the end of March, and is normally paid about 60 days later. One bank deposit can therefore cover sales you had forgotten about. Keep a small table and the numbers stop being a mystery.
+Column | Where it comes from | 
+Sales month and marketplace | KDP Reports | 
+Royalty in that currency | KDP Reports | 
+Tax withheld | KDP payment details | 
+Amount and date received | Your bank | 
+Exchange or bank fee | The difference between the two |
+
+## Before you link a bank or a payment provider
+The methods open to you follow the country of the bank, not your passport. Ask the bank which currencies it accepts, what it charges for incoming transfers and how your name appears on the account.
+- A payment service provider works only if it is on Amazon’s current participant list. Check the list yourself before you sign up.
+- PayPal is not a direct way to receive KDP royalties.
+- Never send bank details or identity documents to this site or to anyone who offers to set up the account for you.
+
+## When money does not arrive
+- Check that the marketplace reached its minimum, if your payment method has one.
+- Check for a message in Getting Paid about your bank details.
+- Compare the name on the bank account with the name on the KDP account.
+- Ask the bank about the date and reference shown in KDP, then contact KDP.
+
+## Trace one missing marketplace payment
+Take one sale from the Payments report. Note the marketplace, reporting month, selected payment method and status. Check its threshold before combining it with anything else. For an Egyptian bank, the listed route for Amazon.com is EGP direct deposit while Amazon.com.br lists a USD wire. Verify both in Getting Paid before asking your bank to trace a transfer.
+
+## When does Amazon KDP pay royalties?
+About 60 days after the end of the month in which the sale was recorded. A sale in March is normally paid around the end of May. Expanded Distribution sales take about 90 days.
+
+## Does KDP pay through PayPal?
+No. KDP pays by direct deposit, wire transfer or check, and the choice depends on the country of your bank account and the store that made the sale.
+
+## Is there a minimum payment on KDP?
+Direct deposit has no minimum, so you are paid whatever the amount. Wire transfers and checks have a minimum for each store, listed on KDP’s payment threshold page.
+
+Sources:
+- Payment options by bank location: https://kdp.amazon.com/en_US/help/topic/GJD7DFFX6X88AK46
+- When will I get paid?: https://kdp.amazon.com/en_US/help/topic/GK2MKZUL6U3SFBPZ
+- Paperback royalty: https://kdp.amazon.com/en_US/help/topic/G201834330
+- Payment thresholds: https://kdp.amazon.com/en_US/help/topic/G201207800
+- Troubleshoot payment issues: https://kdp.amazon.com/en_US/help/topic/G4EQZQ73RYEX8RQQ
+
+---
+
+# Free book marketing
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/marketing/
+Reviewed: 2026-12-16
+
+Short answer: Fix the book page first: readable cover, clear description, honest sample. Then pick one or two channels. An ad that costs more per sale than your royalty loses money on every copy.
+
+## Improve the product page
+Test whether the cover title is readable at thumbnail size. Write an accurate description with audience, contents and benefits. Add representative interior samples using available A+ Content and claim your author profile in Author Central.
+
+## Run a four-week organic plan
+Week 1: publish three useful samples. Week 2: create short demonstrations and Pinterest pins. Week 3: answer relevant community questions while respecting group rules. Week 4: compare reach, clicks where measurable and actual royalties. Repeat the formats that earn meaningful engagement.
+
+## Protect trust and budget
+Do not purchase reviews, offer rewards for reviews or spam links. Ask for honest feedback without conditions. Ads are optional; calculate contribution after printing and ad costs. If a sale yields $3 before advertising, spending $5 to acquire it is a loss before other costs.
+
+## Fix the page before you send anyone to it
+Open your book page on a phone. A visitor decides in a few seconds, from a cover about the size of a stamp.
+- Can you read the title without zooming?
+- Do the first two lines of the description say who the book is for?
+- Does the sample show the inside as it really is?
+- Is the price in line with the books next to it?
+If any answer is no, more visitors will not help yet.
+
+## Free ways to reach readers
+- Post one puzzle or page on Monday and its solution on Tuesday.
+- Answer questions in groups where your readers already talk, and read the rules before you share a link.
+- Offer a free sample page on your own site in return for nothing.
+- Send a short note to a library, school or club that suits the book.
+Pick one or two and keep going for a month. Note visits, clicks and sales once a week, then drop what gives nothing.
+
+## Judge an ad by one number
+Work out the royalty for one copy first. If it is $4.75, an ad that spends more than $4.75 per sale loses money on that sale. If one click in ten leads to a sale, the most you can pay per click and break even is about $0.47. Replace these with your own figures, and stop an ad that has spent three or four royalties without a sale.
+
+## What you may never do for reviews
+No payment, gifts, swaps or free books in exchange for a review, and no reviews from family. Asking every reader for an honest opinion, with nothing attached, is fine.
+
+## Can I ask friends and family to review my book?
+No. Amazon does not allow reviews from people close to the author, and you may not offer money, gifts or refunds for a review. You can invite ordinary readers to leave an honest opinion, without conditions.
+
+## How do I promote a KDP book with no budget?
+Fix the product page first. Then choose one channel where your readers already are and post something useful each week, such as one puzzle and its solution. Write down visits and sales every week, and change one thing at a time.
+
+Sources:
+- Amazon Author Central: https://author.amazon.com/
+- KDP content guidelines, including AI disclosure: https://kdp.amazon.com/en_US/help/topic/G200672390
+- Paperback royalty: https://kdp.amazon.com/en_US/help/topic/G201834330
+
+---
+
+# Open a KDP account step by step
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/account-setup/
+Reviewed: 2026-12-16
+
+Short answer: Sign up at kdp.amazon.com with your legal name, turn on two-step verification, add a bank account in your own name and complete the tax profile. Enter your pen name on the book, never in the account details.
+
+## Before you start
+- Your ID, with the name spelled the way you will type it.
+- Your address and a phone you will keep.
+- Your bank details in the format your country uses, such as an IBAN.
+- Your tax number, if your country issues one.
+Fifteen quiet minutes with these in front of you prevents most later trouble. The usual cause of a refused check is a name that differs by one letter between the account, the ID and the bank.
+
+## The steps
+- Go to kdp.amazon.com and sign in with an Amazon account, or choose Sign up.
+- Enter your legal name and address. Payments and tax forms are issued under this name.
+- Set up two-step verification. You will need it each time you open account details.
+- Under Getting Paid, add your bank account and choose the country where the bank is.
+- Open Tax Information and complete the tax profile. Books cannot be published until it is validated.
+- If KDP asks for identity verification, follow the request inside your account.
+
+## If KDP asks for your ID
+Passports, driver’s licences and residency permits are the usual documents, and the list differs by country. Use a phone and photograph the real card. A photo of a screen, a paper copy, a utility bill or a work badge is not accepted.
+The name and country under Your Identity must match the document before you submit. Correct the account first, then send the photo.
+
+## When something goes wrong
+Problem | What to check first | 
+Identity refused | Name spelling, country, glare or cropped corners in the photo | 
+Bank account refused | Account holder name, IBAN, and whether the bank accepts the currency | 
+Tax profile incomplete | Legal name and tax number exactly as on official papers | 
+Account suspended | The email from KDP. Reply through the official channel with facts and documents | 
+Never open a second account to get round a problem. KDP allows one account per person, and a replacement puts your books and payments at risk.
+
+## Can I have two KDP accounts?
+No. KDP allows one account per person. You can publish under several pen names from the same account. Opening a second account to get round a problem can put your books and payments at risk.
+
+## Can I use a pen name on KDP?
+Yes. Put the pen name in the author field of the book. Your account, bank and tax details must carry your legal name, and readers do not see it on the book page.
+
+## Why was my KDP identity check refused?
+The usual causes are a name that differs between the account and the document, the wrong country, or a photo with glare or cut corners. Correct the account details first, then photograph the real document.
+
+Sources:
+- Create a KDP account: https://kdp.amazon.com/en_US/help/topic/G200620010
+- Verify your identity: https://kdp.amazon.com/en_US/help/topic/GH7TYHP6FR9QAUM9
+- Accepted IDs: https://kdp.amazon.com/en_US/help/topic/GPNK6AZSQH5JCL8G
+- Payment options by bank location: https://kdp.amazon.com/en_US/help/topic/GJD7DFFX6X88AK46
+
+---
+
+# Format a Kindle eBook that reads well
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/ebook-formatting/
+Reviewed: 2026-12-16
+
+Short answer: Upload an EPUB, DOCX or KPF file. Use real heading styles, let the text flow instead of fixing pages, and test on a phone and a tablet in Kindle Previewer. MOBI files are no longer accepted.
+
+## An eBook has no fixed pages
+Readers choose the font, the size and the margins, so “page 12” means something different on every screen. Anything that depends on a fixed position will break: text lined up with spaces, page numbers typed by hand, a table of contents with page numbers.
+This is why a print PDF makes a poor eBook. Start from the manuscript and prepare a separate file.
+
+## Choose the file type
+File | Use it when | Watch for | 
+DOCX | The book is mostly text and you write in Word | Use heading styles, not bold text | 
+EPUB | You work in an app that exports EPUB | Test it in Kindle Previewer first | 
+KPF | You want Amazon’s own layout tool | Made with the free Kindle Create app | 
+KDP stopped accepting MOBI for fixed-layout books in March 2025, and for ordinary books years earlier. Older tutorials still recommend it.
+
+## Prepare the manuscript
+- Give every chapter title the Heading 1 style.
+- Start chapters with a page break, not a row of empty lines.
+- Set the first-line indent in the paragraph style, not with the Tab key.
+- Insert an automatic table of contents, so each entry is a link.
+- Remove page numbers, headers and footers.
+
+## Pictures
+Use JPEG or PNG in sRGB color. Kindle devices do not support TIFF, and transparent areas turn white. Blurry pictures can put a quality warning on your product page, so insert the original rather than a screenshot. Many readers use a black-and-white screen, so check that charts still make sense in gray.
+
+## The test that finds most faults
+Open the book in Kindle Previewer and look at a phone, a tablet and an e-reader. Change the type to the largest size. Tap five entries in the table of contents. Then read one full chapter on your own phone.
+
+## Can I upload a PDF as a Kindle eBook?
+KDP accepts PDF for a short list of languages, and Arabic is not one of them. Even where it is allowed, a PDF makes a poor eBook because the text does not adapt to the screen. Use DOCX, EPUB or KPF.
+
+## Does KDP still accept MOBI files?
+Not for new uploads. Use EPUB, DOCX or KPF. Guides that recommend MOBI are out of date.
+
+Sources:
+- Supported eBook file formats: https://kdp.amazon.com/en_US/help/topic/G200634390
+- Getting started with Kindle Create: https://kdp.amazon.com/en_US/help/topic/GUGQ4WDZ92F733GC
+- Image guidelines for reflowable eBooks: https://kdp.amazon.com/en_US/help/topic/G75V4YX5X8GRGXWV
+- eBook cover requirements: https://kdp.amazon.com/en_US/help/topic/G200645690
+- End of MOBI support: https://kdp.amazon.com/en_US/help/topic/GULSQMHU5MNH4EZM
+
+---
+
+# Price a Kindle eBook: 35% or 70%?
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/ebook-pricing/
+Reviewed: 2026-12-16
+
+Short answer: On Amazon.com the 70% option needs a price from $2.99 to $12.99 and takes $0.15 per MB for delivery. Outside that range the rate is 35% with no delivery charge. The eBook must also cost at least 20% less than your print edition.
+
+## The two options on Amazon.com
+| 35% option | 70% option | 
+Lowest price | $0.99, $1.99 from 3 MB, $2.99 from 10 MB | $2.99 | 
+Highest price | $200 | $12.99 | 
+Delivery charge | None | $0.15 per MB | 
+Print edition rule | None | At least 20% cheaper than print | 
+The upper limit for 70% was $9.99 until July 7, 2026, so many older guides still show that number. Books made mainly of public domain text get 35% only. Each marketplace has its own limits.
+
+## Three worked examples
+- $4.99, 2 MB, 70%: delivery is $0.30. ($4.99 − $0.30) × 70% = $3.28.
+- $2.98, any size under 3 MB, 35%: $2.98 × 35% = $1.04. One cent more and the 70% option opens up.
+- $4.99, 20 MB, 70%: delivery is $3.00. ($4.99 − $3.00) × 70% = $1.39. The 35% option gives $1.75, so here the smaller rate pays more.
+The third case surprises people with picture books. Compress the images, then work out both options.
+
+## Check it against your print price
+If the paperback costs $11.99, the eBook can be at most $9.59 to stay on the 70% option. Put the paperback on sale at $5.99 and the limit falls to $4.79. Look at both prices whenever you change one.
+
+## Choosing a number
+- Find ten similar eBooks and note the prices.
+- Take the middle price, not the lowest.
+- Work out your royalty at that price with your real file size.
+- Leave it alone for a month before judging it.
+A low price does not guarantee sales, and a high one needs a reason the reader can see. Nothing here predicts how many copies you will sell.
+
+## What price range gets the 70% royalty on Kindle?
+On Amazon.com the price must be from $2.99 to $12.99. The upper limit was $9.99 until July 7, 2026. The eBook must also cost at least 20% less than the print edition.
+
+## Is 35% ever better than 70%?
+Yes, with a large file. A $4.99 eBook of 20 MB pays $1.39 at 70%, because delivery takes $3.00. At 35% there is no delivery charge and it pays $1.75.
+
+Sources:
+- eBook list price requirements: https://kdp.amazon.com/en_US/help/topic/G200634560
+- Digital book pricing page: https://kdp.amazon.com/en_US/help/topic/G200634500
+- KDP printing cost and royalty calculator: https://kdp.amazon.com/en_US/royalty-calculator
+
+---
+
+# KDP Select: what you gain and what you give up
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/kdp-select/
+Reviewed: 2026-12-16
+
+Short answer: KDP Select is a free 90-day program for Kindle eBooks. Your book joins Kindle+ and you can run promotions, but during those 90 days the eBook cannot be sold or given away anywhere else. It renews unless you turn renewal off.
+
+## The exchange
+You get | You give | 
+The book is included in Kindle+, Amazon’s reading subscription | Digital exclusivity for 90 days | 
+A share of a monthly fund for pages read | No eBook on your site or other stores | 
+Up to 5 free days, or one countdown deal, in each term | Only one of the two promotion types per term | 
+70% in Brazil, Japan, Mexico and India if the price qualifies | You must remember the renewal date | 
+Many pages and guides still call the subscription Kindle Unlimited. KDP’s current help pages say Kindle+.
+
+## What exclusivity covers
+It covers the digital edition only. You can keep selling the paperback anywhere, and public libraries are allowed. A free PDF of the book on your own site, an old copy in another eBook store or a giveaway on a reading app all break the rule, so search for your title before you enroll.
+
+## Promotions, and their small print
+- Free Book Promotion: up to 5 days in each 90-day term. You earn no royalty on free copies.
+- Kindle Countdown Deal: Amazon.com and Amazon.co.uk only, after 30 days in the program, for books priced from $2.99 to $24.99 in the US.
+Free days bring downloads, and many of those copies are never opened. Judge a promotion by what happens in the two weeks after it ends.
+
+## Should you enroll?
+It suits a first novel or a series whose readers use the subscription. It fits badly if you already sell the eBook elsewhere, give it to newsletter subscribers, or publish mainly on paper. Try one term, write down the end date, and turn off automatic renewal on the first day if you only want a trial.
+
+## Does KDP Select cover paperbacks?
+No. Exclusivity applies to the eBook only. You can sell the paperback in any store while the eBook is enrolled.
+
+## Can I leave KDP Select before 90 days?
+You can turn off automatic renewal at any time, but the eBook normally stays exclusive until the current 90-day term ends. Put the end date in your calendar.
+
+Sources:
+- KDP Select: https://kdp.amazon.com/en_US/help/topic/G200798990
+- KDP Select enrollment: https://kdp.amazon.com/en_US/help/topic/GD9PMU58BV24QFZ7
+- Free book promotions: https://kdp.amazon.com/en_US/help/topic/G201298240
+- Kindle Countdown Deals: https://kdp.amazon.com/en_US/help/topic/G201293780
+
+---
+
+# Do you need an ISBN? Free or your own
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/isbn/
+Reviewed: 2026-12-16
+
+Short answer: Paperbacks and hardcovers need an ISBN, and KDP gives one free. eBooks and low-content books do not need one. Every format needs a different number, and you cannot change it after the book is published.
+
+## Which books need one
+Book | ISBN | Free from KDP? | 
+Kindle eBook | Optional | Not needed | 
+Paperback or hardcover | Required | Yes | 
+Low-content book, such as a notebook or planner | Optional | No, use your own or none | 
+An ISBN identifies one edition of one format. Your paperback and hardcover need two different numbers, and a heavily revised edition needs a new one.
+
+## Free or your own?
+With the free number, KDP registers your book with Bowker, the US agency. It costs nothing and works well for most first books sold on Amazon.
+Buying your own makes sense when you want your own publishing name on the record or plan to print with other companies. You get it from the official agency in your country. In some countries the national library issues it free, so look there before paying anyone.
+
+## If you use your own
+- Register the title, author and imprint with the agency first.
+- Copy all three into KDP exactly. The fields are case-sensitive, and one extra space is enough for an error.
+- Print the same number on the copyright page.
+- Use a new number for each format.
+
+## Decide before you publish
+Once a book is live, its ISBN is fixed. A change means unpublishing it and setting up a new edition, and reviews may not follow. The same goes for the low-content box: be honest about it. Puzzle books are generally not low-content, while blank journals are.
+
+## Does KDP give you a free ISBN?
+Yes, for paperbacks and hardcovers. The free number is for that KDP edition only. Low-content books such as blank journals cannot use it.
+
+## Can I use one ISBN for the paperback and the hardcover?
+No. Each format needs its own number. The eBook does not need one, because Amazon gives it an ASIN.
+
+Sources:
+- Get an ISBN: https://kdp.amazon.com/en_US/help/topic/GTJ8LBXL6Z4WV5QX
+- What is an ISBN and imprint?: https://kdp.amazon.com/en_US/help/topic/G201834170
+- Low-content books: https://kdp.amazon.com/en_US/help/topic/GGE5T76TWKA85DJM
+- Change or view your ISBN: https://kdp.amazon.com/en_US/help/topic/G8BYTM8CVK74676V
+- Troubleshoot ISBN errors: https://kdp.amazon.com/en_US/help/topic/GRBXANE8Q9P9V2FL
+
+---
+
+# Order a proof copy and know what to look for
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/proof-copies/
+Reviewed: 2026-12-16
+
+Short answer: You can order up to five proof copies of a draft book after you approve it in Print Previewer. You pay the printing cost plus shipping. The cover carries a “Not for Resale” band, and you earn no royalty on it.
+
+## Proof copy or author copy?
+| Proof copy | Author copy | 
+When | Before publishing, while the book is a draft | After the book is live | 
+Marking | “Not for Resale” band, no ISBN | Same as the book customers get | 
+Most per order | 5 | 999 | 
+Price | Printing cost plus shipping | Printing cost plus shipping |
+
+## How to order
+- Finish the files and approve the book in Print Previewer.
+- On your Bookshelf, open the menu beside the book and choose Request Printed Proofs.
+- Pick the quantity and the Amazon store closest to your address.
+- Wait for the email, usually within four hours, and complete the order from its link. The copies stay in your cart for 24 hours.
+Shipping is not free, even with Prime, and it can cost more than the book. The last page of the checkout shows the total before you pay.
+
+## A ten-minute inspection
+- Cover: is the title centred on the spine? Is there any white at the edges?
+- Binding: open the middle of the book. Can you read the words beside the fold?
+- Type: read one page in ordinary evening light.
+- Pictures: look for gray where you expected white, and lines that break up.
+- Order: flip through every page number and every chapter opening.
+- Use: color a page, solve a puzzle or write in it with a real pen.
+Mark problems on the copy itself with a pen. Fix everything in one pass, then check the new files again before you upload.
+
+## If you cannot order one
+Shipping may be slow or expensive where you live. Print ten pages at actual size on an ordinary printer, fold them, and look at the margins and type. It does not show color or paper quality, but it finds most layout faults.
+
+## How much does a KDP proof copy cost?
+You pay the printing cost plus shipping. A 120-page black ink book at 6 × 9 inches prints for $2.44 at US rates. Shipping is extra and can be more than the book itself.
+
+## Can I sell my proof copies?
+No. They carry a “Not for Resale” band and have no ISBN. Order author copies after the book is live if you want copies to sell.
+
+Sources:
+- Proof and author copies: https://kdp.amazon.com/en_US/help/topic/G7BBN68RYX5UMDZF
+- Order a proof or author copy: https://kdp.amazon.com/en_US/help/topic/GVEG4YA9G2T7N6DR
+- What proof and author copies cost: https://kdp.amazon.com/en_US/help/topic/G2MYNEKHT443C2H2
+- Proof copy order problems: https://kdp.amazon.com/en_US/help/topic/GYJLDRTEXRQQA9BY
+
+---
+
+# Amazon Ads for books: start small, stop early
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/amazon-ads/
+Reviewed: 2026-12-16
+
+Short answer: With Sponsored Products you pay only when someone clicks, and you set the bid and the budget. Work out your royalty per copy first. If ads cost more per sale than that royalty, every sale loses money.
+
+## The two ad types
+Sponsored Products show one book in search results and on other product pages. This is the place to start.
+Sponsored Brands show several books or a video. They need at least three titles under one pen name in Author Central.
+Ads run in the US, Canada, Mexico, the UK, Germany, Italy, Spain, France, the Netherlands, India, Australia and Japan. Where you live does not matter. The store you advertise in does.
+
+## Before you spend anything
+- Claim your book in Author Central with the same account you use for ads. A new claim can take up to 48 hours to appear.
+- Read your product page on a phone. Ads send people there, and a weak page wastes every click.
+- Make sure the page supports every claim in the ad.
+- Decide the total amount you can lose without trouble, and write it down.
+
+## Set a bid from your royalty
+Say the royalty is $4.75 and you guess that one click in ten becomes a sale. Ten clicks may then cost $4.75 at most, so the break-even bid is about $0.47. Bid lower than that, because one in ten is optimistic for a new book.
+Clicks per sale | Break-even bid at $4.75 royalty | 
+5 | $0.95 | 
+10 | $0.47 | 
+20 | $0.24 |
+
+## Read the first two weeks
+- Few impressions: the bid is low or the keywords are rare.
+- Impressions but few clicks: the cover, title or price does not fit that search.
+- Clicks but no sales: the product page is the problem. Pause and fix it.
+- Three or four royalties spent with no sale: stop that keyword.
+Reviews of new ads usually take a day and can take three business days. Ads do not repair a book that readers do not want, and no campaign guarantees a profit.
+
+## How much should I bid on Amazon Ads for a book?
+Divide your royalty by the number of clicks you need for one sale. With a $4.75 royalty and one sale in ten clicks, you break even at $0.47 a click. Start below that.
+
+## When should I stop an Amazon ad?
+A simple rule is to stop a keyword after it has spent three or four royalties without a sale. If people click and do not buy, look at the product page before you raise the bid.
+
+Sources:
+- Advertising for KDP books: https://kdp.amazon.com/en_US/help/topic/G201499010
+- Amazon Author Central: https://author.amazon.com/
+- KDP printing cost and royalty calculator: https://kdp.amazon.com/en_US/royalty-calculator
+
+---
+
+# Cover Studio, Cover Creator or your own file?
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/cover-tools/
+Reviewed: 2026-12-16
+
+Short answer: Cover Creator is open to everyone and is the quickest start. Cover Studio is Amazon’s newer editor with live checks, still in beta for selected authors. Your own PDF gives full control, but you must get the size right yourself.
+
+## The three routes
+| Cover Creator | Cover Studio | Your own PDF | 
+Who can use it | Everyone | Beta, selected authors | Everyone | 
+Spine width | Automatic | Automatic | You calculate it | 
+Design freedom | Limited templates | Templates and layers | Full | 
+File checks | Basic | Live, errors block submission | None until you upload | 
+Use outside Amazon | No | No | Yes | 
+Amazon described Cover Studio as a limited beta when we last read its page. If you do not see it in your account, you have not missed a setting.
+
+## When KDP’s tools are enough
+A simple cover with one picture and clear type does well in either tool. The spine follows your page count, so the most common rejection cannot happen. Save Cover Studio work as a draft yourself, because it does not save automatically.
+
+## When to make your own
+- You want a design that does not share a template with other books.
+- You print with another company as well and need to keep the file.
+- You work with a designer.
+- Your series needs exactly matching spines.
+In these cases take the size from the official calculator, design on that canvas, and run the finished file through our cover check before uploading.
+
+## Rules that apply to all three
+- Pictures at 300 DPI. Cover Studio refuses anything below 200.
+- Text no smaller than 7 points.
+- 0.125 inches of bleed on a paperback.
+- Spine text only when the book is thick enough. One KDP page says more than 79 pages and another says at least 79, so plan for 80.
+- The title on the cover must match the title in the book details.
+
+## Is KDP Cover Creator free?
+Yes. It is open to every KDP author and sets the spine width for you. Its layouts are limited, and the finished cover is for use on Amazon.
+
+## Can I design a KDP cover in Canva?
+You can use any app that exports a PDF at an exact size. Set the canvas to the full cover width and height, including bleed and spine, and check that the licence of every picture and font allows commercial use.
+
+Sources:
+- Cover Studio: https://kdp.amazon.com/en_US/help/topic/GZCSY2RL5G699Y4D
+- Cover Creator: https://kdp.amazon.com/en_US/help/topic/G201113520
+- Create a paperback cover: https://kdp.amazon.com/en_US/help/topic/G201953020
+- KDP cover calculator and templates: https://kdp.amazon.com/cover-calculator
+
+---
+
+# KDP numbers: cover sizes, spine widths and limits
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/kdp-numbers/
+Reviewed: 2026-12-16
+
+Short answer: A 6 × 9 inch KDP paperback with 120 white pages has a 0.270 inch spine and a 12.520 × 9.250 inch cover. It costs $2.44 to print on Amazon.com in black ink. The tables below cover other page counts and sizes.
+
+## Spine width by page count
+Pages | White | Cream | Premium color | 
+80 | 0.180 | 0.200 | 0.188 | 
+100 | 0.225 | 0.250 | 0.235 | 
+120 | 0.270 | 0.300 | 0.282 | 
+150 | 0.338 | 0.375 | 0.352 | 
+200 | 0.450 | 0.500 | 0.469 | 
+250 | 0.563 | 0.625 | 0.587 | 
+300 | 0.676 | 0.750 | 0.704 | 
+400 | 0.901 | 1.000 | 0.939 | 
+In inches. The width is the same at every trim size, because it depends only on paper thickness.
+
+## Full cover size on white paper
+Pages | 5 × 8 | 5.5 × 8.5 | 6 × 9 | 8.5 × 11 | 
+80 | 10.430 × 8.25 | 11.430 × 8.75 | 12.430 × 9.25 | 17.430 × 11.25 | 
+100 | 10.475 × 8.25 | 11.475 × 8.75 | 12.475 × 9.25 | 17.475 × 11.25 | 
+120 | 10.520 × 8.25 | 11.520 × 8.75 | 12.520 × 9.25 | 17.520 × 11.25 | 
+150 | 10.588 × 8.25 | 11.588 × 8.75 | 12.588 × 9.25 | 17.588 × 11.25 | 
+200 | 10.700 × 8.25 | 11.700 × 8.75 | 12.700 × 9.25 | 17.700 × 11.25 | 
+250 | 10.813 × 8.25 | 11.813 × 8.75 | 12.813 × 9.25 | 17.813 × 11.25 | 
+300 | 10.926 × 8.25 | 11.926 × 8.75 | 12.926 × 9.25 | 17.926 × 11.25 | 
+400 | 11.151 × 8.25 | 12.151 × 8.75 | 13.151 × 9.25 | 18.151 × 11.25 | 
+In inches, with bleed on every side. Multiply by 300 for pixels.
+
+## Page limits
+Trim | Black ink, white paper | Black ink, cream paper | Black ink, groundwood paper | Standard color | Premium color | 
+6 × 9 | 24–828 | 24–776 | 24–812 | 72–600 | 24–828 | 
+8.25 × 8.25 | 24–800 | 24–750 | 24–784 | 72–600 | 24–800 | 
+8.5 × 8.5 | 24–590 | 24–550 | 24–578 | 72–600 | 24–590 | 
+8.5 × 11 | 24–590 | 24–550 | 24–578 | 72–600 | 24–590 | 
+8.27 × 11.69 | 24–780 | 24–730 | 24–764 | Not offered | 24–590 | 
+Amazon.com table. Most other sizes share the 6 × 9 limits. Hardcovers take 75 to 550 pages.
+
+## Minimum margins
+Pages | Inside | Outside | With bleed | 
+24–150 | 0.375 | 0.25 | 0.375 | 
+151–300 | 0.5 | 0.25 | 0.375 | 
+301–500 | 0.625 | 0.25 | 0.375 | 
+501–700 | 0.75 | 0.25 | 0.375 | 
+701–828 | 0.875 | 0.25 | 0.375 | 
+In inches. The outside margin includes the top and bottom.
+
+## US printing cost in black ink
+Pages | Regular trim | Large trim | 
+60 | $2.30 | $2.84 | 
+100 | $2.30 | $2.84 | 
+120 | $2.44 | $3.04 | 
+150 | $2.80 | $3.55 | 
+200 | $3.40 | $4.40 | 
+300 | $4.60 | $6.10 | 
+400 | $5.80 | $7.80 | 
+Amazon.com rates on white or cream paper. 8.5 × 11 is a large trim. Other stores have different rates.
+
+## The price where the 60% rate starts
+Currency | Price | 
+USD | 9.99 | 
+GBP | 7.99 | 
+EUR | 9.99 | 
+CAD | 13.99 | 
+AUD | 13.99 | 
+JPY | 1000 | 
+PLN | 40 | 
+SEK | 110 | 
+Below that price the rate is 50%. Printing is taken off after the rate is applied.
+
+## Download the full table
+The CSV file has the cover size and spine for every official paperback trim on five papers. It comes from the same formulas our tools use. Check the official template before your final design.
+Download the CSV
+
+## How wide is the spine of a 100-page KDP book?
+It is 0.225 inches on white paper and 0.250 inches on cream. KDP allows spine text at that thickness, with 0.0625 inches left clear on each side.
+
+## What is the maximum number of pages on KDP?
+For most trim sizes it is 828 pages in black ink on white paper and 776 on cream. At 8.5 × 11 inches the limits are 590 and 550.
+
+Sources:
+- Print options: trim, ink and paper: https://kdp.amazon.com/en_US/help/topic/G201834180
+- Paperback submission guidelines: https://kdp.amazon.com/en_US/help/topic/G201857950
+- Create a paperback cover: https://kdp.amazon.com/en_US/help/topic/G201953020
+- Paperback printing cost: https://kdp.amazon.com/en_US/help/topic/G201834340
+- Paperback royalty: https://kdp.amazon.com/en_US/help/topic/G201834330
+
+---
+
+# Publish on KDP from Egypt: bank, tax and language
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/kdp-egypt/
+Reviewed: 2026-12-16
+
+Short answer: You can publish on KDP from Egypt and be paid by direct deposit in Egyptian pounds for most Amazon stores. US withholding is 30% by default and 15% if you claim the tax treaty. Arabic is supported for eBooks, not for printed books.
+
+## How each store pays an Egyptian bank
+Store | Direct deposit | Wire | 
+Amazon.com | EGP | – | 
+Amazon.co.uk | EGP | – | 
+Amazon.de | EGP | – | 
+Amazon.fr | EGP | – | 
+Amazon.it | EGP | – | 
+Amazon.es | Not listed | Not listed | 
+Amazon.nl | EGP | – | 
+Amazon.ie | EGP | – | 
+Amazon.com.be | EGP | – | 
+Amazon.ca | EGP | – | 
+Amazon.com.br | – | USD | 
+Amazon.co.jp | EGP | – | 
+Amazon.in | Not listed | Not listed | 
+Amazon.com.mx | EGP | – | 
+Amazon.com.au | EGP | – | 
+Amazon.pl | EGP | – | 
+Amazon.se | EGP | – | 
+This table follows KDP’s page on payment by bank location. “Not listed” means our copy of the page gives no row for that store. Confirm every store under Getting Paid before you rely on it. Direct deposit has no minimum amount. Wire transfers do.
+
+## Tax: 30% or 15%
+KDP withholds US tax from royalties earned in the United States. The default rate is 30%. The IRS treaty table gives 15% for copyright royalties paid to a resident of Egypt, under article 13.
+- Open Tax Information in your KDP account and start the tax interview.
+- Choose Egypt as your country of tax residence.
+- Enter your tax identification number.
+- Claim the treaty rate when the interview offers it, and read the rate on the summary before you sign.
+The form expires on the last day of the third calendar year after you sign it. If you let it lapse, the rate returns to 30%. Egyptian income tax is a separate question for an accountant.
+
+## What you can publish in Arabic
+- Kindle eBook: yes. Upload DOCX or EPUB. KDP does not accept PDF for Arabic eBooks.
+- Paperback and hardcover: no. KDP lists Arabic as eBook only.
+- Choose Arabic as the book language in the details. If the language and the content do not match, KDP can reject the file.
+A printed book needs a language KDP supports for print, such as English or French. Books with little text, such as number puzzles and coloring pages, are the easiest to prepare in a second language.
+
+## Before you open the account
+- Write your name the same way on KDP, on your ID and at the bank. Arabic names have several spellings in English, and one different letter can stop the check.
+- Ask the bank for your IBAN and for its fees on incoming transfers from abroad.
+- Check KDP’s list of accepted IDs for Egypt before you take the photo.
+- Open one account only, in your own name.
+
+## An example with real numbers
+A paperback on Amazon.com earns a royalty of $4.75. At 30% withholding, $3.33 is left. At 15%, $4.04 is left. The bank then converts the amount to pounds at its own rate and may take a fee. Compare your bank’s deposit with the KDP payment report once, so you know what it takes.
+
+## Can I publish on Amazon KDP from Egypt?
+Yes. KDP lists Egypt as a bank location and pays Egyptian banks in pounds for most stores. You need a legal name that matches your ID and bank account, and a completed tax profile.
+
+## Can I publish an Arabic paperback on KDP?
+No. KDP’s language page lists Arabic for eBooks only, so a printed book must be in a supported print language such as English.
+
+## How much US tax is withheld from an author in Egypt?
+The default is 30% of US royalties. The treaty between Egypt and the United States sets 15% for book royalties, and it applies after you claim it in the tax profile with your tax number.
+
+Sources:
+- Payment options by bank location: https://kdp.amazon.com/en_US/help/topic/GJD7DFFX6X88AK46
+- Supported languages: https://kdp.amazon.com/en_US/help/topic/G200673300
+- Tax information for non-US publishers: https://kdp.amazon.com/en_US/help/topic/G201274750
+- IRS tax treaty tables: https://www.irs.gov/individuals/international-taxpayers/tax-treaty-tables
+- Payment thresholds: https://kdp.amazon.com/en_US/help/topic/G201207800
+- Accepted IDs: https://kdp.amazon.com/en_US/help/topic/GPNK6AZSQH5JCL8G
+
+---
+
+# Tool questions
+
+## How do I know if my KDP cover is the right size?
+Enter the trim size, paper and final page count, then choose your file. The check compares its real size with the size KDP needs and shows both numbers.
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/cover-fix/
+
+## What file does KDP want for a paperback cover?
+One PDF page that holds the back cover, spine and front cover together, with 0.125 inches of bleed on every outside edge. A Kindle cover is different: it is a single image of the front only.
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/cover-fix/
+
+## How much does it cost to print a 200-page book on KDP?
+On Amazon.com, 200 pages in black ink at a regular trim such as 6 × 9 cost $1.00 + 200 × $0.012 = $3.40. At a large trim such as 8.5 × 11 the same pages cost $4.40.
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/printing-cost/
+
+## Who pays the printing cost?
+It comes out of your royalty each time a copy sells. The buyer pays the list price and you do not pay in advance.
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/printing-cost/
+
+## What size is a 6 × 9 cover for 120 pages?
+With white paper it is 12.520 × 9.250 inches, or 3757 × 2775 pixels at 300 DPI. The spine is 0.270 inches. With cream paper the spine is 0.300 inches and the cover is 12.550 inches wide.
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/cover-calculator/
+
+## How do I calculate spine width for KDP?
+Multiply the page count by 0.002252 for white paper, 0.0025 for cream or 0.002347 for premium color. The answer is in inches. Round an odd page count up to the next even number first.
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/cover-calculator/
+
+## How do I check a KDP interior PDF before uploading?
+Choose the trim size, ink and bleed setting, then pick the PDF here. The check reads every page and reports size, margins, fonts, image resolution and blank pages. After that, go through the book in KDP’s Print Previewer.
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/interior-checker/
+
+## Is my manuscript uploaded when I use this check?
+No. The file is read inside your browser and does not leave your device. Closing the page removes it.
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/interior-checker/
+
+## What margins does a 200-page KDP paperback need?
+At least 0.5 inches inside, beside the binding, and 0.25 inches on the other three sides. If the pages have bleed, the outside margins grow to 0.375 inches.
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/margin-calculator/
+
+## What is a gutter margin?
+It is the inside margin, next to the spine. Thick books curve at the binding and hide part of the page, so KDP asks for more space there as the page count grows.
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/margin-calculator/
+
+## How many pixels do I need for a full 8.5 × 11 page at 300 DPI?
+2,550 × 3,300 pixels without bleed. With bleed the page is 8.625 × 11.25 inches, so you need 2,588 × 3,375 pixels.
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/image-resolution/
+
+## Can I turn a 72 DPI image into 300 DPI?
+Changing the number in the file does nothing to the print. What counts is pixels divided by printed inches. Use a larger original, or print the picture smaller.
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/image-resolution/
+
+## How is the KDP paperback royalty calculated?
+Royalty = list price × rate − printing cost. On Amazon.com the rate is 60% from $9.99 and 50% below it. A $11.99 book that costs $2.44 to print pays $7.19 − $2.44 = $4.75.
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/calculator/
+
+## Why does my royalty jump at $9.99?
+Because the rate changes from 50% to 60% at that price. With $2.44 printing, $9.98 pays $2.55 and $9.99 pays $3.55. Other stores have their own limits.
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/calculator/
+
+## Which countries does KDP pay by direct deposit?
+It depends on the country of your bank and on the store. Search for your bank’s country above to see direct deposit, check and wire options for each Amazon store, then confirm them under Getting Paid in your account.
+URL: https://ossama-hashim.cv/tools/kdp-cover-fixer/academy/en/payment-methods/

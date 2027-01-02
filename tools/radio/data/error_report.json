@@ -1,0 +1,23 @@
+{
+ "updated": "2027-01-01T09:46:02+00:00",
+ "cumulative": {
+  "err-total": 321,
+  "err-abort": 1,
+  "err-network": 1,
+  "err-decode": 0,
+  "err-src": 198,
+  "err-hls": 0,
+  "err-token": 0,
+  "err-other": 118
+ },
+ "daily": {
+  "err-total": 21,
+  "err-abort": 0,
+  "err-network": 0,
+  "err-decode": 0,
+  "err-src": 7,
+  "err-hls": 0,
+  "err-token": 0,
+  "err-other": 14
+ }
+}

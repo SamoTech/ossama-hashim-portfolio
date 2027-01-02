@@ -1,0 +1,50 @@
+2:"$Sreact.fragment"
+3:"/tools/repo-registry/_next/static/chunks/01ktq8_yq4hgi.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+f:I[22016,["$3"],""]
+26:"ViewportBoundary"
+27:I[97367,["$3"],"$26"]
+28:"MetadataBoundary"
+29:I[97367,["$3"],"$28"]
+2a:"$Sreact.suspense"
+7:X
+7:C
+8:X
+e:T41c,{"@context":"https://schema.org","@type":"WebPage","url":"https://ossama-hashim.cv/tools/repo-registry/repo/x1xhlol/system-prompts-and-models-of-ai-tools","name":"x1xhlol/system-prompts-and-models-of-ai-tools","dateModified":"2026-12-28T09:56:43Z","isBasedOn":"https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools","about":{"@type":"CreativeWork","name":"x1xhlol/system-prompts-and-models-of-ai-tools","url":"https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools","description":"FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models","keywords":["ai","bolt","cluely","copilot","cursor","cursorai","devin","github-copilot","lovable","open-source","perplexity","replit","system-prompts","trae","trae-ai","trae-ide","v0","vscode","windsurf","windsurf-ai"]}}d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell page","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$e"}}],["$","$Lf",null,{"href":"/search","className":"back","children":"← Back to discovery"}],["$","div",null,{"className":"repo-detail","children":[["$","div",null,{"className":"detail-topline","children":[["$","span",null,{"className":"section-kicker","children":"REGISTRY SNAPSHOT"}],["$","span",null,{"className":"record-label","children":"SOURCE: GITHUB"}]]}],["$","h1",null,{"children":"x1xhlol/system-prompts-and-models-of-ai-tools"}],["$","p",null,{"className":"lead small","children":"FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models"}],["$","div",null,{"className":"actions","children":[["$","a",null,{"className":"button","href":"https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools","rel":"noreferrer","children":"View upstream on GitHub ↗"}],["$","$Lf",null,{"className":"button secondary","href":"/compare?a=x1xhlol%2Fsystem-prompts-and-models-of-ai-tools","children":"Compare"}],["$","span",null,{"className":"heat-tag","children":[["$","i",null,{}],"50k+"," star band"]}]]}],["$","dl",null,{"className":"facts","children":[["$","div","Star change",{"children":[["$","dt",null,{"children":"Star change"}],["$","dd",null,{"children":"+40"}]]}],["$","div","Primary language",{"children":[["$","dt",null,{"children":"Primary language"}],["$","dd",null,{"children":"Not declared"}]]}],["$","div","Stars",{"children":[["$","dt",null,{"children":"Stars"}],["$","dd",null,{"children":"145,293"}]]}],["$","div","Forks",{"children":[["$","dt",null,{"children":"Forks"}],["$","dd",null,{"children":"34,490"}]]}],["$","div","Open issues",{"children":[["$","dt",null,{"children":"Open issues"}],["$","dd",null,{"children":"160"}]]}],["$","div","License",{"children":[["$","dt",null,{"children":"License"}],["$","dd",null,{"children":"GPL-3.0"}]]}],["$","div","Activity",{"children":[["$","dt",null,{"children":"Activity"}],["$","dd",null,{"children":"active"}]]}],["$","div","Star band",{"children":[["$","dt",null,{"children":"Star band"}],["$","dd",null,{"children":"50k+"}]]}],["$","div","Archived",{"children":[["$","dt",null,{"children":"Archived"}],["$","dd",null,{"children":"No"}]]}]]}],["$","div",null,{"className":"topic-list","children":[["$","span","ai",{"children":"ai"}],["$","span","bolt",{"children":"bolt"}],"$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21"]}],"$L22","$L23"]}]]}],null,"$L24"]}],"p":"$@25","v":null,"s":"$8"}}]]
+b:[["children",{"s":{"n":"name","t":"d","k":"system-prompts-and-models-of-ai-tools","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@c","v":"$7","s":"$8"},"c":"$Qd"}]]
+9:[["children",{"s":{"n":"owner","t":"d","k":"x1xhlol","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$7","s":"$8"},"c":"$Qb"}]]
+1:[["children",{"s":"repo","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L27",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L29",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"x1xhlol/system-prompts-and-models-of-ai-tools — stars, language & activity · RepoSource Registry"}],["$","meta","1",{"name":"description","content":"x1xhlol/system-prompts-and-models-of-ai-tools on RepoSource: 145,293 stars, language not declared. FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie"}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","link","3",{"rel":"canonical","href":"https://ossama-hashim.cv/tools/repo-registry/repo/x1xhlol/system-prompts-and-models-of-ai-tools"}],["$","meta","4",{"name":"google-site-verification","content":"X1nxK0xQYEDawvMKfYbIV2WzUE-1vajOWhLT_SnAtGg"}],["$","meta","5",{"property":"og:title","content":"x1xhlol/system-prompts-and-models-of-ai-tools — stars, language & activity"}],["$","meta","6",{"property":"og:description","content":"x1xhlol/system-prompts-and-models-of-ai-tools on RepoSource: 145,293 stars, language not declared. FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie"}],["$","meta","7",{"property":"og:url","content":"https://ossama-hashim.cv/tools/repo-registry/repo/x1xhlol/system-prompts-and-models-of-ai-tools"}],["$","meta","8",{"property":"og:site_name","content":"RepoSource Registry"}],["$","meta","9",{"property":"og:image","content":"https://ossama-hashim.cv/og-image.jpg"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"RepoSource Registry by Ossama Hashim (SamoTech)"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"x1xhlol/system-prompts-and-models-of-ai-tools — stars, language & activity"}],["$","meta","16",{"name":"twitter:description","content":"x1xhlol/system-prompts-and-models-of-ai-tools on RepoSource: 145,293 stars, language not declared. FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie"}],["$","meta","17",{"name":"twitter:image","content":"https://ossama-hashim.cv/og-image.jpg"}]]}]}],null]}],null]}],"p":"$@2b","v":null,"s":"$8"}},"a":"$@2c","u":"$@2d","b":"TCVtvTdXBXzcrYK1qmca2"}
+2e:I[97367,["$3"],"OutletBoundary"]
+10:["$","span","cluely",{"children":"cluely"}]
+11:["$","span","copilot",{"children":"copilot"}]
+12:["$","span","cursor",{"children":"cursor"}]
+13:["$","span","cursorai",{"children":"cursorai"}]
+14:["$","span","devin",{"children":"devin"}]
+15:["$","span","github-copilot",{"children":"github-copilot"}]
+16:["$","span","lovable",{"children":"lovable"}]
+17:["$","span","open-source",{"children":"open-source"}]
+18:["$","span","perplexity",{"children":"perplexity"}]
+19:["$","span","replit",{"children":"replit"}]
+1a:["$","span","system-prompts",{"children":"system-prompts"}]
+1b:["$","span","trae",{"children":"trae"}]
+1c:["$","span","trae-ai",{"children":"trae-ai"}]
+1d:["$","span","trae-ide",{"children":"trae-ide"}]
+1e:["$","span","v0",{"children":"v0"}]
+1f:["$","span","vscode",{"children":"vscode"}]
+20:["$","span","windsurf",{"children":"windsurf"}]
+21:["$","span","windsurf-ai",{"children":"windsurf-ai"}]
+22:["$","section",null,{"className":"detail-note provenance-note","children":[["$","span",null,{"className":"section-kicker","children":"VERIFICATION"}],["$","strong",null,{"children":"Snapshot first. Upstream always wins for current facts."}],["$","p",null,{"children":["This record reflects the RepoSource Registry snapshot generated at ","2026-12-28T09:56:43Z",". Mutable repository fields can change on GitHub after collection."]}]]}]
+23:["$","section",null,{"className":"detail-note","children":[["$","span",null,{"className":"section-kicker","children":"REGISTRY PROVENANCE"}],["$","div",null,{"className":"provenance-inline","children":[["$","span",null,{"children":["Source ",["$","b",null,{"children":"github-public-api"}]]}],["$","span",null,{"children":["Dataset ",["$","b",null,{"children":"1.0.0"}]]}],["$","span",null,{"children":["Schema ",["$","b",null,{"children":"1.1.0"}]]}],["$","span",null,{"children":["Indexed ",["$","b",null,{"children":"2026-12-28T09:56:43Z"}]]}]]}]]}]
+24:["$","$L2e",null,{"children":["$","$2a",null,{"name":"Next.MetadataOutlet","children":"$@2f"}]}]
+2d:true
+8:300
+2f:null
+8:C
+2c:0
+c:"$undefined"
+a:"$undefined"
+6:"$undefined"
+2b:"$undefined"
+25:"$undefined"

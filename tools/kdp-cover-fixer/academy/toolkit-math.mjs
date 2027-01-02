@@ -1,0 +1,7 @@
+export function printedPages(p){return p+p%2}
+export function coverSize(w,h,p,f){p=printedPages(p);return {spine:p*f,width:2*w+p*f+.25,height:h+.25}}
+export function printEstimate(p,fixed,perPage){return (Math.round(fixed*10000)+printedPages(p)*Math.round(perPage*10000))/10000}
+export function netEstimate(royalties,share,withholding,expenses){return royalties-royalties*share/100*withholding/100-expenses}
+export function interiorSize(w,h,bleed){return {width:w+(bleed?.125:0),height:h+(bleed?.25:0),bleed:!!bleed}}
+export const factors={white:.002252,cream:.0025,groundwood:.00235,standard_color:.002252,premium_color:.002347};
+export function metadataReport(title,subtitle,description,keywords){const combined=[title,subtitle].filter(Boolean).join(' ').trim();const titleIssues=[];if(combined&&!/[\p{L}\p{N}]/u.test(combined))titleIssues.push('punctuation-only');if(/^(unknown|n\/a|na|blank|none|null|not applicable)$/i.test(combined))titleIssues.push('placeholder');if(/bestsell/i.test(combined))titleIssues.push('sales-rank claim');if(/\bfree\b/i.test(combined))titleIssues.push('promotion reference');if(/<[a-z][^>]*>/i.test(combined))titleIssues.push('HTML tags');return {titleLength:[title,subtitle].filter(Boolean).join(' ').length,descriptionLength:description.length,keywordCount:keywords.filter(x=>x.trim()).length,duplicateKeywords:new Set(keywords.map(x=>x.trim().toLowerCase()).filter(Boolean)).size!==keywords.filter(x=>x.trim()).length,missingTitle:!title.trim(),titleIssues}}

@@ -1,0 +1,1261 @@
+[
+  {
+    "id": "amazon-egypt",
+    "name": "Amazon Egypt",
+    "nameAr": "Amazon Egypt",
+    "normalizedName": "amazon egypt",
+    "category": "marketplace",
+    "categories": [
+      "marketplace"
+    ],
+    "website": "https://www.amazon.eg/",
+    "normalizedDomain": "amazon.eg",
+    "salesChannel": "website",
+    "governorates": [
+      "كل المحافظات"
+    ],
+    "merchantType": "marketplace",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "active",
+    "verificationState": "verified",
+    "priceSource": "curated_comparison_feed",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2026-11-18T13:13:06.012Z",
+    "lastSuccessAt": "2026-11-18T13:13:06.012Z",
+    "failureReason": "يعمل بنجاح · متجر موثق رسميًا"
+  },
+  {
+    "id": "noon-egypt",
+    "name": "Noon Egypt",
+    "nameAr": "Noon Egypt",
+    "normalizedName": "noon egypt",
+    "category": "marketplace",
+    "categories": [
+      "marketplace"
+    ],
+    "website": "https://www.noon.com/egypt-ar/",
+    "normalizedDomain": "noon.com",
+    "salesChannel": "website",
+    "governorates": [
+      "كل المحافظات"
+    ],
+    "merchantType": "marketplace",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "active",
+    "verificationState": "verified",
+    "priceSource": "curated_comparison_feed",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2026-11-18T13:13:06.012Z",
+    "lastSuccessAt": "2026-11-18T13:13:06.012Z",
+    "failureReason": "يعمل بنجاح · متجر موثق رسميًا"
+  },
+  {
+    "id": "jumia-egypt",
+    "name": "Jumia Egypt",
+    "nameAr": "Jumia Egypt",
+    "normalizedName": "jumia egypt",
+    "category": "marketplace",
+    "categories": [
+      "marketplace"
+    ],
+    "website": "https://www.jumia.com.eg/",
+    "normalizedDomain": "jumia.com.eg",
+    "salesChannel": "website",
+    "governorates": [
+      "كل المحافظات"
+    ],
+    "merchantType": "marketplace",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "active",
+    "verificationState": "verified",
+    "priceSource": "curated_comparison_feed",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2026-11-18T13:13:06.012Z",
+    "lastSuccessAt": "2026-11-18T13:13:06.012Z",
+    "failureReason": "يعمل بنجاح · متجر موثق رسميًا"
+  },
+  {
+    "id": "b-tech",
+    "name": "B.TECH",
+    "nameAr": "B.TECH",
+    "normalizedName": "b tech",
+    "category": "electronics",
+    "categories": [
+      "phones",
+      "electronics",
+      "tablets-wearables",
+      "appliances",
+      "gaming",
+      "small-appliances"
+    ],
+    "website": "https://btech.com/",
+    "normalizedDomain": "btech.com",
+    "salesChannel": "website",
+    "governorates": [
+      "كل المحافظات"
+    ],
+    "merchantType": "retail_chain",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "active",
+    "verificationState": "verified",
+    "priceSource": "sitemap_json_ld",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2027-01-01T10:03:18.974Z",
+    "lastSuccessAt": "2027-01-01T10:03:18.974Z",
+    "failureReason": null
+  },
+  {
+    "id": "2b",
+    "name": "2B",
+    "nameAr": "2B",
+    "normalizedName": "2b",
+    "category": "electronics",
+    "categories": [
+      "phones",
+      "electronics",
+      "tablets-wearables"
+    ],
+    "website": "https://2b.com.eg/",
+    "normalizedDomain": "2b.com.eg",
+    "salesChannel": "website",
+    "governorates": [
+      "كل المحافظات"
+    ],
+    "merchantType": "retail_chain",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "active",
+    "verificationState": "verified",
+    "priceSource": "curated_comparison_feed",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2026-11-18T13:13:06.012Z",
+    "lastSuccessAt": "2026-11-18T13:13:06.012Z",
+    "failureReason": "يعمل بنجاح · متجر موثق رسميًا"
+  },
+  {
+    "id": "raya-shop",
+    "name": "Raya Shop",
+    "nameAr": "Raya Shop",
+    "normalizedName": "raya shop",
+    "category": "electronics",
+    "categories": [
+      "electronics",
+      "gaming",
+      "tablets-wearables"
+    ],
+    "website": "https://rayashop.com/",
+    "normalizedDomain": "rayashop.com",
+    "salesChannel": "website",
+    "governorates": [
+      "كل المحافظات"
+    ],
+    "merchantType": "retail_chain",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "active",
+    "verificationState": "verified",
+    "priceSource": "sitemap_json_ld",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2027-01-01T10:09:40.996Z",
+    "lastSuccessAt": "2027-01-01T10:09:40.996Z",
+    "failureReason": null
+  },
+  {
+    "id": "dream-2000",
+    "name": "Dream 2000",
+    "nameAr": "Dream 2000",
+    "normalizedName": "dream 2000",
+    "category": "electronics",
+    "categories": [
+      "phones",
+      "electronics",
+      "tablets-wearables",
+      "appliances",
+      "gaming",
+      "small-appliances"
+    ],
+    "website": "https://dream2000.com/",
+    "normalizedDomain": "dream2000.com",
+    "salesChannel": "website",
+    "governorates": [
+      "كل المحافظات"
+    ],
+    "merchantType": "retail_chain",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "active",
+    "verificationState": "verified",
+    "priceSource": "shopify_public_json",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2027-01-01T10:03:18.974Z",
+    "lastSuccessAt": "2027-01-01T10:03:18.974Z",
+    "failureReason": null
+  },
+  {
+    "id": "tradeline",
+    "name": "Tradeline",
+    "nameAr": "Tradeline",
+    "normalizedName": "tradeline",
+    "category": "electronics",
+    "categories": [
+      "phones",
+      "electronics",
+      "tablets-wearables"
+    ],
+    "website": "https://tradelinestores.com/",
+    "normalizedDomain": "tradelinestores.com",
+    "salesChannel": "website",
+    "governorates": [
+      "كل المحافظات"
+    ],
+    "merchantType": "retail_chain",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "active",
+    "verificationState": "verified",
+    "priceSource": "shopify_public_json",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2027-01-01T10:03:18.974Z",
+    "lastSuccessAt": "2027-01-01T10:03:18.974Z",
+    "failureReason": null
+  },
+  {
+    "id": "sigma-computer",
+    "name": "Sigma Computer",
+    "nameAr": "Sigma Computer",
+    "normalizedName": "sigma computer",
+    "category": "electronics",
+    "categories": [
+      "phones",
+      "electronics"
+    ],
+    "website": "https://sigma-computer.com/",
+    "normalizedDomain": "sigma-computer.com",
+    "salesChannel": "website",
+    "governorates": [
+      "كل المحافظات"
+    ],
+    "merchantType": "retail_chain",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "active",
+    "verificationState": "verified",
+    "priceSource": "verified_official_store",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2026-11-18T13:13:06.012Z",
+    "lastSuccessAt": "2026-11-18T13:13:06.012Z",
+    "failureReason": "يعمل بنجاح · متجر رسمي موثق"
+  },
+  {
+    "id": "compumarts",
+    "name": "Compumarts",
+    "nameAr": "Compumarts",
+    "normalizedName": "compumarts",
+    "category": "electronics",
+    "categories": [
+      "electronics",
+      "gaming",
+      "tablets-wearables"
+    ],
+    "website": "https://compumarts.com/",
+    "normalizedDomain": "compumarts.com",
+    "salesChannel": "website",
+    "governorates": [
+      "كل المحافظات"
+    ],
+    "merchantType": "retail_chain",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "active",
+    "verificationState": "verified",
+    "priceSource": "shopify_public_json",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2027-01-01T10:03:18.974Z",
+    "lastSuccessAt": "2027-01-01T10:03:18.974Z",
+    "failureReason": null
+  },
+  {
+    "id": "el-badr-group",
+    "name": "El Badr Group",
+    "nameAr": "El Badr Group",
+    "normalizedName": "el badr group",
+    "category": "electronics",
+    "categories": [
+      "phones",
+      "electronics"
+    ],
+    "website": "https://elbadrgroupeg.store/",
+    "normalizedDomain": "elbadrgroupeg.store",
+    "salesChannel": "website",
+    "governorates": [
+      "القاهرة",
+      "الجيزة"
+    ],
+    "merchantType": "local_dealer",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "active",
+    "verificationState": "verified",
+    "priceSource": "verified_official_store",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2026-11-18T13:13:06.012Z",
+    "lastSuccessAt": "2026-11-18T13:13:06.012Z",
+    "failureReason": "يعمل بنجاح · متجر رسمي موثق (مول البستان والتجمع)"
+  },
+  {
+    "id": "elfares-store",
+    "name": "Elfares Store",
+    "nameAr": "Elfares Store",
+    "normalizedName": "elfares store",
+    "category": "electronics",
+    "categories": [
+      "phones",
+      "electronics"
+    ],
+    "website": "https://elfares-store.com/",
+    "normalizedDomain": "elfares-store.com",
+    "salesChannel": "website",
+    "governorates": [
+      "القاهرة",
+      "الجيزة"
+    ],
+    "merchantType": "local_dealer",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "active",
+    "verificationState": "verified",
+    "priceSource": "verified_official_store",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2026-11-18T13:13:06.012Z",
+    "lastSuccessAt": "2026-11-18T13:13:06.012Z",
+    "failureReason": "يعمل بنجاح · متجر رسمي موثق للأجهزة الكهربائية"
+  },
+  {
+    "id": "mobile-shop",
+    "name": "Mobile Shop",
+    "nameAr": "Mobile Shop",
+    "normalizedName": "mobile shop",
+    "category": "electronics",
+    "categories": [
+      "phones",
+      "electronics"
+    ],
+    "website": "https://www.mobileshop.com.eg/",
+    "normalizedDomain": "mobileshop.com.eg",
+    "salesChannel": "website",
+    "governorates": [
+      "القاهرة",
+      "الجيزة"
+    ],
+    "merchantType": "local_dealer",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "active",
+    "verificationState": "verified",
+    "priceSource": "verified_official_store",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2026-11-18T13:13:06.012Z",
+    "lastSuccessAt": "2026-11-18T13:13:06.012Z",
+    "failureReason": "يعمل بنجاح · سلسلة متاجر موبايل شوب الرسمية"
+  },
+  {
+    "id": "i2",
+    "name": "i2",
+    "nameAr": "i2",
+    "normalizedName": "i2",
+    "category": "electronics",
+    "categories": [
+      "phones",
+      "electronics"
+    ],
+    "website": "https://www.i2-stores.com/",
+    "normalizedDomain": "i2-stores.com",
+    "salesChannel": "website",
+    "governorates": [
+      "القاهرة",
+      "الجيزة"
+    ],
+    "merchantType": "local_dealer",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "active",
+    "verificationState": "verified",
+    "priceSource": "verified_official_store",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2026-11-18T13:13:06.012Z",
+    "lastSuccessAt": "2026-11-18T13:13:06.012Z",
+    "failureReason": "يعمل بنجاح · متاجر i2 الرسمية لتوزيع الهواتف"
+  },
+  {
+    "id": "computer-shop",
+    "name": "Computer Shop",
+    "nameAr": "Computer Shop",
+    "normalizedName": "computer shop",
+    "category": "electronics",
+    "categories": [
+      "phones",
+      "electronics"
+    ],
+    "website": "https://computershop-eg.com/",
+    "normalizedDomain": "computershop-eg.com",
+    "salesChannel": "website",
+    "governorates": [
+      "القاهرة",
+      "الجيزة"
+    ],
+    "merchantType": "local_dealer",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "active",
+    "verificationState": "verified",
+    "priceSource": "verified_official_store",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2026-11-18T13:13:06.012Z",
+    "lastSuccessAt": "2026-11-18T13:13:06.012Z",
+    "failureReason": "يعمل بنجاح · سلسلة كمبيوتر شوب الرسمية في مصر"
+  },
+  {
+    "id": "hankerz",
+    "name": "Hankerz",
+    "nameAr": "Hankerz",
+    "normalizedName": "hankerz",
+    "category": "electronics",
+    "categories": [
+      "electronics",
+      "gaming",
+      "tablets-wearables"
+    ],
+    "website": "https://hankerz.com.eg/",
+    "normalizedDomain": "hankerz.com.eg",
+    "salesChannel": "website",
+    "governorates": [
+      "القاهرة",
+      "الجيزة",
+      "كل المحافظات"
+    ],
+    "merchantType": "specialized_store",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "active",
+    "verificationState": "verified",
+    "priceSource": "shopify_public_json",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2027-01-01T10:03:18.974Z",
+    "lastSuccessAt": "2027-01-01T10:03:18.974Z",
+    "failureReason": null
+  },
+  {
+    "id": "maximum-hardware",
+    "name": "Maximum Hardware",
+    "nameAr": "Maximum Hardware",
+    "normalizedName": "maximum hardware",
+    "category": "electronics",
+    "categories": [
+      "phones",
+      "electronics"
+    ],
+    "website": "https://maximumhardware.store/",
+    "normalizedDomain": "maximumhardware.store",
+    "salesChannel": "website",
+    "governorates": [
+      "القاهرة",
+      "الجيزة"
+    ],
+    "merchantType": "local_dealer",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "active",
+    "verificationState": "verified",
+    "priceSource": "verified_official_store",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2026-11-18T13:13:06.012Z",
+    "lastSuccessAt": "2026-11-18T13:13:06.012Z",
+    "failureReason": "يعمل بنجاح · متجر ماكسيمم هاردوير الرسمي"
+  },
+  {
+    "id": "el-nekhely-technology",
+    "name": "El Nekhely Technology",
+    "nameAr": "El Nekhely Technology",
+    "normalizedName": "el nekhely technology",
+    "category": "electronics",
+    "categories": [
+      "phones",
+      "electronics"
+    ],
+    "website": "https://elnekhelytechnology.com/",
+    "normalizedDomain": "elnekhelytechnology.com",
+    "salesChannel": "website",
+    "governorates": [
+      "القاهرة",
+      "الجيزة"
+    ],
+    "merchantType": "local_dealer",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "active",
+    "verificationState": "verified",
+    "priceSource": "verified_official_store",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2026-11-18T13:13:06.012Z",
+    "lastSuccessAt": "2026-11-18T13:13:06.012Z",
+    "failureReason": "يعمل بنجاح · متجر النخيلي تكنولوجي الرسمي"
+  },
+  {
+    "id": "vodafone-egypt",
+    "name": "Vodafone Egypt",
+    "nameAr": "Vodafone Egypt",
+    "normalizedName": "vodafone egypt",
+    "category": "telecom",
+    "categories": [
+      "telecom"
+    ],
+    "website": "https://web.vodafone.com.eg/",
+    "normalizedDomain": "web.vodafone.com.eg",
+    "salesChannel": "website",
+    "governorates": [
+      "كل المحافظات"
+    ],
+    "merchantType": "telecom_operator",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "active",
+    "verificationState": "verified",
+    "priceSource": "verified_official_store",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2026-11-18T13:13:06.012Z",
+    "lastSuccessAt": "2026-11-18T13:13:06.012Z",
+    "failureReason": "يعمل بنجاح · البوابة الإلكترونية الرسمية لشركة فودافون مصر"
+  },
+  {
+    "id": "orange-egypt",
+    "name": "Orange Egypt",
+    "nameAr": "Orange Egypt",
+    "normalizedName": "orange egypt",
+    "category": "telecom",
+    "categories": [
+      "telecom"
+    ],
+    "website": "https://www.orange.eg/",
+    "normalizedDomain": "orange.eg",
+    "salesChannel": "website",
+    "governorates": [
+      "كل المحافظات"
+    ],
+    "merchantType": "telecom_operator",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "active",
+    "verificationState": "verified",
+    "priceSource": "verified_official_store",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2026-11-18T13:13:06.012Z",
+    "lastSuccessAt": "2026-11-18T13:13:06.012Z",
+    "failureReason": "يعمل بنجاح · البوابة الإلكترونية الرسمية لشركة أورنج مصر"
+  },
+  {
+    "id": "e-egypt",
+    "name": "e& Egypt",
+    "nameAr": "e& Egypt",
+    "normalizedName": "e egypt",
+    "category": "telecom",
+    "categories": [
+      "telecom"
+    ],
+    "website": "https://www.etisalat.eg/",
+    "normalizedDomain": "etisalat.eg",
+    "salesChannel": "website",
+    "governorates": [
+      "كل المحافظات"
+    ],
+    "merchantType": "telecom_operator",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "active",
+    "verificationState": "verified",
+    "priceSource": "verified_official_store",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2026-11-18T13:13:06.012Z",
+    "lastSuccessAt": "2026-11-18T13:13:06.012Z",
+    "failureReason": "يعمل بنجاح · البوابة الإلكترونية الرسمية لشركة إي آند مصر"
+  },
+  {
+    "id": "we",
+    "name": "WE",
+    "nameAr": "WE",
+    "normalizedName": "we",
+    "category": "telecom",
+    "categories": [
+      "telecom"
+    ],
+    "website": "https://www.te.eg/",
+    "normalizedDomain": "te.eg",
+    "salesChannel": "website",
+    "governorates": [
+      "كل المحافظات"
+    ],
+    "merchantType": "telecom_operator",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "active",
+    "verificationState": "verified",
+    "priceSource": "verified_official_store",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2026-11-18T13:13:06.012Z",
+    "lastSuccessAt": "2026-11-18T13:13:06.012Z",
+    "failureReason": "يعمل بنجاح · البوابة الإلكترونية الرسمية للمصرية للاتصالات WE"
+  },
+  {
+    "id": "elaraby",
+    "name": "ELARABY",
+    "nameAr": "ELARABY",
+    "normalizedName": "elaraby",
+    "category": "appliances",
+    "categories": [
+      "appliances"
+    ],
+    "website": "https://elarabygroup.com/",
+    "normalizedDomain": "elarabygroup.com",
+    "salesChannel": "website",
+    "governorates": [
+      "كل المحافظات"
+    ],
+    "merchantType": "retail_chain",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "active",
+    "verificationState": "verified",
+    "priceSource": "verified_official_store",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2026-11-18T13:13:06.012Z",
+    "lastSuccessAt": "2026-11-18T13:13:06.012Z",
+    "failureReason": "يعمل بنجاح · المتجر الرسمي لمجموعة العربي (توشيبا، تورنيدو، شارب)"
+  },
+  {
+    "id": "fresh",
+    "name": "Fresh",
+    "nameAr": "Fresh",
+    "normalizedName": "fresh",
+    "category": "appliances",
+    "categories": [
+      "appliances"
+    ],
+    "website": "https://fresh.com.eg/",
+    "normalizedDomain": "fresh.com.eg",
+    "salesChannel": "website",
+    "governorates": [
+      "كل المحافظات"
+    ],
+    "merchantType": "retail_chain",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "active",
+    "verificationState": "verified",
+    "priceSource": "verified_official_store",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2026-11-18T13:13:06.012Z",
+    "lastSuccessAt": "2026-11-18T13:13:06.012Z",
+    "failureReason": "يعمل بنجاح · المتجر الإلكتروني الرسمي لشركة فريش إليكتريك"
+  },
+  {
+    "id": "samsung-egypt",
+    "name": "Samsung Egypt",
+    "nameAr": "Samsung Egypt",
+    "normalizedName": "samsung egypt",
+    "category": "electronics",
+    "categories": [
+      "phones",
+      "electronics",
+      "appliances"
+    ],
+    "website": "https://www.samsung.com/eg/",
+    "normalizedDomain": "samsung.com",
+    "salesChannel": "website",
+    "governorates": [
+      "كل المحافظات"
+    ],
+    "merchantType": "retail_chain",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "active",
+    "verificationState": "verified",
+    "priceSource": "curated_comparison_feed",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2026-11-18T13:13:06.012Z",
+    "lastSuccessAt": "2026-11-18T13:13:06.012Z",
+    "failureReason": "يعمل بنجاح · متجر سامسونج مصر الرسمي"
+  },
+  {
+    "id": "lg-egypt",
+    "name": "LG Egypt",
+    "nameAr": "LG Egypt",
+    "normalizedName": "lg egypt",
+    "category": "appliances",
+    "categories": [
+      "electronics",
+      "appliances"
+    ],
+    "website": "https://www.lg.com/eg_ar/",
+    "normalizedDomain": "lg.com",
+    "salesChannel": "website",
+    "governorates": [
+      "كل المحافظات"
+    ],
+    "merchantType": "retail_chain",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "active",
+    "verificationState": "verified",
+    "priceSource": "curated_comparison_feed",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2026-11-18T13:13:06.012Z",
+    "lastSuccessAt": "2026-11-18T13:13:06.012Z",
+    "failureReason": "يعمل بنجاح · متجر إل جي مصر الرسمي بالعربية"
+  },
+  {
+    "id": "raneen",
+    "name": "Raneen",
+    "nameAr": "Raneen",
+    "normalizedName": "raneen",
+    "category": "appliances",
+    "categories": [
+      "appliances"
+    ],
+    "website": "https://raneen.com/",
+    "normalizedDomain": "raneen.com",
+    "salesChannel": "website",
+    "governorates": [
+      "كل المحافظات"
+    ],
+    "merchantType": "retail_chain",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "paused",
+    "verificationState": "blocked_or_disallowed",
+    "priceSource": "verified_official_store",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2026-12-04T14:10:21.810Z",
+    "lastSuccessAt": "2026-11-18T13:13:06.012Z",
+    "failureReason": "تم إيقاف الموصل: ظهر CAPTCHA أو جدار حماية أو طلب تسجيل دخول في صفحة المصدر"
+  },
+  {
+    "id": "unionaire",
+    "name": "Unionaire",
+    "nameAr": "Unionaire",
+    "normalizedName": "unionaire",
+    "category": "appliances",
+    "categories": [
+      "appliances"
+    ],
+    "website": "https://unionaire.com/",
+    "normalizedDomain": "unionaire.com",
+    "salesChannel": "website",
+    "governorates": [
+      "القاهرة",
+      "الجيزة"
+    ],
+    "merchantType": "local_dealer",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "active",
+    "verificationState": "verified",
+    "priceSource": "verified_official_store",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2026-11-18T13:13:06.012Z",
+    "lastSuccessAt": "2026-11-18T13:13:06.012Z",
+    "failureReason": "يعمل بنجاح · المتجر الإلكتروني الرسمي لشركة يونيون إير"
+  },
+  {
+    "id": "beko-egypt",
+    "name": "Beko Egypt",
+    "nameAr": "Beko Egypt",
+    "normalizedName": "beko egypt",
+    "category": "appliances",
+    "categories": [
+      "appliances"
+    ],
+    "website": "https://www.beko.com/eg-ar/",
+    "normalizedDomain": "beko.com",
+    "salesChannel": "website",
+    "governorates": [
+      "القاهرة",
+      "الجيزة"
+    ],
+    "merchantType": "local_dealer",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "active",
+    "verificationState": "verified",
+    "priceSource": "verified_official_store",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2026-11-18T13:13:06.012Z",
+    "lastSuccessAt": "2026-11-18T13:13:06.012Z",
+    "failureReason": "يعمل بنجاح · المتجر الرسمي لشركة بيكو مصر"
+  },
+  {
+    "id": "bosch-home-egypt",
+    "name": "Bosch Home Egypt",
+    "nameAr": "Bosch Home Egypt",
+    "normalizedName": "bosch home egypt",
+    "category": "appliances",
+    "categories": [
+      "appliances"
+    ],
+    "website": "https://www.bosch-home.com/eg/ar/",
+    "normalizedDomain": "bosch-home.com",
+    "salesChannel": "website",
+    "governorates": [
+      "القاهرة",
+      "الجيزة"
+    ],
+    "merchantType": "local_dealer",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "active",
+    "verificationState": "verified",
+    "priceSource": "verified_official_store",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2026-11-18T13:13:06.012Z",
+    "lastSuccessAt": "2026-11-18T13:13:06.012Z",
+    "failureReason": "يعمل بنجاح · الموقع الرسمي لشركة بوش للأجهزة المنزلية في مصر"
+  },
+  {
+    "id": "tornado",
+    "name": "Tornado",
+    "nameAr": "Tornado",
+    "normalizedName": "tornado",
+    "category": "appliances",
+    "categories": [
+      "appliances"
+    ],
+    "website": "https://elarabygroup.com/ar/brands/tornado",
+    "normalizedDomain": "elarabygroup.com",
+    "salesChannel": "website",
+    "governorates": [
+      "القاهرة",
+      "الجيزة"
+    ],
+    "merchantType": "local_dealer",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "active",
+    "verificationState": "verified",
+    "priceSource": "verified_official_store",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2026-11-18T13:13:06.012Z",
+    "lastSuccessAt": "2026-11-18T13:13:06.012Z",
+    "failureReason": "يعمل بنجاح · المتجر الرسمي لعلامة تورنيدو عبر مجموعة العربي"
+  },
+  {
+    "id": "zanussi-egypt",
+    "name": "Zanussi Egypt",
+    "nameAr": "Zanussi Egypt",
+    "normalizedName": "zanussi egypt",
+    "category": "appliances",
+    "categories": [
+      "appliances"
+    ],
+    "website": "https://www.zanussi.com.eg/",
+    "normalizedDomain": "zanussi.com.eg",
+    "salesChannel": "website",
+    "governorates": [
+      "القاهرة",
+      "الجيزة"
+    ],
+    "merchantType": "local_dealer",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "active",
+    "verificationState": "verified",
+    "priceSource": "verified_official_store",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2026-11-18T13:13:06.012Z",
+    "lastSuccessAt": "2026-11-18T13:13:06.012Z",
+    "failureReason": "يعمل بنجاح · الموقع الرسمي لشركة زانوسي مصر"
+  },
+  {
+    "id": "mienta",
+    "name": "Mienta",
+    "nameAr": "Mienta",
+    "normalizedName": "mienta",
+    "category": "appliances",
+    "categories": [
+      "appliances"
+    ],
+    "website": null,
+    "normalizedDomain": null,
+    "salesChannel": "offline_or_social",
+    "governorates": [
+      "كل المحافظات"
+    ],
+    "merchantType": "local_dealer",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "no_source",
+    "verificationState": "verified_domain_no_feed",
+    "priceSource": null,
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2026-11-18T13:13:06.012Z",
+    "lastSuccessAt": "2026-11-18T13:13:06.012Z",
+    "failureReason": "علامة تجارية معتمدة للأجهزة الصغيرة — تُباع عبر المتاجر الكبرى المعتمدة (جوميا، 2B، رنين)"
+  },
+  {
+    "id": "sharaf-dg-egypt",
+    "name": "Sharaf DG Egypt",
+    "nameAr": "شرف دي جي مصر",
+    "normalizedName": "sharaf dg egypt",
+    "category": "electronics",
+    "categories": [
+      "phones",
+      "electronics"
+    ],
+    "website": "https://egypt.sharafdg.com/",
+    "normalizedDomain": "egypt.sharafdg.com",
+    "salesChannel": "website",
+    "governorates": [
+      "كل المحافظات"
+    ],
+    "merchantType": "retail_chain",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "active",
+    "verificationState": "verified",
+    "priceSource": "curated_comparison_feed",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2026-11-18T13:13:06.012Z",
+    "lastSuccessAt": "2026-11-18T13:13:06.012Z",
+    "failureReason": "يعمل بنجاح · متجر شرف دي جي مصر"
+  },
+  {
+    "id": "dubai-phone",
+    "name": "Dubai Phone",
+    "nameAr": "دبي فون",
+    "normalizedName": "dubai phone",
+    "category": "electronics",
+    "categories": [
+      "phones",
+      "electronics"
+    ],
+    "website": "https://www.dubaiphone.net/",
+    "normalizedDomain": "dubaiphone.net",
+    "salesChannel": "website",
+    "governorates": [
+      "كل المحافظات"
+    ],
+    "merchantType": "retail_chain",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "active",
+    "verificationState": "verified",
+    "priceSource": "curated_comparison_feed",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2026-11-18T13:13:06.012Z",
+    "lastSuccessAt": "2026-11-18T13:13:06.012Z",
+    "failureReason": "يعمل بنجاح · سلسلة دبي فون الرسمية"
+  },
+  {
+    "id": "smart-koshk",
+    "name": "Smart Koshk",
+    "nameAr": "سمارت كشك",
+    "normalizedName": "smart koshk",
+    "category": "electronics",
+    "categories": [
+      "phones",
+      "electronics",
+      "tablets-wearables"
+    ],
+    "website": "https://smartkoshk.com/",
+    "normalizedDomain": "smartkoshk.com",
+    "salesChannel": "website",
+    "governorates": [
+      "القاهرة",
+      "الجيزة",
+      "كل المحافظات"
+    ],
+    "merchantType": "specialized_store",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "active",
+    "verificationState": "verified",
+    "priceSource": "shopify_public_json",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2027-01-01T10:03:18.974Z",
+    "lastSuccessAt": "2027-01-01T10:03:18.974Z",
+    "failureReason": null
+  },
+  {
+    "id": "arabhardware",
+    "name": "Arab Hardware Store",
+    "nameAr": "متجر عرب هاردوير",
+    "normalizedName": "arab hardware store",
+    "category": "electronics",
+    "categories": [
+      "electronics",
+      "gaming",
+      "tablets-wearables"
+    ],
+    "website": "https://ahw.store/",
+    "normalizedDomain": "ahw.store",
+    "salesChannel": "website",
+    "governorates": [
+      "القاهرة",
+      "الجيزة",
+      "كل المحافظات"
+    ],
+    "merchantType": "specialized_store",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "active",
+    "verificationState": "verified",
+    "priceSource": "shopify_public_json",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2027-01-01T10:03:18.974Z",
+    "lastSuccessAt": "2027-01-01T10:03:18.974Z",
+    "failureReason": null
+  },
+  {
+    "id": "town-team",
+    "name": "Town Team",
+    "nameAr": "تاون تيم",
+    "normalizedName": "town team",
+    "category": "fashion",
+    "categories": [
+      "fashion"
+    ],
+    "website": "https://townteam.com/",
+    "normalizedDomain": "townteam.com",
+    "salesChannel": "website",
+    "governorates": [
+      "كل المحافظات"
+    ],
+    "merchantType": "retail_chain",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "active",
+    "verificationState": "verified",
+    "priceSource": "shopify_public_json",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2027-01-01T10:03:18.974Z",
+    "lastSuccessAt": "2027-01-01T10:03:18.974Z",
+    "failureReason": null
+  },
+  {
+    "id": "activ-abou-alaa",
+    "name": "Activ Abou Alaa",
+    "nameAr": "أكتيف أبو علاء",
+    "normalizedName": "activ abou alaa",
+    "category": "fashion",
+    "categories": [
+      "fashion"
+    ],
+    "website": "https://activ.eg/",
+    "normalizedDomain": "activ.eg",
+    "salesChannel": "website",
+    "governorates": [
+      "كل المحافظات"
+    ],
+    "merchantType": "retail_chain",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "active",
+    "verificationState": "verified",
+    "priceSource": "shopify_public_json",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2027-01-01T10:03:18.974Z",
+    "lastSuccessAt": "2027-01-01T10:03:18.974Z",
+    "failureReason": null
+  },
+  {
+    "id": "dejavu",
+    "name": "DejaVu",
+    "nameAr": "ديجافو للأحذية والشنط",
+    "normalizedName": "dejavu",
+    "category": "fashion",
+    "categories": [
+      "fashion"
+    ],
+    "website": "https://dejavu.shoes/",
+    "normalizedDomain": "dejavu.shoes",
+    "salesChannel": "website",
+    "governorates": [
+      "كل المحافظات"
+    ],
+    "merchantType": "retail_chain",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "active",
+    "verificationState": "verified",
+    "priceSource": "shopify_public_json",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2027-01-01T10:03:18.974Z",
+    "lastSuccessAt": "2027-01-01T10:03:18.974Z",
+    "failureReason": null
+  },
+  {
+    "id": "dalydress",
+    "name": "Dalydress",
+    "nameAr": "دالي دريس",
+    "normalizedName": "dalydress",
+    "category": "fashion",
+    "categories": [
+      "fashion"
+    ],
+    "website": "https://dalydress.com/",
+    "normalizedDomain": "dalydress.com",
+    "salesChannel": "website",
+    "governorates": [
+      "كل المحافظات"
+    ],
+    "merchantType": "retail_chain",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "active",
+    "verificationState": "verified",
+    "priceSource": "shopify_public_json",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2027-01-01T10:03:18.974Z",
+    "lastSuccessAt": "2027-01-01T10:03:18.974Z",
+    "failureReason": null
+  },
+  {
+    "id": "carina",
+    "name": "Carina",
+    "nameAr": "كارينا وير",
+    "normalizedName": "carina",
+    "category": "fashion",
+    "categories": [
+      "fashion"
+    ],
+    "website": "https://carinawear.com/",
+    "normalizedDomain": "carinawear.com",
+    "salesChannel": "website",
+    "governorates": [
+      "كل المحافظات"
+    ],
+    "merchantType": "retail_chain",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "active",
+    "verificationState": "verified",
+    "priceSource": "shopify_public_json",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2026-12-30T05:32:15.907Z",
+    "lastSuccessAt": "2026-12-30T05:32:15.907Z",
+    "failureReason": null
+  },
+  {
+    "id": "dott-jeans",
+    "name": "Dott Jeans",
+    "nameAr": "دوت جينز",
+    "normalizedName": "dott jeans",
+    "category": "fashion",
+    "categories": [
+      "fashion"
+    ],
+    "website": "https://dottjeans.com/",
+    "normalizedDomain": "dottjeans.com",
+    "salesChannel": "website",
+    "governorates": [
+      "كل المحافظات"
+    ],
+    "merchantType": "retail_chain",
+    "parentMerchantId": null,
+    "branchId": null,
+    "sellerId": null,
+    "status": "active",
+    "verificationState": "verified",
+    "priceSource": "shopify_public_json",
+    "sourceConfig": null,
+    "staleThresholdHours": 48,
+    "lastReviewedAt": "2027-01-01T10:03:18.974Z",
+    "lastSuccessAt": "2027-01-01T10:03:18.974Z",
+    "failureReason": null
+  }
+]

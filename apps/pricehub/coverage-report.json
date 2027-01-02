@@ -1,0 +1,123 @@
+{
+  "generatedAt": "2027-01-01T10:10:56.863Z",
+  "summary": {
+    "totalRecordsInFile": 43,
+    "independentMerchantsCount": 43,
+    "branchesCount": 0,
+    "marketplaceSellersCount": 0,
+    "activeMerchantsWithVerifiedSource": 41,
+    "candidateMerchantsCount": 0,
+    "verifyingMerchantsCount": 0,
+    "readyForImportCount": 0,
+    "pausedMerchantsCount": 1,
+    "noSourceMerchantsCount": 1
+  },
+  "byStatus": {
+    "candidate": 0,
+    "verifying": 0,
+    "ready_for_import": 0,
+    "active": 41,
+    "paused": 1,
+    "no_source": 1
+  },
+  "byCategory": [
+    {
+      "categoryId": "phones",
+      "nameAr": "الموبايلات والهواتف الذكية",
+      "totalIndependent": 16,
+      "activeWithPriceSource": 16,
+      "readyForImport": 0,
+      "candidate": 0,
+      "pausedOrFailed": 0
+    },
+    {
+      "categoryId": "electronics",
+      "nameAr": "اللابتوب وقطع الكمبيوتر والشاشات",
+      "totalIndependent": 21,
+      "activeWithPriceSource": 21,
+      "readyForImport": 0,
+      "candidate": 0,
+      "pausedOrFailed": 0
+    },
+    {
+      "categoryId": "tablets-wearables",
+      "nameAr": "التابلت والساعات الذكية والسماعات",
+      "totalIndependent": 9,
+      "activeWithPriceSource": 9,
+      "readyForImport": 0,
+      "candidate": 0,
+      "pausedOrFailed": 0
+    },
+    {
+      "categoryId": "appliances",
+      "nameAr": "التكييفات والتلفزيونات والأجهزة المنزلية الكبيرة",
+      "totalIndependent": 13,
+      "activeWithPriceSource": 11,
+      "readyForImport": 0,
+      "candidate": 1,
+      "pausedOrFailed": 1
+    },
+    {
+      "categoryId": "gaming",
+      "nameAr": "أجهزة الألعاب PlayStation و Xbox وملحقاتها",
+      "totalIndependent": 6,
+      "activeWithPriceSource": 6,
+      "readyForImport": 0,
+      "candidate": 0,
+      "pausedOrFailed": 0
+    },
+    {
+      "categoryId": "small-appliances",
+      "nameAr": "أجهزة المطبخ الصغيرة والعناية الشخصية",
+      "totalIndependent": 2,
+      "activeWithPriceSource": 2,
+      "readyForImport": 0,
+      "candidate": 0,
+      "pausedOrFailed": 0
+    },
+    {
+      "categoryId": "fashion",
+      "nameAr": "الأزياء والملابس والأحذية",
+      "totalIndependent": 6,
+      "activeWithPriceSource": 6,
+      "readyForImport": 0,
+      "candidate": 0,
+      "pausedOrFailed": 0
+    },
+    {
+      "categoryId": "marketplace",
+      "nameAr": "الأسواق الكبرى (Marketplace)",
+      "totalIndependent": 3,
+      "activeWithPriceSource": 3,
+      "readyForImport": 0,
+      "candidate": 0,
+      "pausedOrFailed": 0
+    },
+    {
+      "categoryId": "telecom",
+      "nameAr": "شركات الاتصالات (Telecom)",
+      "totalIndependent": 4,
+      "activeWithPriceSource": 4,
+      "readyForImport": 0,
+      "candidate": 0,
+      "pausedOrFailed": 0
+    }
+  ],
+  "byGovernorate": [
+    {
+      "governorate": "القاهرة",
+      "totalIndependent": 15,
+      "activeWithPriceSource": 15
+    },
+    {
+      "governorate": "الجيزة",
+      "totalIndependent": 15,
+      "activeWithPriceSource": 15
+    },
+    {
+      "governorate": "كل المحافظات",
+      "totalIndependent": 31,
+      "activeWithPriceSource": 29
+    }
+  ]
+}

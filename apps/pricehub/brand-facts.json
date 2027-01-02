@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "1.0",
+  "brand": {
+    "name": "PriceHub Egypt",
+    "alternateNames": [
+      "برايس هب مصر",
+      "PriceHub مصر"
+    ],
+    "parentOrganization": "SamoTech",
+    "canonicalUrl": "https://ossama-hashim.cv/apps/pricehub/",
+    "country": "EG",
+    "language": "ar-EG",
+    "currency": "EGP",
+    "isFreeForShoppers": true,
+    "pricingRule": "Cash-only (الكاش فقط) in EGP — installment prices and conditional coupons are strictly separated.",
+    "freshnessPolicyHours": 48,
+    "affiliateDisclosure": "As an Amazon Associate we earn from qualifying purchases via rel=\"sponsored\" links without affecting price ranking neutrality."
+  },
+  "coverage": {
+    "updatedAt": "2027-01-02T11:41:43.228Z",
+    "categoriesCount": 7,
+    "categories": [
+      {
+        "id": "phones",
+        "slug": "phones",
+        "nameAr": "الموبايلات والهواتف الذكية",
+        "url": "https://ossama-hashim.cv/apps/pricehub/category/phones"
+      },
+      {
+        "id": "electronics",
+        "slug": "laptops-pc",
+        "nameAr": "اللابتوب وقطع الكمبيوتر والشاشات",
+        "url": "https://ossama-hashim.cv/apps/pricehub/category/laptops-pc"
+      },
+      {
+        "id": "tablets-wearables",
+        "slug": "tablets-wearables",
+        "nameAr": "التابلت والساعات الذكية والسماعات",
+        "url": "https://ossama-hashim.cv/apps/pricehub/category/tablets-wearables"
+      },
+      {
+        "id": "appliances",
+        "slug": "tvs-appliances",
+        "nameAr": "التكييفات والتلفزيونات والأجهزة المنزلية الكبيرة",
+        "url": "https://ossama-hashim.cv/apps/pricehub/category/tvs-appliances"
+      },
+      {
+        "id": "gaming",
+        "slug": "gaming",
+        "nameAr": "أجهزة الألعاب PlayStation و Xbox وملحقاتها",
+        "url": "https://ossama-hashim.cv/apps/pricehub/category/gaming"
+      },
+      {
+        "id": "small-appliances",
+        "slug": "small-appliances",
+        "nameAr": "أجهزة المطبخ الصغيرة والعناية الشخصية",
+        "url": "https://ossama-hashim.cv/apps/pricehub/category/small-appliances"
+      },
+      {
+        "id": "fashion",
+        "slug": "fashion",
+        "nameAr": "الأزياء والملابس والأحذية",
+        "url": "https://ossama-hashim.cv/apps/pricehub/category/fashion"
+      }
+    ],
+    "merchantsRegisteredCount": 43,
+    "productsTrackedCount": 1049,
+    "productsWithOfficialImagesCount": 1046,
+    "liveVerifiedOffersCount": 675,
+    "buyingGuidesCount": 8
+  },
+  "endpoints": {
+    "home": "https://ossama-hashim.cv/apps/pricehub/",
+    "marketReport": "https://ossama-hashim.cv/apps/pricehub/market-report",
+    "methodology": "https://ossama-hashim.cv/apps/pricehub/methodology",
+    "faq": "https://ossama-hashim.cv/apps/pricehub/faq",
+    "calculator": "https://ossama-hashim.cv/apps/pricehub/tools/cash-vs-installment",
+    "sitemap": "https://ossama-hashim.cv/apps/pricehub/sitemap.xml",
+    "llmsTxt": "https://ossama-hashim.cv/apps/pricehub/llms.txt",
+    "llmsFullTxt": "https://ossama-hashim.cv/apps/pricehub/llms-full.txt",
+    "agentCatalog": "https://ossama-hashim.cv/apps/pricehub/agent-catalog.json",
+    "manifest": "https://ossama-hashim.cv/apps/pricehub/catalog-manifest.json"
+  }
+}

@@ -1,0 +1,202 @@
+# Core hub security & private-route headers
+/*
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+/apps/pricehub/admin/*
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-store
+/tools/repo-registry/api/v1/*
+  X-Robots-Tag: noindex
+  Access-Control-Allow-Origin: *
+/downloads/ALL-60-CLAUDE-SKILLS.zip
+  Cache-Control: public, max-age=86400
+
+# Scoped headers from portfolio
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+/*.jpg
+  Cache-Control: public, max-age=604800
+/*.jpeg
+  Cache-Control: public, max-age=604800
+/*.png
+  Cache-Control: public, max-age=604800
+/*.webp
+  Cache-Control: public, max-age=604800
+/*.svg
+  Cache-Control: public, max-age=604800
+/*.ico
+  Cache-Control: public, max-age=604800
+
+# Scoped headers from portal+mandala
+/samotech/assets/*
+  Cache-Control: public, max-age=604800
+/samotech/*.jpg
+  Cache-Control: public, max-age=2592000
+/samotech/*.jpeg
+  Cache-Control: public, max-age=2592000
+/samotech/*.png
+  Cache-Control: public, max-age=2592000
+/samotech/*.svg
+  Cache-Control: public, max-age=2592000
+/samotech/*.webp
+  Cache-Control: public, max-age=2592000
+/samotech/*.ico
+  Cache-Control: public, max-age=2592000
+/samotech/*.html
+  Cache-Control: public, max-age=600
+
+# Scoped headers from keep
+/apps/keep-or-cancel/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+
+# Scoped headers from pricehub
+/apps/pricehub/*
+  content-security-policy-report-only: default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://fundingchoicesmessages.google.com https://ep2.adtrafficquality.google https://accounts.google.com https://www.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google https://fundingchoicesmessages.google.com; frame-src https://accounts.google.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://pagead2.googlesyndication.com https://fundingchoicesmessages.google.com https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; base-uri 'self'
+  permissions-policy: camera=(), microphone=(), geolocation=()
+  referrer-policy: strict-origin-when-cross-origin
+  x-content-type-options: nosniff
+  x-frame-options: SAMEORIGIN
+  strict-transport-security: max-age=31536000; includeSubDomains
+  Cache-Control: public, max-age=0, must-revalidate
+/apps/pricehub/*.png
+  ! Cache-Control
+  Cache-Control: public, max-age=86400, must-revalidate
+/apps/pricehub/*.svg
+  ! Cache-Control
+  Cache-Control: public, max-age=86400, must-revalidate
+/apps/pricehub/*.ico
+  ! Cache-Control
+  Cache-Control: public, max-age=86400, must-revalidate
+/apps/pricehub/*.webp
+  ! Cache-Control
+  Cache-Control: public, max-age=86400, must-revalidate
+/apps/pricehub/*.jpg
+  ! Cache-Control
+  Cache-Control: public, max-age=86400, must-revalidate
+/apps/pricehub/*.jpeg
+  ! Cache-Control
+  Cache-Control: public, max-age=86400, must-revalidate
+/apps/pricehub/*.woff2
+  ! Cache-Control
+  Cache-Control: public, max-age=86400, must-revalidate
+/apps/pricehub/*.json
+  ! Cache-Control
+  Cache-Control: public, max-age=0, must-revalidate
+/apps/pricehub/*.html
+  ! Cache-Control
+  Cache-Control: public, max-age=0, must-revalidate
+/apps/pricehub/*.js
+  ! Cache-Control
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/apps/pricehub/*.mjs
+  ! Cache-Control
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/apps/pricehub/*.css
+  ! Cache-Control
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/apps/pricehub/*.xml
+  ! Cache-Control
+  Cache-Control: public, max-age=300, must-revalidate
+/apps/pricehub/*.txt
+  ! Cache-Control
+  Cache-Control: public, max-age=300, must-revalidate
+/apps/pricehub/admin
+  ! Cache-Control
+  ! Referrer-Policy
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: private, no-store
+  Referrer-Policy: no-referrer
+/apps/pricehub/admin/*
+  ! Cache-Control
+  ! Referrer-Policy
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: private, no-store
+  Referrer-Policy: no-referrer
+/apps/pricehub/admin.html
+  ! Cache-Control
+  ! Referrer-Policy
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: private, no-store
+  Referrer-Policy: no-referrer
+/apps/pricehub/merchant
+  ! Cache-Control
+  ! Referrer-Policy
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: private, no-store
+  Referrer-Policy: no-referrer
+/apps/pricehub/merchant/*
+  ! Cache-Control
+  ! Referrer-Policy
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: private, no-store
+  Referrer-Policy: no-referrer
+/apps/pricehub/merchant.html
+  ! Cache-Control
+  ! Referrer-Policy
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: private, no-store
+  Referrer-Policy: no-referrer
+/apps/pricehub/invite
+  ! Cache-Control
+  ! Referrer-Policy
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: private, no-store
+  Referrer-Policy: no-referrer
+/apps/pricehub/invite/*
+  ! Cache-Control
+  ! Referrer-Policy
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: private, no-store
+  Referrer-Policy: no-referrer
+/apps/pricehub/invite.html
+  ! Cache-Control
+  ! Referrer-Policy
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: private, no-store
+  Referrer-Policy: no-referrer
+
+# Scoped headers from reposource
+/tools/repo-registry/api/v1/daily
+  Content-Type: application/json; charset=utf-8
+  X-Robots-Tag: noindex
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=300, s-maxage=3600
+/tools/repo-registry/api/v1/repositories
+  Content-Type: application/json; charset=utf-8
+  X-Robots-Tag: noindex
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=300, s-maxage=3600
+/tools/repo-registry/api/v1/daily.csv
+  Content-Type: text/csv; charset=utf-8
+  X-Robots-Tag: noindex
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=300, s-maxage=3600
+/tools/repo-registry/llms.txt
+  X-Robots-Tag: noindex
+/tools/repo-registry/llms-full.txt
+  X-Robots-Tag: noindex
+/tools/repo-registry/data/search-index.json
+  Content-Type: application/json; charset=utf-8
+  X-Robots-Tag: noindex
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=3600
+
+# Scoped headers from kdp
+/tools/kdp-cover-fixer/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+  Strict-Transport-Security: max-age=31536000
+/tools/kdp-cover-fixer/assets/*.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/tools/kdp-cover-fixer/assets/site.*
+  Cache-Control: public, max-age=31536000, immutable
+/tools/kdp-cover-fixer/admin/*
+  X-Robots-Tag: noindex, nofollow
+/tools/kdp-cover-fixer/llms*.txt
+  Content-Type: text/plain; charset=utf-8

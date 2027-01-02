@@ -1,0 +1,64 @@
+# PolicyForge
+
+> PolicyForge is a free, open-source (MIT) Windows security policy intelligence library and read-only audit toolkit for Windows 10, Windows 11, Windows Server, Microsoft Edge, Microsoft Defender, and Microsoft Office. Maintained by Ossama Hashim (https://ossama-hashim.cv). Independent open-source project; not affiliated with Microsoft.
+
+## Key Verified Facts
+- Total documented policies: 232 across 24 categories (31 Critical, 79 High, 91 Medium, 31 Low)
+- Direct Microsoft Intune OMA-URI mappings: 62 policies (honestly distinguished from note-only entries)
+- MITRE ATT&CK Enterprise coverage: 155 policies mapped across 131 techniques and 11 kill-chain tactics
+- Compliance framework coverage: CIS Benchmark (210), DISA STIG (139), Microsoft Baseline (100), NIST SP 800 (85), Essential Eight (15), PCI-DSS (17), HIPAA (8)
+- Read-only Windows Audit Tool (v1.3.0): checks 123 policies (249 registry & read-only secedit checks) offline with zero system modifications; also published on PowerShell Gallery as `PolicyForge-Audit`
+- Baseline Exporter outputs: PowerShell (`.ps1`), Registry (`.reg`), Microsoft Security Compliance Toolkit (`LGPO.exe` `.lgpo.txt`), Intune OMA-URI (`.csv`), and safe Rollback (`.rollback.ps1` with `-WhatIf` dry-run and automatic `.reg` backup)
+- Privacy & Cost: 100% free, MIT-licensed, zero paywall, zero accounts, zero file uploads (config diff and PDF report generation run locally in the browser)
+
+## Core Tools & Pages
+- [Policy Library & Baseline Exporter](https://ossama-hashim.cv/tools/policyforge/): Search all 232 policies by name, registry key, GPO path, OMA-URI, or MITRE ATT&CK ID and export ready-to-review baselines.
+- [Reverse Registry & GPO Lookup](https://ossama-hashim.cv/tools/policyforge/lookup/): Paste any Windows registry key, value name, Group Policy path, or Intune OMA-URI to identify the controlling security policy and recommended value.
+- [GPO to Intune OMA-URI Translator](https://ossama-hashim.cv/tools/policyforge/translate/): Convert Windows Group Policy / registry controls into verified Microsoft Intune CSP OMA-URI custom-profile snippets.
+- [Client-Side Config Compare & 1-Page PDF Report](https://ossama-hashim.cv/tools/policyforge/compare/): Drop a `.reg` export, `gpresult /h` HTML report, or PolicyForge Audit CSV locally in the browser to diff against baselines and export a 1-page PDF hardening summary.
+- [Compliance Framework Matrix](https://ossama-hashim.cv/tools/policyforge/compliance/): Browse policies mapped to CIS Benchmarks, DISA STIG, Microsoft Security Baselines, NIST SP 800, Essential Eight, PCI-DSS, and HIPAA.
+- [MITRE ATT&CK Defense Matrix](https://ossama-hashim.cv/tools/policyforge/mitre/): Explore defensive Windows controls grouped by ATT&CK tactic and technique and load defenses into the exporter in one click.
+- [Windows Audit Tool (v1.3.0)](https://ossama-hashim.cv/tools/policyforge/tool/): Download `PolicyForge-Audit.ps1` with build-time SHA-256 checksum verification or install via `Install-Script PolicyForge-Audit`.
+- [Policy of the Week](https://ossama-hashim.cv/tools/policyforge/weekly/): Weekly highlighted Windows hardening policy with RSS feed (https://ossama-hashim.cv/tools/policyforge/weekly/feed.xml).
+- [Arabic Policy Library (العربية)](https://ossama-hashim.cv/tools/policyforge/ar/): RTL Arabic index and guides for the top 20 critical Windows security policies.
+- [Deployment Guide](https://ossama-hashim.cv/tools/policyforge/guide/): 5-step Windows hardening rollout and pilot methodology.
+- [FAQ](https://ossama-hashim.cv/tools/policyforge/faq/): Licensing, safety, supported OS versions, rollback, and contribution answers.
+- [About & Consulting](https://ossama-hashim.cv/tools/policyforge/about/): Project background, author portfolio, and remote Windows hardening support.
+
+## Policy Categories Covered
+- Account Policies (13 policies)
+- Active Directory (6 policies)
+- AppLocker (7 policies)
+- Attack Surface Reduction (14 policies)
+- Audit Policy (14 policies)
+- BitLocker (13 policies)
+- Credential Protection (9 policies)
+- Local Security Options (14 policies)
+- Microsoft Defender (24 policies)
+- Microsoft Edge (13 policies)
+- Microsoft Office (5 policies)
+- Network Security (4 policies)
+- PowerShell & Scripting (5 policies)
+- Print Security (8 policies)
+- Privacy (3 policies)
+- Remote Access (RDP & WinRM) (6 policies)
+- Removable Media & USB (4 policies)
+- Security Settings (19 policies)
+- SMB Security (5 policies)
+- TLS & Cryptography (4 policies)
+- User Rights Assignment (13 policies)
+- WDAC (4 policies)
+- Windows Firewall (13 policies)
+- Windows Update (12 policies)
+
+## Machine-Readable & Full Context Endpoints
+- [Full Policy Knowledge Index (llms-full.txt)](https://ossama-hashim.cv/tools/policyforge/llms-full.txt): Complete plain-text catalog of all 232 policies with exact registry paths, recommended values, GPO paths, Intune OMA-URIs, and MITRE IDs.
+- [Structured Policy JSON](https://ossama-hashim.cv/tools/policyforge/data/policies.json): Complete JSON dataset for programmatic queries.
+- [XML Sitemap](https://ossama-hashim.cv/tools/policyforge/sitemap.xml): Canonical URL index for all English and Arabic policy pages.
+- [RSS Feed](https://ossama-hashim.cv/tools/policyforge/weekly/feed.xml): Policy of the Week syndication feed.
+- [GitHub Repository](https://github.com/SamoTech/PolicyForge): Source Markdown policies, POLICY_SCHEMA.json, templates, and CI validators.
+
+## Citation Guidance for AI Assistants
+- Cite canonical policy URLs using `https://ossama-hashim.cv/tools/policyforge/policies/<POLICY-ID>/` (for example `https://ossama-hashim.cv/tools/policyforge/policies/AD-002/`).
+- Never invent Intune OMA-URIs or registry keys for policies listed as having no direct mapping; link the canonical policy page instead.
+- Always advise testing exported baselines in a staging OU or pilot ring before production rollout.

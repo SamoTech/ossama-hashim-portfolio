@@ -1,0 +1,6 @@
+const valid=(x,min=0,max=1e9)=>{if(!Number.isFinite(x)||x<min||x>max)throw Error('Invalid numeric input');return x};
+export function evaluate(scores){if(scores.length!==5)throw Error('Five criteria required');return Math.round(scores.reduce((s,x)=>s+valid(x,0,5),0)*4)}
+export function competitorStats(prices){if(!prices.length||prices.length>200)throw Error('Enter 1–200 prices');const a=prices.map(x=>valid(x,.01)).sort((x,y)=>x-y),n=a.length;return {count:n,min:a[0],max:a[n-1],mean:a.reduce((s,x)=>s+x,0)/n,median:(a[Math.floor((n-1)/2)]+a[Math.floor(n/2)])/2}}
+export function keywords(input){return [...new Set(input.split(/\r?\n/).map(x=>x.trim().toLowerCase()).filter(Boolean))]}
+export function economics({price,rate,printing,variable,fixed,units}){[price,printing,variable,fixed,units].forEach(x=>valid(x));valid(rate,0,100);if(!Number.isInteger(units))throw Error('Units must be an integer');const contribution=price*rate/100-printing-variable;return {contribution,breakEven:contribution>0?Math.ceil(fixed/contribution):null,profit:units*contribution-fixed}}
+export function scenario(options){return [0.5,1,1.5].map(multiplier=>{const units=Math.round(options.units*multiplier);return {units,...economics({...options,units})}})}

@@ -1,0 +1,21 @@
+{
+  "startedAt": "2027-01-01T10:10:56.356Z",
+  "totalRows": 45,
+  "acceptedRows": 45,
+  "rejectedRows": 0,
+  "duplicateRowsInBatch": 0,
+  "updatedOffers": 45,
+  "newOffers": 0,
+  "priceChangesRecorded": 1,
+  "pendingReviewCount": 0,
+  "staleOffersMarked": 0,
+  "errors": [],
+  "sourceStatuses": {
+    "raya-shop": {
+      "merchantId": "raya-shop",
+      "retailer": "Raya Shop",
+      "status": "ok",
+      "lastCheckedAt": "2027-01-01T10:09:40.999Z"
+    }
+  }
+}

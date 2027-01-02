@@ -1,0 +1,2 @@
+export function margins(pages,bleed=false){if(!Number.isInteger(pages)||pages<24||pages>828)throw Error('Choose 24–828 pages');return {inside:pages<=150?.375:pages<=300?.5:pages<=500?.625:pages<=700?.75:.875,outside:bleed?.375:.25,top:bleed?.375:.25,bottom:bleed?.375:.25}}
+export function resolution(pxW,pxH,w,h){if(![pxW,pxH,w,h].every(v=>Number.isFinite(v)&&v>0))throw Error('Positive dimensions required');return {x:pxW/w,y:pxH/h,minimum:Math.min(pxW/w,pxH/h)}}

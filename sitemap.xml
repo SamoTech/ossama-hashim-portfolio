@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap><loc>https://ossama-hashim.cv/sitemap-main.xml</loc></sitemap>
+  <sitemap><loc>https://ossama-hashim.cv/samotech/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://ossama-hashim.cv/apps/mandala-art/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://ossama-hashim.cv/apps/keep-or-cancel/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://ossama-hashim.cv/apps/pricehub/sitemap-core.xml</loc></sitemap>
+  <sitemap><loc>https://ossama-hashim.cv/apps/pricehub/sitemap-hubs.xml</loc></sitemap>
+  <sitemap><loc>https://ossama-hashim.cv/apps/pricehub/sitemap-products.xml</loc></sitemap>
+  <sitemap><loc>https://ossama-hashim.cv/apps/pricehub/sitemap-comparisons.xml</loc></sitemap>
+  <sitemap><loc>https://ossama-hashim.cv/tools/radio/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://ossama-hashim.cv/tools/policyforge/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://ossama-hashim.cv/tools/repo-registry/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://ossama-hashim.cv/tools/kdp-cover-fixer/sitemap.xml</loc></sitemap>
+</sitemapindex>
