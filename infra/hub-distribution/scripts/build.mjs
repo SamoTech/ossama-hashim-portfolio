@@ -134,8 +134,8 @@ if (existsSync(rootSitemap)) {
 
 // Mandala public mount: Portal artifact carries mandala-art/; public path is /apps/mandala-art/
 const mandalaSrc = join(dist, "samotech/mandala-art");
+const mandalaDest = join(dist, "apps/mandala-art");
 if (existsSync(mandalaSrc)) {
-  const mandalaDest = join(dist, "apps/mandala-art");
   cpSync(mandalaSrc, mandalaDest, { recursive: true });
   const mandalaFiles = walk(mandalaDest);
   totalFiles += mandalaFiles.length;
@@ -143,12 +143,55 @@ if (existsSync(mandalaSrc)) {
     if (!/\.(xml|html|txt|json)$/i.test(rel)) continue;
     const f = join(mandalaDest, rel);
     const raw = readFileSync(f, "utf8");
-    const rewritten = raw
+    let rewritten = raw
       .replaceAll("https://samotech-mandala-art.web.app", "https://ossama-hashim.cv/apps/mandala-art")
       .replaceAll("https://samotech.web.app", "https://ossama-hashim.cv/samotech")
       .replaceAll("https://ossama-hashim.web.app", "https://ossama-hashim.cv")
-      .replaceAll("G-GYV90QDVMB", "G-Q0JDCHJVJL");
+      .replaceAll("G-GYV90QDVMB", "G-Q0JDCHJVJL")
+      .replaceAll("samotech.web.app", "SamoTech Hub");
+    if (rel.endsWith(".html")) {
+      rewritten = rewritten
+        .replace(/href=(["'])\/(adult-coloring-app\/|privacy\.html|terms\.html|support\.html|data-deletion\.html)\1/g, 'href=$1/apps/mandala-art/$2$1');
+    }
     if (rewritten !== raw) writeFileSync(f, rewritten);
+  }
+}
+
+// Mandala static overlays (e.g. EN/AR Mandala Maker Studio landing pages) + sitemap registration
+const mandalaOverlaySrc = join(root, "overlays/apps/mandala-art");
+if (existsSync(mandalaOverlaySrc)) {
+  mkdirSync(mandalaDest, { recursive: true });
+  for (const rel of walk(mandalaOverlaySrc)) {
+    const src = join(mandalaOverlaySrc, rel);
+    const dest = join(mandalaDest, rel);
+    const alreadyExisted = existsSync(dest);
+    mkdirSync(join(dest, ".."), { recursive: true });
+    cpSync(src, dest);
+    if (rel.endsWith(".html")) {
+      let html = readFileSync(dest, "utf8");
+      if (!html.includes("G-Q0JDCHJVJL") && html.includes("</head>")) {
+        html = html.replace("</head>", ga + "</head>");
+        writeFileSync(dest, html);
+      }
+    }
+    const size = statSync(dest).size;
+    if (!alreadyExisted) totalFiles++;
+    if (size > maxFile.bytes) maxFile = { path: join("apps/mandala-art", rel), bytes: size };
+  }
+  const mandalaSitemap = join(mandalaDest, "sitemap.xml");
+  if (existsSync(mandalaSitemap)) {
+    const overlayUrls = [
+      "https://ossama-hashim.cv/apps/mandala-art/mandala-maker-studio/",
+      "https://ossama-hashim.cv/apps/mandala-art/ar/mandala-maker/",
+    ];
+    let sm = readFileSync(mandalaSitemap, "utf8");
+    const additions = overlayUrls
+      .filter((u) => !sm.includes(`<loc>${u}</loc>`))
+      .map((u) => `  <url>\n    <loc>${u}</loc>\n    <lastmod>2027-01-02</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.85</priority>\n  </url>`);
+    if (additions.length && sm.includes("</urlset>")) {
+      sm = sm.replace("</urlset>", additions.join("\n") + "\n</urlset>");
+      writeFileSync(mandalaSitemap, sm);
+    }
   }
 }
 
