@@ -6,7 +6,7 @@ import { dirname, join, relative, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const releases = JSON.parse(readFileSync(join(root, "releases.json"), "utf8"));
+const releases = JSON.parse(readFileSync(process.env.RELEASES_FILE || join(root, "releases.json"), "utf8"));
 const ga = readFileSync(join(root, "src/ga-snippet.html"), "utf8").trim();
 const dist = join(root, "dist");
 rmSync(dist, { recursive: true, force: true });
