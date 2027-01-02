@@ -2,13 +2,13 @@
   "$comment": "Per-project build command + output dir verified against live Cloudflare Pages production configs (2027-01-02).",
   "projects": {
     "portfolio": {
-      "command": "npm install --no-audit --no-fund && npm run build",
+      "command": "npm install --no-audit --no-fund --legacy-peer-deps && npm run build",
       "output": "dist",
       "verified": true,
       "note": "Vite + SSR prerender -> dist"
     },
     "portal+mandala": {
-      "command": "npm install --no-audit --no-fund && npm run build:deploy",
+      "command": "npm install --no-audit --no-fund --legacy-peer-deps && npm run build:deploy",
       "output": "dist",
       "verified": true,
       "note": "build:deploy sets VITE_BASE=/samotech/ and bundles mandala-art/"
@@ -20,7 +20,7 @@
       "note": "Static generator in site/ -> site/public"
     },
     "pricehub": {
-      "command": "npm install --no-audit --no-fund && npm run build && npm test && cp _redirects _headers dist/",
+      "command": "npm install --no-audit --no-fund --legacy-peer-deps && npm run build && npm test && cp _redirects _headers dist/",
       "output": "dist",
       "verified": true,
       "note": "Static SEO prerender + tests -> dist"
@@ -32,13 +32,13 @@
       "note": "Staged Radio Atlas static bundle -> dist"
     },
     "policyforge": {
-      "command": "cd dashboards/web-ui && npm install --no-audit --no-fund && npm run build",
+      "command": "cd dashboards/web-ui && npm install --no-audit --no-fund --legacy-peer-deps && npm run build",
       "output": "dashboards/web-ui/out",
       "verified": true,
       "note": "Next.js static export (output: export) -> dashboards/web-ui/out"
     },
     "reposource": {
-      "command": "npm install --no-audit --no-fund && npm run build",
+      "command": "npm install --no-audit --no-fund --legacy-peer-deps && npm run build",
       "output": "out",
       "verified": true,
       "note": "Next.js static export (output: export) -> out"
