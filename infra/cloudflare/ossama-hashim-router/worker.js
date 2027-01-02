@@ -113,10 +113,26 @@ function hubChoice(id) {
     tag('set', 'url_passthrough', true);
     if (allowed()) tag('consent', 'update', { analytics_storage: 'granted' });
   }
+  const keepParams = ['utm_source','utm_medium','utm_campaign','utm_term','utm_content','gclid','fbclid','msclkid'];
+  const cleanParams = new URLSearchParams();
+  const rawParams = new URLSearchParams(location.search);
+  for (const p of keepParams) {
+    const v = rawParams.get(p);
+    if (v) cleanParams.set(p, v);
+  }
+  const cleanSearch = cleanParams.toString();
+  const cleanLocation = location.origin + location.pathname + (cleanSearch ? '?' + cleanSearch : '');
+  let cleanReferrer = '';
+  try {
+    if (document.referrer) {
+      const ref = new URL(document.referrer);
+      if (ref.protocol === 'http:' || ref.protocol === 'https:') cleanReferrer = ref.origin + '/';
+    }
+  } catch {}
   tag('js', new Date());
   tag('config', id, { cookie_prefix:'oh', cookie_domain:'none', cookie_path:'/',
     allow_google_signals:false, allow_ad_personalization_signals:false,
-    page_location:location.origin + location.pathname, page_referrer:'', send_page_view:true });
+    page_location:cleanLocation, page_referrer:cleanReferrer, send_page_view:true });
   if (!document.querySelector('script[src*="googletagmanager.com/gtag/js"]')) {
     const js = document.createElement('script');
     js.async = true;
@@ -348,17 +364,17 @@ class LegacyLinkRewriter {
  */
 const HUB_BAR_HTML =
   '<nav id="oh-hub-bar" dir="ltr" aria-label="Ossama Hashim Unified Hub" ' +
-  'style="box-sizing:border-box;width:100%;margin:0;padding:12px 16px;background:#0b1110;' +
+  'style="box-sizing:border-box;width:100%;margin:0;padding:10px 16px;background:#0b1110;' +
   'color:#d6d3c9;border-top:1px solid rgba(201,164,92,0.32);font-family:system-ui,-apple-system,' +
   'Segoe UI,Roboto,sans-serif;font-size:13px;line-height:1.4;display:flex;flex-wrap:wrap;' +
-  'align-items:center;justify-content:center;gap:8px 18px;text-align:center;position:relative;z-index:10;">' +
-  '<span style="color:#c9a45c;font-weight:600;letter-spacing:0.02em;">Ossama Hashim Hub</span>' +
-  '<a href="https://ossama-hashim.cv/" style="color:#f5f2ea;text-decoration:none;font-weight:500;">\u2190 Portfolio</a>' +
-  '<a href="https://ossama-hashim.cv/samotech/" style="color:#d6d3c9;text-decoration:none;">SamoTech</a>' +
-  '<a href="https://ossama-hashim.cv/#apps" style="color:#d6d3c9;text-decoration:none;">Android Apps</a>' +
-  '<a href="https://ossama-hashim.cv/#web-tools" style="color:#d6d3c9;text-decoration:none;">Web Tools</a>' +
-  '<a href="https://ossama-hashim.cv/books/claude-skills-for-small-business/" style="color:#f5f2ea;text-decoration:none;font-weight:500;">60 Free Claude Skills</a>' +
-  '<a href="https://ossama-hashim.cv/links/" style="color:#d6d3c9;text-decoration:none;">All Links</a>' +
+  'align-items:center;justify-content:center;gap:4px 14px;text-align:center;position:relative;z-index:10;">' +
+  '<span style="color:#c9a45c;font-weight:600;letter-spacing:0.02em;display:inline-flex;align-items:center;min-height:32px;">Ossama Hashim Hub</span>' +
+  '<a href="https://ossama-hashim.cv/" style="color:#f5f2ea;text-decoration:none;font-weight:500;display:inline-flex;align-items:center;min-height:32px;padding:6px 4px;">\u2190 Portfolio</a>' +
+  '<a href="https://ossama-hashim.cv/samotech/" style="color:#d6d3c9;text-decoration:none;display:inline-flex;align-items:center;min-height:32px;padding:6px 4px;">SamoTech</a>' +
+  '<a href="https://ossama-hashim.cv/#apps" style="color:#d6d3c9;text-decoration:none;display:inline-flex;align-items:center;min-height:32px;padding:6px 4px;">Android Apps</a>' +
+  '<a href="https://ossama-hashim.cv/#web-tools" style="color:#d6d3c9;text-decoration:none;display:inline-flex;align-items:center;min-height:32px;padding:6px 4px;">Web Tools</a>' +
+  '<a href="https://ossama-hashim.cv/books/claude-skills-for-small-business/" style="color:#f5f2ea;text-decoration:none;font-weight:500;display:inline-flex;align-items:center;min-height:32px;padding:6px 4px;">60 Free Claude Skills</a>' +
+  '<a href="https://ossama-hashim.cv/links/" style="color:#d6d3c9;text-decoration:none;display:inline-flex;align-items:center;min-height:32px;padding:6px 4px;">All Links</a>' +
   "</nav>";
 
 class BodyHubBarAppender {
