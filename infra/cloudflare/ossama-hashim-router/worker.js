@@ -949,7 +949,7 @@ async function proxy(request, mount, url, useFullPath) {
         if (studioHeadings.has(appSlug) && appSlug !== 'vitaldiary') {
           const app = studioHeadings.get(appSlug);
           body = body.replace('</h1>', '</h1><p>Internal testing · No public download. ' +
-            '<a style="text-decoration:underline" href="mailto:ossam.hashim@gmail.com?subject=' + encodeURIComponent(app + ' tester enquiry') +
+            '<a style="text-decoration:underline" href="mailto:support@ossama-hashim.cv?subject=' + encodeURIComponent(app + ' tester enquiry') +
             '">Ask SamoTech about testing or support</a>. Access is by invitation.</p>');
         }
         if (appSlug === 'mandala-art') {
