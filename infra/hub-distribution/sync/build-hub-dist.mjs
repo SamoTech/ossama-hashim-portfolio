@@ -141,6 +141,16 @@ if ((bm.totalSitemapUrls || 0) < 2500) {
   throw new Error(`fail-closed: totalSitemapUrls too low (${bm.totalSitemapUrls} < 2500)`);
 }
 
+for (const c of Object.keys(bm.sitemapCounts || {})) {
+  const xml = readFileSync(join(dist, c.replace(/^\/+/, "")), "utf8");
+  const badLocs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)]
+    .map((m) => m[1])
+    .filter((u) => !u.startsWith("https://ossama-hashim.cv/"));
+  if (badLocs.length) {
+    throw new Error(`fail-closed: non-hub URLs in ${c}: ${badLocs.slice(0, 3).join(", ")} (${badLocs.length} total)`);
+  }
+}
+
 if ((bm.zipBytes || 0) < 10000) {
   throw new Error(`fail-closed: ALL-60-CLAUDE-SKILLS.zip too small (${bm.zipBytes} bytes)`);
 }
