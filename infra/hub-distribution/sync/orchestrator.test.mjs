@@ -92,6 +92,23 @@ test("scripts/build.mjs orders static redirects before dynamic, moves Mandala wi
       join(portalDir, "mandala-art/data-deletion/index.html"),
       '<html><head><link rel="canonical" href="https://samotech-mandala-art.web.app/data-deletion.html"></head><body>Delete</body></html>'
     );
+    for (const slug of ["privacy", "support", "contact", "terms"]) {
+      writeFileSync(
+        join(portalDir, `mandala-art/${slug}.html`),
+        `<html><head><link rel="canonical" href="https://samotech-mandala-art.web.app/${slug}/" /><meta property="og:url" content="https://samotech-mandala-art.web.app/${slug}/" /></head><body>${slug}</body></html>`
+      );
+    }
+    writeFileSync(
+      join(portalDir, "mandala-art/sitemap.xml"),
+      '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
+        '<url><loc>https://samotech-mandala-art.web.app/</loc></url>' +
+        '<url><loc>https://samotech-mandala-art.web.app/privacy/</loc></url>' +
+        '<url><loc>https://samotech-mandala-art.web.app/support/</loc></url>' +
+        '<url><loc>https://samotech-mandala-art.web.app/contact/</loc></url>' +
+        '<url><loc>https://samotech-mandala-art.web.app/terms/</loc></url>' +
+        '<url><loc>https://samotech-mandala-art.web.app/ar/</loc></url>' +
+        "</urlset>"
+    );
 
     mkdirSync(radioDir, { recursive: true });
     writeFileSync(join(radioDir, "index.html"), "<html><head></head><body>Radio</body></html>");
@@ -162,6 +179,25 @@ test("scripts/build.mjs orders static redirects before dynamic, moves Mandala wi
 
     const deletionHtml = readFileSync(join(distDir, "apps/mandala-art/data-deletion/index.html"), "utf8");
     assert.match(deletionHtml, /href="https:\/\/ossama-hashim\.cv\/apps\/mandala-art\/data-deletion\/"/);
+
+    // Mandala flat-file pages normalize sitemap <loc> and HTML canonical/og:url to direct-200 non-trailing-slash URLs
+    const mandalaSitemap = readFileSync(join(distDir, "apps/mandala-art/sitemap.xml"), "utf8");
+    for (const slug of ["privacy", "support", "contact", "terms"]) {
+      assert.ok(mandalaSitemap.includes(`<loc>https://ossama-hashim.cv/apps/mandala-art/${slug}</loc>`));
+      assert.ok(!mandalaSitemap.includes(`<loc>https://ossama-hashim.cv/apps/mandala-art/${slug}/</loc>`));
+      const flatHtml = readFileSync(join(distDir, `apps/mandala-art/${slug}.html`), "utf8");
+      assert.ok(flatHtml.includes(`href="https://ossama-hashim.cv/apps/mandala-art/${slug}"`));
+      assert.ok(flatHtml.includes(`content="https://ossama-hashim.cv/apps/mandala-art/${slug}"`));
+    }
+    assert.ok(mandalaSitemap.includes("<loc>https://ossama-hashim.cv/apps/mandala-art/ar/</loc>"));
+
+    // Global /* safe security headers present in merged _headers
+    const headersText = readFileSync(join(distDir, "_headers"), "utf8");
+    assert.match(headersText, /^\/\*\n  Strict-Transport-Security: max-age=31536000; includeSubDomains/m);
+    assert.match(headersText, /X-Content-Type-Options: nosniff/);
+    assert.match(headersText, /Referrer-Policy: strict-origin-when-cross-origin/);
+    assert.match(headersText, /X-Frame-Options: SAMEORIGIN/);
+    assert.match(headersText, /Permissions-Policy: camera=\(\), microphone=\(\), geolocation=\(\)/);
 
     // Assembled dist passes verifyHubDist gate
     const stats = verifyHubDist(distDir, ["samotech", "apps/mandala-art", "tools/radio"]);
