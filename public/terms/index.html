@@ -50,7 +50,7 @@
       --moss: #4b5d56;
       --pine: #0f2e24;
       --leaf: #1c5a45;
-      --brass: #b0863a;
+      --brass: #7c5612;
       --brass-bright: #d9b671;
       --line: #dcd4c3;
     }
@@ -66,7 +66,7 @@
       background: var(--pine);
       color: #fff;
       border-bottom: 2px solid rgba(217, 182, 113, 0.4);
-      padding: 18px 20px;
+      padding: 12px 20px;
     }
     .header-inner {
       max-width: 880px;
@@ -75,9 +75,13 @@
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: 8px 12px;
     }
     .brand {
+      display: inline-flex;
+      align-items: center;
+      min-height: 36px;
+      padding: 4px 0;
       font-family: Georgia, "Times New Roman", serif;
       font-size: 1.15rem;
       font-weight: 700;
@@ -88,10 +92,14 @@
     .top-nav {
       display: flex;
       flex-wrap: wrap;
-      gap: 14px;
+      gap: 4px 10px;
       font-size: 0.875rem;
     }
     .top-nav a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 36px;
+      padding: 6px 4px;
       color: #e6e2d7;
       text-decoration: none;
     }
@@ -148,11 +156,11 @@
       background: var(--pine);
       color: #d6d3c9;
       border-top: 1px solid rgba(217, 182, 113, 0.35);
-      padding: 24px 20px;
+      padding: 20px 20px;
       text-align: center;
       font-size: 0.85rem;
     }
-    footer a { color: var(--brass-bright); text-decoration: none; margin: 0 8px; }
+    footer a { display: inline-flex; align-items: center; min-height: 32px; padding: 6px 4px; color: var(--brass-bright); text-decoration: none; margin: 0 4px; }
     footer a:hover { text-decoration: underline; }
   </style>
 </head>

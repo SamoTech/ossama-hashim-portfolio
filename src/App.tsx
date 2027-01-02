@@ -79,29 +79,29 @@ export default function App() {
 
           <nav
             aria-label="Primary"
-            className="hidden md:flex items-center gap-6 text-sm font-medium text-moss"
+            className="hidden md:flex items-center gap-5 text-sm font-medium text-moss"
           >
-            <a href="#about" className="hover:text-pine transition-colors">
+            <a href="#about" className="inline-flex items-center min-h-[36px] py-2 hover:text-pine transition-colors">
               About
             </a>
-            <a href="#web-tools" className="hover:text-pine transition-colors">
+            <a href="#web-tools" className="inline-flex items-center min-h-[36px] py-2 hover:text-pine transition-colors">
               Web Tools
             </a>
-            <a href="#apps" className="hover:text-pine transition-colors">
+            <a href="#apps" className="inline-flex items-center min-h-[36px] py-2 hover:text-pine transition-colors">
               Apps
             </a>
-            <a href="#books" className="hover:text-pine transition-colors">
+            <a href="#books" className="inline-flex items-center min-h-[36px] py-2 hover:text-pine transition-colors">
               Books
             </a>
-            <a href="#github" className="hover:text-pine transition-colors">
+            <a href="#github" className="inline-flex items-center min-h-[36px] py-2 hover:text-pine transition-colors">
               Open Source
             </a>
-            <a href="#contact" className="hover:text-pine transition-colors">
+            <a href="#contact" className="inline-flex items-center min-h-[36px] py-2 hover:text-pine transition-colors">
               Contact
             </a>
             <a
               href="/links/"
-              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-pine hover:bg-pine-deep text-cream text-xs font-semibold transition-colors"
+              className="inline-flex items-center min-h-[36px] gap-1.5 px-3.5 py-2 rounded-lg bg-pine hover:bg-pine-deep text-cream text-xs font-semibold transition-colors"
             >
               <span>All Links</span>
               <ArrowRight size={13} />
@@ -994,10 +994,10 @@ export default function App() {
                 Web Tools
               </p>
               <ul className="space-y-0.5 text-xs">
-                <li><a href="/tools/policyforge/" className="inline-block py-1.5 hover:text-white">PolicyForge</a></li>
-                <li><a href="/tools/radio/" className="inline-block py-1.5 hover:text-white">Radio Atlas</a></li>
-                <li><a href="/tools/repo-registry/" className="inline-block py-1.5 hover:text-white">RepoSource Registry</a></li>
-                <li><a href="/tools/kdp-cover-fixer/" className="inline-block py-1.5 hover:text-white">KDP Cover Fixer &amp; Academy</a></li>
+                <li><a href="/tools/policyforge/" className="inline-flex items-center min-h-[32px] py-1.5 hover:text-white">PolicyForge</a></li>
+                <li><a href="/tools/radio/" className="inline-flex items-center min-h-[32px] py-1.5 hover:text-white">Radio Atlas</a></li>
+                <li><a href="/tools/repo-registry/" className="inline-flex items-center min-h-[32px] py-1.5 hover:text-white">RepoSource Registry</a></li>
+                <li><a href="/tools/kdp-cover-fixer/" className="inline-flex items-center min-h-[32px] py-1.5 hover:text-white">KDP Cover Fixer &amp; Academy</a></li>
               </ul>
             </div>
 
@@ -1006,10 +1006,10 @@ export default function App() {
                 Apps &amp; Studio
               </p>
               <ul className="space-y-0.5 text-xs">
-                <li><a href="/apps/mandala-art/" className="inline-block py-1.5 hover:text-white">Mandala Art: Color Book</a></li>
-                <li><a href="/apps/keep-or-cancel/" className="inline-block py-1.5 hover:text-white">Keep or Cancel</a></li>
-                <li><a href="/apps/pricehub/" className="inline-block py-1.5 hover:text-white">PriceHub Egypt</a></li>
-                <li><a href="/samotech/" className="inline-block py-1.5 hover:text-white">SamoTech Compliance Hub</a></li>
+                <li><a href="/apps/mandala-art/" className="inline-flex items-center min-h-[32px] py-1.5 hover:text-white">Mandala Art: Color Book</a></li>
+                <li><a href="/apps/keep-or-cancel/" className="inline-flex items-center min-h-[32px] py-1.5 hover:text-white">Keep or Cancel</a></li>
+                <li><a href="/apps/pricehub/" className="inline-flex items-center min-h-[32px] py-1.5 hover:text-white">PriceHub Egypt</a></li>
+                <li><a href="/samotech/" className="inline-flex items-center min-h-[32px] py-1.5 hover:text-white">SamoTech Compliance Hub</a></li>
               </ul>
             </div>
 
@@ -1018,22 +1018,22 @@ export default function App() {
                 Resources
               </p>
               <ul className="space-y-0.5 text-xs">
-                <li><a href="/links/" className="inline-block py-1.5 hover:text-white">All Book &amp; Social Links</a></li>
-                <li><a href="/downloads/ALL-60-CLAUDE-SKILLS.zip" download className="inline-block py-1.5 hover:text-white">60 Free Claude Skills (.zip)</a></li>
-                <li><a href="/privacy/" className="inline-block py-1.5 hover:text-white">Privacy Policy</a></li>
-                <li><a href="/terms/" className="inline-block py-1.5 hover:text-white">Terms of Use</a></li>
-                <li><a href="/sitemap.xml" className="inline-block py-1.5 hover:text-white">Unified Sitemap Index</a></li>
-                <li className="flex items-center gap-3"><a href="/ads.txt" className="inline-block py-1.5 hover:text-white">ads.txt</a> <span aria-hidden="true">·</span> <a href="/app-ads.txt" className="inline-block py-1.5 hover:text-white">app-ads.txt</a></li>
+                <li><a href="/links/" className="inline-flex items-center min-h-[32px] py-1.5 hover:text-white">All Book &amp; Social Links</a></li>
+                <li><a href="/downloads/ALL-60-CLAUDE-SKILLS.zip" download className="inline-flex items-center min-h-[32px] py-1.5 hover:text-white">60 Free Claude Skills (.zip)</a></li>
+                <li><a href="/privacy/" className="inline-flex items-center min-h-[32px] py-1.5 hover:text-white">Privacy Policy</a></li>
+                <li><a href="/terms/" className="inline-flex items-center min-h-[32px] py-1.5 hover:text-white">Terms of Use</a></li>
+                <li><a href="/sitemap.xml" className="inline-flex items-center min-h-[32px] py-1.5 hover:text-white">Unified Sitemap Index</a></li>
+                <li className="flex items-center gap-3"><a href="/ads.txt" className="inline-flex items-center min-h-[32px] py-1.5 hover:text-white">ads.txt</a> <span aria-hidden="true">·</span> <a href="/app-ads.txt" className="inline-flex items-center min-h-[32px] py-1.5 hover:text-white">app-ads.txt</a></li>
               </ul>
             </div>
           </div>
 
-          <div className="pt-6 border-t border-cream/15 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-cream/70">
+          <div className="pt-6 border-t border-cream/15 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-cream/85">
             <p>© {new Date().getFullYear()} Ossama Hashim · SamoTech. All rights reserved.</p>
             <p className="flex flex-wrap items-center gap-4">
-              <a href="/privacy/" className="inline-block py-1.5 hover:text-white">Privacy Policy</a>
+              <a href="/privacy/" className="inline-flex items-center min-h-[32px] py-1.5 hover:text-white">Privacy Policy</a>
               <span aria-hidden="true">·</span>
-              <a href="/terms/" className="inline-block py-1.5 hover:text-white">Terms of Use</a>
+              <a href="/terms/" className="inline-flex items-center min-h-[32px] py-1.5 hover:text-white">Terms of Use</a>
               <span aria-hidden="true">·</span>
               <span className="font-mono">IT Manager · Security &amp; AI Engineer · Author</span>
             </p>
