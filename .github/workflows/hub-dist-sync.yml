@@ -1,0 +1,73 @@
+# Unified Static Hub auto-sync (Path B — zero Cloudflare secrets, $0/month).
+# Builds all 8 SamoTech hub repos from latest `main`, runs fail-closed SEO &
+# integrity checks, and publishes the assembled bundle as a clean single-commit
+# orphan branch `hub-dist`. Cloudflare Pages (`ossama-hashim-hub`) watches
+# `hub-dist` natively via GitHub App and deploys automatically in ~10s.
+name: hub-dist-sync
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Daily 04:30 UTC (06:30 AM Cairo) — right after Radio (03:11 UTC) and PriceHub (04:00 UTC)
+    - cron: "30 4 * * *"
+
+concurrency:
+  group: hub-dist-sync
+  cancel-in-progress: false
+
+permissions:
+  contents: write # Built-in GITHUB_TOKEN pushes the orphan `hub-dist` branch
+
+jobs:
+  build-and-publish-hub-dist:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout portfolio main
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build and verify unified static hub (8/8 projects)
+        working-directory: infra/hub-distribution
+        env:
+          HUB_SOURCE_TOKEN: ${{ secrets.HUB_SOURCE_TOKEN }}
+        run: node sync/build-hub-dist.mjs
+
+      - name: Publish clean orphan commit to hub-dist branch
+        run: |
+          set -euo pipefail
+          DIST_DIR="$PWD/infra/hub-distribution/dist"
+          TMP_REPO="$(mktemp -d)"
+          cp -a "$DIST_DIR/." "$TMP_REPO/"
+          cd "$TMP_REPO"
+          git init -q
+          git checkout -q --orphan hub-dist
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "build(hub-dist): unified static hub $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          git remote add origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git push --force origin hub-dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Job summary
+        if: always()
+        run: |
+          {
+            echo "### hub-dist-sync (${{ github.event_name }})"
+            if [ -f infra/hub-distribution/dist/hub-build-info.json ]; then
+              echo '```json'
+              cat infra/hub-distribution/dist/hub-build-info.json
+              echo '```'
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"
