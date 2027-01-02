@@ -26,10 +26,10 @@
       "note": "Static SEO prerender + tests -> dist"
     },
     "radio": {
-      "command": "rm -rf /tmp/radio-public dist && python3 scripts/stage_production.py --output /tmp/radio-public && python3 scripts/deployment_provenance.py stamp --root /tmp/radio-public --commit \"$(git rev-parse HEAD)\" && cp -r /tmp/radio-public dist",
+      "command": "rm -rf /tmp/radio-public dist && python3 scripts/stage_production.py --hub --output /tmp/radio-public && python3 scripts/deployment_provenance.py stamp --root /tmp/radio-public --commit \"$(git rev-parse HEAD)\" && cp -r /tmp/radio-public dist",
       "output": "dist",
       "verified": true,
-      "note": "Staged Radio Atlas static bundle -> dist"
+      "note": "Staged Radio Atlas static bundle (--hub rewrites canonicals to ossama-hashim.cv/tools/radio/) -> dist"
     },
     "policyforge": {
       "command": "cd dashboards/web-ui && npm install --no-audit --no-fund --legacy-peer-deps && npm run build",
