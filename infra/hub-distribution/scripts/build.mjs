@@ -8,7 +8,7 @@ import { fileURLToPath } from "node:url";
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const releases = JSON.parse(readFileSync(process.env.RELEASES_FILE || join(root, "releases.json"), "utf8"));
 const ga = readFileSync(join(root, "src/ga-snippet.html"), "utf8").trim();
-const dist = join(root, "dist");
+const dist = process.env.HUB_DIST_DIR || join(root, "dist");
 rmSync(dist, { recursive: true, force: true });
 mkdirSync(dist, { recursive: true });
 
@@ -19,6 +19,8 @@ const mergedRedirects = [
   "# Core hub & legacy path redirects",
   "/mandala /apps/mandala-art/ 301",
   "/mandala/* /apps/mandala-art/:splat 301",
+  "/samotech/mandala-art /apps/mandala-art/ 301",
+  "/samotech/mandala-art/* /apps/mandala-art/:splat 301",
   "/vitaldiary /samotech/apps/vitaldiary/ 301",
   "/vitaldiary/* /samotech/apps/vitaldiary/ 301",
   "/books/the-claude-skills-playbook /books/claude-skills-for-small-business/ 301",
@@ -136,12 +138,85 @@ if (existsSync(rootSitemap)) {
 const mandalaSrc = join(dist, "samotech/mandala-art");
 const mandalaDest = join(dist, "apps/mandala-art");
 if (existsSync(mandalaSrc)) {
+  const mandalaSrcFiles = walk(mandalaSrc);
   cpSync(mandalaSrc, mandalaDest, { recursive: true });
+  rmSync(mandalaSrc, { recursive: true, force: true });
   const mandalaFiles = walk(mandalaDest);
-  totalFiles += mandalaFiles.length;
+  totalFiles += mandalaFiles.length - mandalaSrcFiles.length;
+
+  const HUB_ROOT_EXCLUSIONS = new Set([
+    "apps",
+    "books",
+    "samotech",
+    "tools",
+    "downloads",
+    "links",
+    "app-ads.txt",
+    "ads.txt",
+  ]);
+  const topEntries = new Set();
+  for (const entry of readdirSync(mandalaDest)) {
+    if (HUB_ROOT_EXCLUSIONS.has(entry)) continue;
+    topEntries.add(entry);
+    if (entry.endsWith(".html") && entry !== "index.html") {
+      const stem = entry.slice(0, -5);
+      if (!HUB_ROOT_EXCLUSIONS.has(stem)) topEntries.add(stem);
+    }
+  }
+
+  const rewriteMandalaRootPath = (urlPath) => {
+    if (!urlPath.startsWith("/") || urlPath.startsWith("//")) return urlPath;
+    if (
+      urlPath === "/" ||
+      urlPath === "/apps/mandala-art" ||
+      urlPath.startsWith("/apps/mandala-art/")
+    ) {
+      return urlPath;
+    }
+    const seg = urlPath.slice(1).split(/[/?#]/, 1)[0];
+    if (!seg || !topEntries.has(seg)) return urlPath;
+    return `/apps/mandala-art${urlPath}`;
+  };
+
   for (const rel of mandalaFiles) {
-    if (!/\.(xml|html|txt|json)$/i.test(rel)) continue;
     const f = join(mandalaDest, rel);
+    if (rel === "manifest.webmanifest" || rel.endsWith(".webmanifest")) {
+      const raw = readFileSync(f, "utf8");
+      try {
+        const mf = JSON.parse(raw);
+        const prefixManifestUrl = (u) => {
+          if (typeof u !== "string" || !u.startsWith("/") || u.startsWith("//")) return u;
+          if (u === "/apps/mandala-art" || u.startsWith("/apps/mandala-art/")) return u;
+          return u === "/" ? "/apps/mandala-art/" : `/apps/mandala-art${u}`;
+        };
+        if (typeof mf.start_url === "string") mf.start_url = prefixManifestUrl(mf.start_url);
+        if (typeof mf.scope === "string") mf.scope = prefixManifestUrl(mf.scope);
+        if (Array.isArray(mf.icons)) {
+          for (const icon of mf.icons) {
+            if (icon && typeof icon.src === "string") icon.src = prefixManifestUrl(icon.src);
+          }
+        }
+        if (Array.isArray(mf.screenshots)) {
+          for (const shot of mf.screenshots) {
+            if (shot && typeof shot.src === "string") shot.src = prefixManifestUrl(shot.src);
+          }
+        }
+        const rewritten = JSON.stringify(mf, null, 2) + "\n";
+        if (rewritten !== raw) writeFileSync(f, rewritten);
+      } catch {
+        // Fallback if manifest is not valid JSON
+      }
+      continue;
+    }
+
+    if (/\.(js|css)$/i.test(rel)) {
+      const raw = readFileSync(f, "utf8");
+      const rewritten = raw.replace(/(["'(`])\/assets\//g, "$1/apps/mandala-art/assets/");
+      if (rewritten !== raw) writeFileSync(f, rewritten);
+      continue;
+    }
+
+    if (!/\.(xml|html|txt|json)$/i.test(rel)) continue;
     const raw = readFileSync(f, "utf8");
     let rewritten = raw
       .replaceAll("https://samotech-mandala-art.web.app", "https://ossama-hashim.cv/apps/mandala-art")
@@ -151,7 +226,29 @@ if (existsSync(mandalaSrc)) {
       .replaceAll("samotech.web.app", "SamoTech Hub");
     if (rel.endsWith(".html")) {
       rewritten = rewritten
-        .replace(/href=(["'])\/(adult-coloring-app\/|privacy\.html|terms\.html|support\.html|data-deletion\.html)\1/g, 'href=$1/apps/mandala-art/$2$1');
+        .replace(/\b(href|src)=("|')(\/[^"']*)\2/gi, (m, attr, q, val) => {
+          const next = rewriteMandalaRootPath(val);
+          return next === val ? m : `${attr}=${q}${next}${q}`;
+        })
+        .replace(/\bsrcset=("|')([^"']+)\1/gi, (m, q, val) => {
+          const joined = val
+            .split(",")
+            .map((item) => {
+              const match = item.match(/^(\s*)(\S+)([\s\S]*)$/);
+              if (!match) return item;
+              const [, lead, url, tail] = match;
+              const next = rewriteMandalaRootPath(url);
+              return next === url ? item : `${lead}${next}${tail}`;
+            })
+            .join(",");
+          return joined === val ? m : `srcset=${q}${joined}${q}`;
+        });
+      if (rel === "data-deletion/index.html" || rel === "data-deletion.html") {
+        rewritten = rewritten.replaceAll(
+          "https://ossama-hashim.cv/apps/mandala-art/data-deletion.html",
+          "https://ossama-hashim.cv/apps/mandala-art/data-deletion/"
+        );
+      }
     }
     if (rewritten !== raw) writeFileSync(f, rewritten);
   }
@@ -243,7 +340,44 @@ const coreHeaders = [
   "  Cache-Control: public, max-age=86400",
 ].join("\n");
 writeFileSync(join(dist, "_headers"), [coreHeaders, ...mergedHeaders].join("\n\n") + "\n");
-writeFileSync(join(dist, "_redirects"), mergedRedirects.join("\n") + "\n");
+
+// Deduplicate _redirects by source path (first wins), emit ALL static rules before dynamic rules,
+// and enforce Cloudflare Pages limits fail-closed (<= 2000 static, <= 100 dynamic).
+const seenRedirectSources = new Set();
+const staticRedirects = [];
+const dynamicRedirects = [];
+for (const entry of mergedRedirects) {
+  for (const rawLine of String(entry).split(/\r?\n/)) {
+    const line = rawLine.trim();
+    if (!line || line.startsWith("#")) continue;
+    const parts = line.split(/\s+/);
+    if (parts.length < 2) continue;
+    const [src, dst, code = "301"] = parts;
+    if (seenRedirectSources.has(src)) continue;
+    seenRedirectSources.add(src);
+    const rule = `${src} ${dst} ${code}`;
+    if (src.includes("*") || src.includes(":") || dst.includes("*") || dst.includes(":")) {
+      dynamicRedirects.push(rule);
+    } else {
+      staticRedirects.push(rule);
+    }
+  }
+}
+if (staticRedirects.length > 2000) {
+  throw new Error(`fail-closed: Cloudflare Pages static _redirects limit exceeded (${staticRedirects.length} > 2000)`);
+}
+if (dynamicRedirects.length > 100) {
+  throw new Error(`fail-closed: Cloudflare Pages dynamic _redirects limit exceeded (${dynamicRedirects.length} > 100)`);
+}
+const orderedRedirects = [
+  "# Static redirects (emitted before dynamic rules per Cloudflare Pages)",
+  ...staticRedirects,
+  "",
+  "# Dynamic / splat redirects",
+  ...dynamicRedirects,
+  "",
+];
+writeFileSync(join(dist, "_redirects"), orderedRedirects.join("\n"));
 
 // Fail-closed verification stats for assembled sitemaps & flagship ZIP
 const sitemapCounts = {};
@@ -268,9 +402,14 @@ const manifest = {
   zipBytes,
   totalSitemapUrls,
   sitemapCounts,
-  limits: { files: "20000", maxAssetMiB: 25 },
-  withinLimits: totalFiles <= 20000 && maxFile.bytes <= 25 * 1024 * 1024,
+  redirects: { static: staticRedirects.length, dynamic: dynamicRedirects.length },
+  limits: { files: "20000", maxAssetMiB: 25, staticRedirects: 2000, dynamicRedirects: 100 },
+  withinLimits:
+    totalFiles <= 20000 &&
+    maxFile.bytes <= 25 * 1024 * 1024 &&
+    staticRedirects.length <= 2000 &&
+    dynamicRedirects.length <= 100,
   projects: report
 };
-writeFileSync(join(root, "build-manifest.json"), JSON.stringify(manifest, null, 2));
+writeFileSync(process.env.HUB_MANIFEST_OUT || join(root, "build-manifest.json"), JSON.stringify(manifest, null, 2));
 console.log(JSON.stringify(manifest, null, 2));
