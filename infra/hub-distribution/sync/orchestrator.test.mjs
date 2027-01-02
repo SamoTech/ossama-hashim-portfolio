@@ -57,9 +57,13 @@ test("scripts/build.mjs orders static redirects before dynamic, moves Mandala wi
     writeFileSync(join(portfolioDir, "books/free-printables/index.html"), "<html><head></head><body>Free</body></html>");
 
     mkdirSync(join(portalDir, "mandala-art/assets"), { recursive: true });
-    mkdirSync(join(portalDir, "mandala-art/ar"), { recursive: true });
+    mkdirSync(join(portalDir, "mandala-art/ar/privacy"), { recursive: true });
+    mkdirSync(join(portalDir, "mandala-art/af/privacy"), { recursive: true });
     mkdirSync(join(portalDir, "mandala-art/data-deletion"), { recursive: true });
-    writeFileSync(join(portalDir, "index.html"), "<html><head></head><body>Portal</body></html>");
+    writeFileSync(
+      join(portalDir, "index.html"),
+      "<html><head></head><body>Portal featuring Mandala Art in 70+ languages and over 70 Languages.</body></html>"
+    );
     writeFileSync(join(portalDir, "mandala-art/theme.css"), "body{background:url(/assets/bg.webp);}");
     writeFileSync(join(portalDir, "mandala-art/site.js"), "const img = '/assets/icon.png'; const keep = '/apps/mandala-art/assets/icon.png';");
     writeFileSync(join(portalDir, "mandala-art/assets/bg.webp"), "webp");
@@ -69,6 +73,9 @@ test("scripts/build.mjs orders static redirects before dynamic, moves Mandala wi
       icons: [{ src: "/assets/icon.png", sizes: "192x192" }],
     }));
     writeFileSync(join(portalDir, "mandala-art/ar/index.html"), "<html><head></head><body>AR</body></html>");
+    writeFileSync(join(portalDir, "mandala-art/ar/privacy/index.html"), "<html><head></head><body>AR Privacy</body></html>");
+    writeFileSync(join(portalDir, "mandala-art/af/index.html"), "<html><head></head><body>AF</body></html>");
+    writeFileSync(join(portalDir, "mandala-art/af/privacy/index.html"), "<html><head></head><body>AF Privacy</body></html>");
     writeFileSync(
       join(portalDir, "mandala-art/index.html"),
       [
@@ -77,13 +84,16 @@ test("scripts/build.mjs orders static redirects before dynamic, moves Mandala wi
         '<link rel="manifest" href="/manifest.webmanifest">',
         '<script src="/site.js"></script>',
         "</head><body>",
+        '<a href="/" class="brand">Mandala Art</a>',
+        '<a href="/" aria-current="page">Home</a>',
+        '<a href="/#features">Features</a>',
+        '<p>Supports over 70 languages, 70+ languages, and <strong>over 70 Languages</strong>.</p>',
         '<img src="/assets/icon.png" srcset="/assets/icon.png 1x, /assets/bg.webp 2x">',
         '<a href="/ar/">Arabic</a>',
         '<a href="/apps/mandala-art/ar/">Already Prefixed</a>',
         '<a href="/books/free-printables/">Books</a>',
         '<a href="/samotech/">Portal</a>',
         '<a href="/app-ads.txt">Ads</a>',
-        '<a href="/">Root</a>',
         '<a href="https://example.com/assets/x.png">External</a>',
         "</body></html>",
       ].join("\n")
@@ -107,6 +117,16 @@ test("scripts/build.mjs orders static redirects before dynamic, moves Mandala wi
         '<url><loc>https://samotech-mandala-art.web.app/contact/</loc></url>' +
         '<url><loc>https://samotech-mandala-art.web.app/terms/</loc></url>' +
         '<url><loc>https://samotech-mandala-art.web.app/ar/</loc></url>' +
+        '<url><loc>https://samotech-mandala-art.web.app/ar/privacy/</loc></url>' +
+        '<url><loc>https://samotech-mandala-art.web.app/ar/terms/</loc></url>' +
+        '<url><loc>https://samotech-mandala-art.web.app/af/</loc></url>' +
+        '<url><loc>https://samotech-mandala-art.web.app/af/privacy/</loc></url>' +
+        '<url><loc>https://samotech-mandala-art.web.app/af/terms/</loc></url>' +
+        '<url><loc>https://samotech-mandala-art.web.app/af/support/</loc></url>' +
+        '<url><loc>https://samotech-mandala-art.web.app/af/contact/</loc></url>' +
+        '<url><loc>https://samotech-mandala-art.web.app/af/data-deletion/</loc></url>' +
+        '<url><loc>https://samotech-mandala-art.web.app/es-419/</loc></url>' +
+        '<url><loc>https://samotech-mandala-art.web.app/es-419/privacy/</loc></url>' +
         "</urlset>"
     );
 
@@ -164,9 +184,19 @@ test("scripts/build.mjs orders static redirects before dynamic, moves Mandala wi
     assert.match(mandalaHtml, /href="\/books\/free-printables\/"/);
     assert.match(mandalaHtml, /href="\/samotech\/"/);
     assert.match(mandalaHtml, /href="\/app-ads\.txt"/);
-    assert.match(mandalaHtml, /href="\/"/);
+    assert.match(mandalaHtml, /<a href="\/apps\/mandala-art\/" class="brand">Mandala Art<\/a>/);
+    assert.match(mandalaHtml, /<a href="\/apps\/mandala-art\/" aria-current="page">Home<\/a>/);
+    assert.match(mandalaHtml, /<a href="\/apps\/mandala-art\/#features">Features<\/a>/);
+    assert.doesNotMatch(mandalaHtml, /href="\/"/);
+    assert.match(mandalaHtml, /Supports 87 languages, 87 languages, and <strong>87 Languages<\/strong>\./);
+    assert.doesNotMatch(mandalaHtml, /over 70|70\+/i);
     assert.match(mandalaHtml, /href="https:\/\/example\.com\/assets\/x\.png"/);
     assert.doesNotMatch(mandalaHtml, /\/apps\/mandala-art\/apps\/mandala-art\//);
+
+    // SamoTech HTML also unifies language count phrasing to 87
+    const samotechHtml = readFileSync(join(distDir, "samotech/index.html"), "utf8");
+    assert.match(samotechHtml, /Mandala Art in 87 languages and 87 Languages\./);
+    assert.doesNotMatch(samotechHtml, /over 70|70\+/i);
 
     const mf = JSON.parse(readFileSync(join(distDir, "apps/mandala-art/manifest.webmanifest"), "utf8"));
     assert.equal(mf.start_url, "/apps/mandala-art/");
@@ -189,7 +219,24 @@ test("scripts/build.mjs orders static redirects before dynamic, moves Mandala wi
       assert.ok(flatHtml.includes(`href="https://ossama-hashim.cv/apps/mandala-art/${slug}"`));
       assert.ok(flatHtml.includes(`content="https://ossama-hashim.cv/apps/mandala-art/${slug}"`));
     }
+    // Keep localized landing pages and /ar/ legal pages in sitemap.xml
     assert.ok(mandalaSitemap.includes("<loc>https://ossama-hashim.cv/apps/mandala-art/ar/</loc>"));
+    assert.ok(mandalaSitemap.includes("<loc>https://ossama-hashim.cv/apps/mandala-art/ar/privacy/</loc>"));
+    assert.ok(mandalaSitemap.includes("<loc>https://ossama-hashim.cv/apps/mandala-art/ar/terms/</loc>"));
+    assert.ok(mandalaSitemap.includes("<loc>https://ossama-hashim.cv/apps/mandala-art/af/</loc>"));
+    assert.ok(mandalaSitemap.includes("<loc>https://ossama-hashim.cv/apps/mandala-art/es-419/</loc>"));
+    // Trim duplicate per-locale legal URLs from sitemap.xml while keeping their HTML files intact
+    for (const removed of [
+      "https://ossama-hashim.cv/apps/mandala-art/af/privacy/",
+      "https://ossama-hashim.cv/apps/mandala-art/af/terms/",
+      "https://ossama-hashim.cv/apps/mandala-art/af/support/",
+      "https://ossama-hashim.cv/apps/mandala-art/af/contact/",
+      "https://ossama-hashim.cv/apps/mandala-art/af/data-deletion/",
+      "https://ossama-hashim.cv/apps/mandala-art/es-419/privacy/",
+    ]) {
+      assert.ok(!mandalaSitemap.includes(`<loc>${removed}</loc>`), `expected ${removed} to be trimmed from sitemap.xml`);
+    }
+    assert.equal(existsSync(join(distDir, "apps/mandala-art/af/privacy/index.html")), true);
 
     // Global /* safe security headers present in merged _headers
     const headersText = readFileSync(join(distDir, "_headers"), "utf8");

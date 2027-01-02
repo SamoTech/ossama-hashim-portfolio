@@ -145,6 +145,10 @@ if (existsSync(samotech404)) {
   if (fixed404 !== raw404) writeFileSync(samotech404, fixed404);
 }
 
+function unifyMandalaLanguageCount(html) {
+  return html.replace(/\b(?:over\s+70|70\+)\s+(languages)\b/gi, (_, word) => `87 ${word}`);
+}
+
 // Mandala public mount: Portal artifact carries mandala-art/; public path is /apps/mandala-art/
 const mandalaSrc = join(dist, "samotech/mandala-art");
 const mandalaDest = join(dist, "apps/mandala-art");
@@ -178,11 +182,14 @@ if (existsSync(mandalaSrc)) {
   const rewriteMandalaRootPath = (urlPath) => {
     if (!urlPath.startsWith("/") || urlPath.startsWith("//")) return urlPath;
     if (
-      urlPath === "/" ||
       urlPath === "/apps/mandala-art" ||
       urlPath.startsWith("/apps/mandala-art/")
     ) {
       return urlPath;
+    }
+    if (urlPath === "/") return "/apps/mandala-art/";
+    if (urlPath.startsWith("/?") || urlPath.startsWith("/#")) {
+      return `/apps/mandala-art${urlPath}`;
     }
     const seg = urlPath.slice(1).split(/[/?#]/, 1)[0];
     if (!seg || !topEntries.has(seg)) return urlPath;
@@ -248,6 +255,14 @@ if (existsSync(mandalaSrc)) {
           .replaceAll(`<loc>${directUrl}/</loc>`, `<loc>${directUrl}</loc>`)
           .replaceAll(`<loc>${directUrl}.html</loc>`, `<loc>${directUrl}</loc>`);
       }
+      // Trim duplicate per-locale legal URLs (<lang>/(privacy|terms|support|contact|data-deletion))
+      // from sitemap.xml while keeping root EN and /ar/ legal pages and all localized landing pages.
+      const duplicateLocaleLegalRe =
+        /^https:\/\/ossama-hashim\.cv\/apps\/mandala-art\/(?!ar\/)[^/]+\/(?:privacy|terms|support|contact|data-deletion)(?:\/|\.html)?$/i;
+      rewritten = rewritten.replace(
+        /[ \t]*<url>\s*<loc>([^<]+)<\/loc>[\s\S]*?<\/url>\r?\n?/gi,
+        (block, loc) => (duplicateLocaleLegalRe.test(loc.trim()) ? "" : block)
+      );
     }
     if (rel.endsWith(".html")) {
       rewritten = rewritten
@@ -268,6 +283,7 @@ if (existsSync(mandalaSrc)) {
             .join(",");
           return joined === val ? m : `srcset=${q}${joined}${q}`;
         });
+      rewritten = unifyMandalaLanguageCount(rewritten);
       if (rel === "data-deletion/index.html") {
         rewritten = rewritten.replaceAll(
           "https://ossama-hashim.cv/apps/mandala-art/data-deletion.html",
@@ -288,6 +304,18 @@ if (existsSync(mandalaSrc)) {
   }
 }
 
+// Unify Mandala language count phrasing across assembled /samotech/ HTML pages
+const samotechDir = join(dist, "samotech");
+if (existsSync(samotechDir)) {
+  for (const rel of walk(samotechDir)) {
+    if (!rel.endsWith(".html")) continue;
+    const f = join(samotechDir, rel);
+    const raw = readFileSync(f, "utf8");
+    const rewritten = unifyMandalaLanguageCount(raw);
+    if (rewritten !== raw) writeFileSync(f, rewritten);
+  }
+}
+
 // Mandala static overlays (e.g. EN/AR Mandala Maker Studio landing pages) + sitemap registration
 const mandalaOverlaySrc = join(root, "overlays/apps/mandala-art");
 if (existsSync(mandalaOverlaySrc)) {
@@ -299,11 +327,12 @@ if (existsSync(mandalaOverlaySrc)) {
     mkdirSync(join(dest, ".."), { recursive: true });
     cpSync(src, dest);
     if (rel.endsWith(".html")) {
-      let html = readFileSync(dest, "utf8");
+      const raw = readFileSync(dest, "utf8");
+      let html = unifyMandalaLanguageCount(raw);
       if (!html.includes("G-Q0JDCHJVJL") && html.includes("</head>")) {
         html = html.replace("</head>", ga + "</head>");
-        writeFileSync(dest, html);
       }
+      if (html !== raw) writeFileSync(dest, html);
     }
     const size = statSync(dest).size;
     if (!alreadyExisted) totalFiles++;
