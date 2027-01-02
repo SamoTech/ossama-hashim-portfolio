@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mandala Maker Studio for Android — Custom Symmetry Generator &amp; Offline Coloring</title>
+  <meta name="description" content="Design custom mandalas on Android with 6 motif families (Lotus Botanical, Sacred Geometric, Islamic Star Lattice, Celtic Knotwork, Japanese Kamon, Cosmic Vortex), 6–28 symmetry folds, 2–7 rings, reproducible seeds, and A4 PDF, Transparent PNG &amp; 9:16 MP4 timelapse export. Offline coloring, no account required." />
+  <meta name="author" content="SamoTech" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Mandala Maker Studio — Symmetry Mandala Generator for Android" />
+  <meta property="og:description" content="6 motif families, 6–28 symmetry folds, 2–7 rings, reproducible seeds, Save-to-Color, 8 Fill Styles, 5 offline Zen soundscapes, and A4 PDF + Transparent PNG + 9:16 MP4 timelapse export." />
+  <meta property="og:url" content="https://ossama-hashim.cv/apps/mandala-art/mandala-maker-studio/" />
+  <meta property="og:image" content="https://ossama-hashim.cv/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Mandala Maker Studio — Custom Symmetry Generator for Android" />
+  <meta name="twitter:description" content="Generate and color custom mandalas offline with 6 motif families, 6–28 symmetry folds, and A4 PDF, PNG &amp; 9:16 MP4 timelapse export." />
+  <link rel="canonical" href="https://ossama-hashim.cv/apps/mandala-art/mandala-maker-studio/" />
+  <link rel="alternate" hreflang="en" href="https://ossama-hashim.cv/apps/mandala-art/mandala-maker-studio/" />
+  <link rel="alternate" hreflang="ar" href="https://ossama-hashim.cv/apps/mandala-art/ar/mandala-maker/" />
+  <link rel="alternate" hreflang="x-default" href="https://ossama-hashim.cv/apps/mandala-art/mandala-maker-studio/" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Mandala Art — Mandala Maker Studio","operatingSystem":"Android","applicationCategory":"DesignApplication","url":"https://ossama-hashim.cv/apps/mandala-art/mandala-maker-studio/","downloadUrl":"https://play.google.com/store/apps/details?id=com.samotech.mandalaart","installUrl":"https://play.google.com/store/apps/details?id=com.samotech.mandalaart","author":{"@type":"Organization","name":"SamoTech","url":"https://ossama-hashim.cv/samotech/"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["6 motif families: Lotus Botanical, Sacred Geometric, Islamic Star Lattice, Celtic Knotwork, Japanese Kamon, Cosmic Vortex","6 to 28 radial symmetry folds","2 to 7 concentric rings","Reproducible numeric seeds for sharing and recreating designs","Save-to-Color instant coloring canvas conversion","8 Fill Styles for rich shading and textures","5 offline Zen soundscapes","A4 PDF printable export, Transparent PNG export, and 9:16 MP4 Timelapse video export","Offline coloring, no account required"]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does Mandala Maker Studio work offline without creating an account?","acceptedAnswer":{"@type":"Answer","text":"Yes. Mandala Art supports full offline coloring and mandala generation with no account required, including all 6 motif families, 8 fill styles, and 5 built-in offline Zen soundscapes."}},{"@type":"Question","name":"Which motif families and symmetry controls are included in Mandala Maker Studio?","acceptedAnswer":{"@type":"Answer","text":"You can design across 6 curated motif families—Lotus Botanical, Sacred Geometric, Islamic Star Lattice, Celtic Knotwork, Japanese Kamon, and Cosmic Vortex—with 6 to 28 radial symmetry folds, 2 to 7 concentric rings, and reproducible seeds."}},{"@type":"Question","name":"Can I color the custom mandalas I generate?","acceptedAnswer":{"@type":"Answer","text":"Yes. Tap Save-to-Color to send any generated mandala directly into the interactive coloring studio with 8 Fill Styles and smooth tap-to-fill regions."}},{"@type":"Question","name":"What export formats does Mandala Maker Studio support?","acceptedAnswer":{"@type":"Answer","text":"You can export print-ready A4 PDF sheets for physical coloring, Transparent PNG files for stickers and craft projects, and 9:16 vertical MP4 timelapse videos ready for Reels, Shorts, and TikTok."}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SamoTech Hub","item":"https://ossama-hashim.cv/"},{"@type":"ListItem","position":2,"name":"Mandala Art","item":"https://ossama-hashim.cv/apps/mandala-art/"},{"@type":"ListItem","position":3,"name":"Mandala Maker Studio","item":"https://ossama-hashim.cv/apps/mandala-art/mandala-maker-studio/"}]}</script>
+  <style>
+    :root{--bg:#0d1321;--surface:#151e33;--surface-alt:#1b2640;--ink:#f4f1ea;--muted:#b4bfd6;--gold:#e6b85c;--gold-deep:#c69231;--teal:#4cc9b0;--line:#2a3859}
+    *{box-sizing:border-box}
+    body{margin:0;background:radial-gradient(circle at top right,#1b2847 0%,var(--bg) 55%);color:var(--ink);font-family:"Outfit",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+    a{color:var(--teal);text-decoration:none} a:hover{color:var(--gold)}
+    .wrap{max-width:66rem;margin:0 auto;padding:0 1.25rem}
+    .topbar{position:sticky;top:0;z-index:40;background:rgba(13,19,33,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+    .topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:3.75rem}
+    .brand{font-family:"Playfair Display",Georgia,serif;font-weight:700;font-size:1.15rem;color:var(--gold)}
+    .nav{display:flex;flex-wrap:wrap;gap:1rem;font-size:.9rem;font-weight:600} .nav a{color:var(--muted)} .nav a:hover{color:var(--ink)}
+    .hero{padding:2.8rem 0 1.8rem}
+    .badge{display:inline-block;padding:.28rem .8rem;border-radius:999px;background:rgba(230,184,92,.14);border:1px solid rgba(230,184,92,.4);color:var(--gold);font-size:.82rem;font-weight:600;margin-bottom:.75rem}
+    h1{font-family:"Playfair Display",Georgia,serif;font-size:clamp(1.9rem,3.6vw,2.75rem);line-height:1.15;margin:0 0 .9rem;color:#fff}
+    h2{font-family:"Playfair Display",Georgia,serif;font-size:1.45rem;color:var(--gold);margin:0 0 .85rem}
+    .lede{font-size:1.06rem;color:var(--muted);max-width:52rem;margin:0 0 1.35rem}
+    .cta-row{display:flex;flex-wrap:wrap;gap:.75rem}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;padding:.78rem 1.3rem;border-radius:.75rem;font-weight:600;font-size:.95rem;border:1px solid transparent;transition:all .15s}
+    .btn-primary{background:var(--gold);color:#111827} .btn-primary:hover{background:#f2c977;color:#111827}
+    .btn-ghost{background:var(--surface);color:var(--ink);border-color:var(--line)} .btn-ghost:hover{background:var(--surface-alt);color:#fff}
+    .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:.85rem;margin:1.5rem 0}
+    .stat{background:var(--surface);border:1px solid var(--line);border-radius:.9rem;padding:1rem;text-align:center}
+    .stat strong{display:block;font-size:1.45rem;color:var(--gold);font-family:"Playfair Display",Georgia,serif}
+    .stat span{font-size:.84rem;color:var(--muted)}
+    .card{background:var(--surface);border:1px solid var(--line);border-radius:1rem;padding:1.5rem;margin:1.35rem 0}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem}
+    .mini{background:var(--surface-alt);border:1px solid var(--line);border-radius:.85rem;padding:1.05rem}
+    .mini strong{display:block;color:#fff;margin-bottom:.3rem;font-size:1rem}
+    .mini p{margin:0;font-size:.9rem;color:var(--muted)}
+    footer{border-top:1px solid var(--line);margin-top:3rem;padding:1.75rem 0;font-size:.88rem;color:var(--muted)}
+    footer .links{display:flex;flex-wrap:wrap;gap:1rem;margin-bottom:.5rem}
+  </style>
+</head>
+<body>
+<header class="topbar"><div class="wrap">
+  <a class="brand" href="/apps/mandala-art/">Mandala Art</a>
+  <nav class="nav" aria-label="Main">
+    <a href="/apps/mandala-art/">App Home</a>
+    <a href="/apps/mandala-art/ar/mandala-maker/" lang="ar" dir="rtl">العربية</a>
+    <a href="/books/free-printables/">Free Coloring PDFs</a>
+    <a href="/">SamoTech Hub</a>
+  </nav>
+</div></header>
+
+<main class="wrap">
+  <section class="hero">
+    <span class="badge">Android App · Offline Coloring · No Account Required</span>
+    <h1>Mandala Maker Studio</h1>
+    <p class="lede">Generate infinite, mathematically balanced mandalas on Android across 6 curated motif families, tune 6–28 symmetry folds and 2–7 concentric rings with reproducible seeds, then tap <strong>Save-to-Color</strong> or export to A4 PDF, Transparent PNG, and 9:16 MP4 timelapse video.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.samotech.mandalaart" target="_blank" rel="noopener">Get Mandala Art on Google Play &rarr;</a>
+      <a class="btn btn-ghost" href="/apps/mandala-art/ar/mandala-maker/" lang="ar">اقرأ الصفحة بالعربية</a>
+      <a class="btn btn-ghost" href="/apps/mandala-art/">Explore Mandala Art App</a>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="Key Studio Specs">
+    <div class="stat"><strong>6 Families</strong><span>Curated global &amp; sacred motifs</span></div>
+    <div class="stat"><strong>6–28 Folds</strong><span>Radial symmetry precision</span></div>
+    <div class="stat"><strong>2–7 Rings</strong><span>Layered ring architecture</span></div>
+    <div class="stat"><strong>8 Fill Styles</strong><span>Rich offline coloring finishes</span></div>
+    <div class="stat"><strong>5 Soundscapes</strong><span>Offline Zen audio ambience</span></div>
+  </section>
+
+  <section class="card">
+    <h2>6 Verified Motif Families</h2>
+    <div class="grid">
+      <div class="mini"><strong>Lotus Botanical</strong><p>Organic petals, floral crowns, and layered botanical symmetry crafted for calm, rhythmic coloring.</p></div>
+      <div class="mini"><strong>Sacred Geometric</strong><p>Clean harmonic arcs, interlocking polygons, and meditative geometric ratios.</p></div>
+      <div class="mini"><strong>Islamic Star Lattice</strong><p>Authentic multi-point star rosettes and crisp interlaced lattice geometry.</p></div>
+      <div class="mini"><strong>Celtic Knotwork</strong><p>Braided loops, woven ribbon borders, and balanced heritage interlacing.</p></div>
+      <div class="mini"><strong>Japanese Kamon</strong><p>Minimalist crest-inspired emblems with crisp negative space and striking symmetry.</p></div>
+      <div class="mini"><strong>Cosmic Vortex</strong><p>Spiraling celestial rings, starburst rays, and hypnotic orbital depth.</p></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>From Generator to Coloring Canvas &amp; Print Export</h2>
+    <div class="grid">
+      <div class="mini"><strong>Reproducible Seeds</strong><p>Every generated mandala carries a deterministic seed so you can revisit, refine, or share exact designs anytime.</p></div>
+      <div class="mini"><strong>1-Tap Save-to-Color</strong><p>Send your custom mandala straight into the coloring studio with 8 Fill Styles and 5 offline Zen soundscapes.</p></div>
+      <div class="mini"><strong>A4 PDF Printable Export</strong><p>Save crisp, print-ready A4 PDF sheets to color with pens, markers, or pencils away from screens.</p></div>
+      <div class="mini"><strong>Transparent PNG &amp; 9:16 MP4 Timelapse</strong><p>Export alpha-transparent PNG line art for crafts or vertical 9:16 MP4 timelapse videos of your coloring process.</p></div>
+    </div>
+  </section>
+
+  <section class="card" id="faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="grid">
+      <div class="mini"><strong>Does Mandala Maker Studio work offline without an account?</strong><p>Yes. Mandala Art supports full offline coloring and mandala generation with no account required, including all 6 motif families, 8 fill styles, and 5 built-in offline Zen soundscapes.</p></div>
+      <div class="mini"><strong>Which motif families and symmetry controls are included?</strong><p>Design across Lotus Botanical, Sacred Geometric, Islamic Star Lattice, Celtic Knotwork, Japanese Kamon, and Cosmic Vortex with 6–28 symmetry folds, 2–7 concentric rings, and reproducible seeds.</p></div>
+      <div class="mini"><strong>Can I color the custom mandalas I generate?</strong><p>Yes. Tap Save-to-Color to convert any generated design directly into an interactive coloring page with 8 Fill Styles.</p></div>
+      <div class="mini"><strong>What export formats are supported?</strong><p>Export print-ready A4 PDF pages, Transparent PNG artwork, and 9:16 MP4 timelapse videos straight from your Android device.</p></div>
+    </div>
+  </section>
+
+  <section class="card" style="text-align:center">
+    <h2>Start Designing Custom Mandalas Today</h2>
+    <p style="color:var(--muted);max-width:40rem;margin:0 auto 1.2rem">Offline coloring, no account required. Build your own symmetry templates or print crisp A4 pages directly from Android.</p>
+    <div class="cta-row" style="justify-content:center">
+      <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.samotech.mandalaart" target="_blank" rel="noopener">Download on Google Play &rarr;</a>
+      <a class="btn btn-ghost" href="/books/free-printables/">Free Printable Coloring &amp; Puzzle PDFs</a>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <div class="links">
+    <a href="/apps/mandala-art/">Mandala Art Home</a>
+    <a href="/apps/mandala-art/ar/mandala-maker/" lang="ar">النسخة العربية</a>
+    <a href="/apps/mandala-art/privacy.html">Privacy</a>
+    <a href="/apps/mandala-art/terms.html">Terms</a>
+    <a href="/apps/mandala-art/support.html">Support</a>
+    <a href="/apps/mandala-art/data-deletion.html">Data Deletion</a>
+    <a href="/">SamoTech Hub</a>
+  </div>
+  <div>&copy; SamoTech · Ossama Hashim</div>
+</div></footer>
+</body>
+</html>

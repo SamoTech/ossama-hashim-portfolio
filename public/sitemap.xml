@@ -19,6 +19,18 @@
     <priority>0.95</priority>
   </url>
   <url>
+    <loc>https://ossama-hashim.cv/books/claude-skills-library/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.92</priority>
+  </url>
+  <url>
+    <loc>https://ossama-hashim.cv/books/free-printables/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://ossama-hashim.cv/books/the-names-beneath-the-static/</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
