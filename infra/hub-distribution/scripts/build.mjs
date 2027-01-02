@@ -26,8 +26,8 @@ const mergedRedirects = [
   "/books/the-claude-skills-playbook /books/claude-skills-for-small-business/ 301",
   "/books/the-claude-skills-playbook/* /books/claude-skills-for-small-business/ 301",
   "/claude-skills/manifest.json /books/claude-skills-for-small-business/manifest.json 301",
-  "/apps/mandala-art/sk/data-deletion /apps/mandala-art/data-deletion/ 301",
-  "/apps/mandala-art/sk/data-deletion/ /apps/mandala-art/data-deletion/ 301",
+  "/apps/mandala-art/sk/data-deletion /apps/mandala-art/data-deletion 301",
+  "/apps/mandala-art/sk/data-deletion/ /apps/mandala-art/data-deletion 301",
   "/apps/mandala-art/be/guide /apps/mandala-art/guide/ 301",
   "/apps/mandala-art/be/guide/ /apps/mandala-art/guide/ 301",
   "/product/cf46fcecd9cb2162 /apps/pricehub/product/cf46fcecd9cb2162 301",
@@ -189,6 +189,11 @@ if (existsSync(mandalaSrc)) {
     return `/apps/mandala-art${urlPath}`;
   };
 
+  const MANDALA_FLAT_PAGES = ["privacy", "support", "contact", "terms", "data-deletion"];
+  const activeMandalaFlatPages = MANDALA_FLAT_PAGES.filter(
+    (slug) => existsSync(join(mandalaDest, `${slug}.html`)) && !existsSync(join(mandalaDest, slug, "index.html"))
+  );
+
   for (const rel of mandalaFiles) {
     const f = join(mandalaDest, rel);
     if (rel === "manifest.webmanifest" || rel.endsWith(".webmanifest")) {
@@ -235,6 +240,15 @@ if (existsSync(mandalaSrc)) {
       .replaceAll("https://ossama-hashim.web.app", "https://ossama-hashim.cv")
       .replaceAll("G-GYV90QDVMB", "G-Q0JDCHJVJL")
       .replaceAll("samotech.web.app", "SamoTech Hub");
+    if (rel === "sitemap.xml") {
+      // Cloudflare Pages serves flat *.html files at extensionless paths without trailing slash (308 on trailing slash).
+      for (const slug of activeMandalaFlatPages) {
+        const directUrl = `https://ossama-hashim.cv/apps/mandala-art/${slug}`;
+        rewritten = rewritten
+          .replaceAll(`<loc>${directUrl}/</loc>`, `<loc>${directUrl}</loc>`)
+          .replaceAll(`<loc>${directUrl}.html</loc>`, `<loc>${directUrl}</loc>`);
+      }
+    }
     if (rel.endsWith(".html")) {
       rewritten = rewritten
         .replace(/\b(href|src)=("|')(\/[^"']*)\2/gi, (m, attr, q, val) => {
@@ -254,11 +268,20 @@ if (existsSync(mandalaSrc)) {
             .join(",");
           return joined === val ? m : `srcset=${q}${joined}${q}`;
         });
-      if (rel === "data-deletion/index.html" || rel === "data-deletion.html") {
+      if (rel === "data-deletion/index.html") {
         rewritten = rewritten.replaceAll(
           "https://ossama-hashim.cv/apps/mandala-art/data-deletion.html",
           "https://ossama-hashim.cv/apps/mandala-art/data-deletion/"
         );
+      }
+      const flatSlug = rel.slice(0, -5);
+      if (activeMandalaFlatPages.includes(flatSlug)) {
+        const directUrl = `https://ossama-hashim.cv/apps/mandala-art/${flatSlug}`;
+        rewritten = rewritten
+          .replaceAll(`href="${directUrl}/"`, `href="${directUrl}"`)
+          .replaceAll(`href="${directUrl}.html"`, `href="${directUrl}"`)
+          .replaceAll(`content="${directUrl}/"`, `content="${directUrl}"`)
+          .replaceAll(`content="${directUrl}.html"`, `content="${directUrl}"`);
       }
     }
     if (rewritten !== raw) writeFileSync(f, rewritten);
@@ -338,9 +361,15 @@ writeFileSync(join(dist, "sitemap.xml"),
   children.map(p => `  <sitemap><loc>https://ossama-hashim.cv${p}</loc></sitemap>`).join("\n") +
   "\n</sitemapindex>\n");
 
-// Enforce admin/private no-store + noindex + merged scoped headers/redirects
+// Enforce global security headers, admin/private no-store + noindex, and merged scoped headers/redirects
 const coreHeaders = [
   "# Core hub security & private-route headers",
+  "/*",
+  "  Strict-Transport-Security: max-age=31536000; includeSubDomains",
+  "  X-Content-Type-Options: nosniff",
+  "  Referrer-Policy: strict-origin-when-cross-origin",
+  "  X-Frame-Options: SAMEORIGIN",
+  "  Permissions-Policy: camera=(), microphone=(), geolocation=()",
   "/apps/pricehub/admin/*",
   "  X-Robots-Tag: noindex, nofollow",
   "  Cache-Control: no-store",
